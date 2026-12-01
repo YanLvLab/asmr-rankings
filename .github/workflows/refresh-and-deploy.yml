@@ -33,7 +33,7 @@ jobs:
           cache: npm
 
       - name: Install dependencies
-        run: npm ci
+        run: npm ci --onnxruntime-node-install-cuda=skip
 
       - name: Backfill existing creator archives
         if: github.event_name != 'push'
