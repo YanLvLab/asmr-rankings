@@ -26,6 +26,15 @@ export type RankedVideo = {
   screeningConfidence: number
   screeningReasons: string[]
   femaleHost?: boolean
+  coverReview?: {
+    version: string
+    model?: string
+    thumbnail: string
+    status: 'checked' | 'unavailable' | 'verified'
+    match: boolean
+    confidence: number
+    checkedAt: string
+  }
   history?: Array<{
     capturedAt: string
     views: number

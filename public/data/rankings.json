@@ -13460,7 +13460,8 @@
         "favorites": 51435,
         "comments": 659,
         "categories": [
-          "综合触发"
+          "综合触发",
+          "硬是睡不着"
         ],
         "screeningConfidence": 99,
         "screeningReasons": [
@@ -13519,7 +13520,15 @@
           "longtail": 0.3592,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "manual-v1",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/b3a4ea1406a1f91a0c02043f14105918d8063617.jpg",
+          "status": "verified",
+          "match": true,
+          "confidence": 1,
+          "checkedAt": "2026-12-01T14:55:24.038Z"
+        }
       },
       {
         "id": "BV1qXCDYQENs",
@@ -20740,7 +20749,8 @@
         "comments": 544,
         "categories": [
           "敲击",
-          "角色扮演"
+          "角色扮演",
+          "硬是睡不着"
         ],
         "screeningConfidence": 99,
         "screeningReasons": [
@@ -20763,7 +20773,15 @@
           "longtail": 0.3691,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "manual-v1",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/0bc2b6abd4b883afed9ccb4c32f50b7663dbd2c0.jpg",
+          "status": "verified",
+          "match": true,
+          "confidence": 1,
+          "checkedAt": "2026-12-01T14:55:24.038Z"
+        }
       },
       {
         "id": "BV15Q4y1p7Do",
@@ -22709,7 +22727,8 @@
         "favorites": 8930,
         "comments": 122,
         "categories": [
-          "角色扮演"
+          "角色扮演",
+          "硬是睡不着"
         ],
         "screeningConfidence": 96,
         "screeningReasons": [
@@ -22732,7 +22751,15 @@
           "longtail": 0.318,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "manual-v1",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/6cc83a290008cd7a6349985de61f32f4dd56a42d.jpg",
+          "status": "verified",
+          "match": true,
+          "confidence": 1,
+          "checkedAt": "2026-12-01T14:55:24.038Z"
+        }
       },
       {
         "id": "BV1BwVd6xEk6",
@@ -25628,7 +25655,8 @@
         "favorites": 205,
         "comments": 11,
         "categories": [
-          "综合触发"
+          "综合触发",
+          "硬是睡不着"
         ],
         "screeningConfidence": 88,
         "screeningReasons": [
@@ -25650,7 +25678,15 @@
           "longtail": null,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "manual-v1",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/b549bff709d00b05e5103336d23fc1caf852828e.jpg",
+          "status": "verified",
+          "match": true,
+          "confidence": 1,
+          "checkedAt": "2026-12-01T14:55:24.038Z"
+        }
       },
       {
         "id": "BV1wP1TzXEuW",
@@ -28804,7 +28840,8 @@
         "favorites": 81,
         "comments": 2,
         "categories": [
-          "掏耳"
+          "掏耳",
+          "硬是睡不着"
         ],
         "screeningConfidence": 99,
         "screeningReasons": [
@@ -28827,7 +28864,15 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "manual-v1",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/263c154c67b8325e93ee70943c52e079c90a66dc.jpg",
+          "status": "verified",
+          "match": true,
+          "confidence": 1,
+          "checkedAt": "2026-12-01T14:55:24.038Z"
+        }
       },
       {
         "id": "BV1mj1JzAEbJ",
@@ -35044,7 +35089,8 @@
         "categories": [
           "掏耳",
           "口腔音",
-          "环境音"
+          "环境音",
+          "硬是睡不着"
         ],
         "screeningConfidence": 99,
         "screeningReasons": [
@@ -35067,7 +35113,15 @@
           "longtail": null,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "manual-v1",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/75e8932c20c580605ff89cc25feced5be62de8c6.jpg",
+          "status": "verified",
+          "match": true,
+          "confidence": 1,
+          "checkedAt": "2026-12-01T14:55:24.038Z"
+        }
       },
       {
         "id": "BV1zhypzxEiS",
@@ -39196,7 +39250,8 @@
         "favorites": 23,
         "comments": 3,
         "categories": [
-          "敲击"
+          "敲击",
+          "硬是睡不着"
         ],
         "screeningConfidence": 88,
         "screeningReasons": [
@@ -39218,7 +39273,15 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "manual-v1",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/1d4097b9b8651d57b59b78daec9853d04e69fd08.jpg",
+          "status": "verified",
+          "match": true,
+          "confidence": 1,
+          "checkedAt": "2026-12-01T14:55:24.038Z"
+        }
       },
       {
         "id": "BV1yx1YzYE6G",
@@ -44053,7 +44116,8 @@
         "favorites": 6,
         "comments": 0,
         "categories": [
-          "角色扮演"
+          "角色扮演",
+          "硬是睡不着"
         ],
         "screeningConfidence": 96,
         "screeningReasons": [
@@ -44076,7 +44140,15 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "manual-v1",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/ce9ef9dda1147c080d986b3137273a6971eaa736.jpg",
+          "status": "verified",
+          "match": true,
+          "confidence": 1,
+          "checkedAt": "2026-12-01T14:55:24.038Z"
+        }
       },
       {
         "id": "BV1hM1JzBEwz",
@@ -51559,7 +51631,8 @@
         "femaleHostEvidence": null,
         "qualifyingVideos": 1,
         "topCategories": [
-          "综合触发"
+          "综合触发",
+          "硬是睡不着"
         ],
         "femaleHost": false
       },
@@ -52040,7 +52113,8 @@
         "femaleHostEvidence": null,
         "qualifyingVideos": 1,
         "topCategories": [
-          "角色扮演"
+          "角色扮演",
+          "硬是睡不着"
         ],
         "femaleHost": false
       },
@@ -52449,7 +52523,8 @@
         "qualifyingVideos": 1,
         "topCategories": [
           "敲击",
-          "角色扮演"
+          "角色扮演",
+          "硬是睡不着"
         ],
         "femaleHost": false
       },
@@ -53068,7 +53143,8 @@
         "topCategories": [
           "掏耳",
           "环境音",
-          "口腔音"
+          "口腔音",
+          "硬是睡不着"
         ],
         "femaleHost": false
       },
@@ -54083,7 +54159,8 @@
         "femaleHostEvidence": null,
         "qualifyingVideos": 1,
         "topCategories": [
-          "综合触发"
+          "综合触发",
+          "硬是睡不着"
         ],
         "femaleHost": false
       },
@@ -54442,7 +54519,8 @@
         "qualifyingVideos": 4,
         "topCategories": [
           "掏耳",
-          "环境音"
+          "环境音",
+          "硬是睡不着"
         ],
         "femaleHost": false
       },
@@ -54567,7 +54645,8 @@
         "femaleHostEvidence": null,
         "qualifyingVideos": 1,
         "topCategories": [
-          "敲击"
+          "敲击",
+          "硬是睡不着"
         ],
         "femaleHost": false
       },
@@ -55294,7 +55373,8 @@
         "topCategories": [
           "综合触发",
           "角色扮演",
-          "无人声"
+          "无人声",
+          "硬是睡不着"
         ],
         "femaleHost": false
       },

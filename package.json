@@ -10,6 +10,7 @@
     "collect": "node scripts/collect.mjs",
     "collect:youtube": "node scripts/collect-youtube-public.mjs",
     "backfill:creators": "node scripts/backfill-creators.mjs",
+    "classify:covers": "node scripts/classify-covers.mjs",
     "repair:youtube-dates": "node scripts/repair-youtube-dates.mjs",
     "import:kimi": "node scripts/import-kimi.mjs",
     "sanitize": "node scripts/sanitize.mjs",
@@ -17,12 +18,13 @@
     "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
+    "@huggingface/transformers": "^3.8.1",
     "@vitejs/plugin-react": "latest",
-    "vite": "latest",
-    "typescript": "latest",
+    "lucide-react": "latest",
     "react": "latest",
     "react-dom": "latest",
-    "lucide-react": "latest"
+    "typescript": "latest",
+    "vite": "latest"
   },
   "devDependencies": {
     "@types/react": "latest",

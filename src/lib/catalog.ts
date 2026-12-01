@@ -22,7 +22,10 @@ export const videoKey = (video: Pick<RankedVideo, 'platform' | 'id'>) => `${vide
 export const creatorKey = (creator: Pick<RankedCreator, 'platform' | 'id'>) => `${creator.platform}:${creator.id}`
 export const allVideos = (data: RankingData) => [...data.videos.youtube, ...data.videos.bilibili]
 export const allCreators = (data: RankingData) => [...data.creators.youtube, ...data.creators.bilibili]
-export const categories = (data: RankingData) => ['全部类型', ...Array.from(new Set(allVideos(data).flatMap(video => video.categories))).sort((a, b) => a.localeCompare(b, 'zh-CN'))]
+export const categories = (data: RankingData) => {
+  const found = new Set(allVideos(data).flatMap(video => video.categories))
+  return ['全部类型', ...(found.has('硬是睡不着') ? ['硬是睡不着'] : []), ...[...found].filter((name) => name !== '硬是睡不着').sort((a, b) => a.localeCompare(b, 'zh-CN'))]
+}
 export const formatNumber = (value: number) => new Intl.NumberFormat(getLanguage() === 'en' ? 'en-US' : 'zh-CN', { notation: 'compact', maximumFractionDigits: 1 }).format(value)
 export const formatDuration = (seconds: number) => {
   const hours = Math.floor(seconds / 3600)

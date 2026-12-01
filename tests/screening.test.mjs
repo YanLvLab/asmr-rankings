@@ -45,18 +45,17 @@ test('rejects videos under three minutes', () => {
   assert.ok(result.reasons.some((reason) => reason.includes('3 分钟')))
 })
 
-test('rejects suggestive high-stimulation content', () => {
+test('keeps adult suggestive ASMR when it has sleep intent', () => {
   const result = screenCandidate({
     title: 'ASMR 助眠 舒服到发抖的舔耳福利',
     description: '哥哥晚安，长时间放松内容',
     tags: 'asmr,助眠,睡眠',
     durationSeconds: 3600,
   })
-  assert.equal(result.approved, false)
-  assert.ok(result.reasons.some((reason) => reason.includes('擦边')))
+  assert.equal(result.approved, true)
 })
 
-test('rejects newly observed suggestive and unrelated search results', () => {
+test('rejects underage and unrelated search results', () => {
   for (const title of [
     'ASMR 打劫幼女反被吸到腿软，睡前故事',
     '极寒末日来临前躲进超市庇护所｜ASMR 助眠',
