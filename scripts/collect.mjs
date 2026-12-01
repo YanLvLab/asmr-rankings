@@ -22,6 +22,12 @@ const queries = {
     'ASMR 睡前 放松', '助眠 白噪音 无人声', 'ASMR 睡眠 角色扮演', 'ASMR 按摩 助眠',
   ],
 }
+const requestedBilibiliCreators = [
+  { keyword: '轩子老师 ASMR', creatorId: '35789774' },
+  { keyword: '你的圈圈儿 ASMR', creatorId: '629545145' },
+  { keyword: '你的圈圈2 ASMR', creatorId: '3493117437151267' },
+  { keyword: '洲洲ASMR 助眠', creatorId: '433872158' },
+]
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
 const number = (value) => Number.parseInt(value || '0', 10) || 0
@@ -42,9 +48,11 @@ async function fetchJson(url, options = {}, attempts = 3) {
       if (!response.ok) throw new Error(`${response.status} ${response.statusText}`)
       const json = await response.json()
       if (json?.code && json.code !== 0) throw new Error(`API code ${json.code}: ${json.message || 'unknown'}`)
+      if (json?.data?.v_voucher) throw new Error('Bilibili verification required')
       return json
     } catch (error) {
       lastError = error
+      if (/Bilibili verification required/.test(String(error.message || error))) break
       if (attempt < attempts) await sleep(500 * 2 ** attempt)
     }
   }
@@ -132,6 +140,18 @@ async function collectYouTube() {
 
 async function collectBilibili() {
   const candidates = new Map()
+  for (const creator of requestedBilibiliCreators) {
+    for (const order of ['click', 'pubdate']) {
+      const params = new URLSearchParams({ search_type: 'video', keyword: creator.keyword, page: '1', page_size: '30', order })
+      const data = await fetchJson(`https://api.bilibili.com/x/web-interface/wbi/search/type?${params}`, {
+        headers: { referer: 'https://search.bilibili.com/' },
+      })
+      for (const item of data.data?.result || []) {
+        if (item.bvid && String(item.mid) === creator.creatorId) candidates.set(item.bvid, item)
+      }
+      await sleep(450)
+    }
+  }
   for (const query of queries.bilibili) {
     for (const order of ['click', 'pubdate']) {
       const params = new URLSearchParams({ search_type: 'video', keyword: query, page: '1', page_size: '30', order })

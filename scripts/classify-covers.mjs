@@ -40,12 +40,14 @@ async function main() {
   const dataPath = path.join(root, 'public/data/rankings.json')
   const data = JSON.parse(await fs.readFile(dataPath, 'utf8'))
   const limit = Math.max(0, Number(process.env.COVER_SCAN_LIMIT || 120))
+  const priorityCreators = new Set((process.env.COVER_PRIORITY_CREATORS || '').split(',').map((id) => id.trim()).filter(Boolean))
   const candidates = [...data.videos.youtube, ...data.videos.bilibili]
     .filter((video) => video.durationSeconds >= 180 && safeThumbnail(video.thumbnail))
     .filter((video) => !(video.coverReview?.status === 'verified' && video.coverReview.thumbnail === video.thumbnail))
     .filter((video) => video.coverReview?.thumbnail !== video.thumbnail || video.coverReview?.version !== modelVersion ||
       (video.coverReview?.status === 'unavailable' && Date.now() - Date.parse(video.coverReview.checkedAt || 0) > 7 * 86_400_000))
-    .sort((a, b) => Number(b.femaleHost) - Number(a.femaleHost) || b.views - a.views)
+    .sort((a, b) => Number(priorityCreators.has(String(b.creatorId))) - Number(priorityCreators.has(String(a.creatorId))) ||
+      Number(b.femaleHost) - Number(a.femaleHost) || b.views - a.views)
     .slice(0, limit)
   if (!candidates.length) { console.log('cover scan: no pending thumbnails'); return }
 

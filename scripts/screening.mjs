@@ -1,9 +1,9 @@
 const POSITIVE_SIGNALS = [
-  [/(助眠|入睡|睡眠|失眠|晚安|催眠)/iu, 5, '明确助眠意图'],
+  [/(助眠|哄睡|入睡|睡眠|失眠|晚安|催眠)/iu, 5, '明确助眠意图'],
   [/(sleep|insomnia|bedtime|fall asleep|deep sleep)/iu, 5, '明确睡眠意图'],
   [/(无人声|无说话|no talking|耳语|轻语|whisper)/iu, 3, '低刺激声音形式'],
   [/(掏耳|采耳|耳部|ear cleaning|ear massage|ear to ear)/iu, 2, '耳部触发音'],
-  [/(敲击|触发音|摩擦音|刷麦|口腔音|tapping|trigger|scratching|brushing|mouth sounds?)/iu, 2, '典型 ASMR 触发'],
+  [/(敲击|轻拍|拍打|拍拍|触发音|摩擦音|刷麦|口腔音|tapping|patting|trigger|scratching|brushing|mouth sounds?)/iu, 2, '典型 ASMR 触发'],
   [/(放松|解压|舒缓|治愈|relax|calm|soothing|tingles?)/iu, 2, '放松用途'],
   [/(角色扮演|情景模拟|roleplay|personal attention)/iu, 1, '沉浸式角色扮演'],
 ]
@@ -28,7 +28,7 @@ const HARD_REJECT = [
 const CATEGORY_RULES = [
   ['无人声', /(无人声|无说话|no talking)/iu],
   ['耳语', /(耳语|轻语|whisper)/iu],
-  ['敲击', /(敲击|tapping)/iu],
+  ['敲击', /(敲击|轻拍|拍打|拍拍|tapping|patting)/iu],
   ['掏耳', /(掏耳|采耳|ear cleaning|ear massage)/iu],
   ['角色扮演', /(角色扮演|情景模拟|roleplay|personal attention)/iu],
   ['口腔音', /(口腔音|mouth sounds?)/iu],

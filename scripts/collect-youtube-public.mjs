@@ -50,6 +50,16 @@ const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
 export async function fetchText(url, attempts = 3) {
   let lastError
   for (let attempt = 1; attempt <= attempts; attempt += 1) {
+    try {
+      const response = await fetch(url, {
+        headers: { 'user-agent': userAgent, 'accept-language': 'en-US,en;q=0.9' },
+        signal: AbortSignal.timeout(45000),
+      })
+      if (!response.ok) throw new Error(`${response.status} ${response.statusText}`)
+      return await response.text()
+    } catch (error) {
+      lastError = error
+    }
     if (process.platform === 'win32') {
       try {
         const safeUrl = url.replace(/'/g, "''")
@@ -62,31 +72,20 @@ export async function fetchText(url, attempts = 3) {
         if (stdout) return stdout
       } catch (powershellError) {
         lastError = powershellError
-        if (attempt < attempts) await sleep(700 * attempt)
-        continue
       }
     }
     try {
-      const response = await fetch(url, {
-        headers: { 'user-agent': userAgent, 'accept-language': 'en-US,en;q=0.9' },
-      })
-      if (!response.ok) throw new Error(`${response.status} ${response.statusText}`)
-      return await response.text()
-    } catch (error) {
-      lastError = error
-      try {
-        const { stdout } = await execFileAsync('curl', [
-          '-L', '--fail', '--silent', '--show-error',
-          '-A', userAgent,
-          '-H', 'Accept-Language: en-US,en;q=0.9',
-          url,
-        ], { maxBuffer: 16 * 1024 * 1024, encoding: 'utf8' })
-        if (stdout) return stdout
-      } catch (curlError) {
-        lastError = curlError
-      }
-      if (attempt < attempts) await sleep(700 * attempt)
+      const { stdout } = await execFileAsync('curl', [
+        '-L', '--fail', '--silent', '--show-error',
+        '-A', userAgent,
+        '-H', 'Accept-Language: en-US,en;q=0.9',
+        url,
+      ], { maxBuffer: 16 * 1024 * 1024, encoding: 'utf8' })
+      if (stdout) return stdout
+    } catch (curlError) {
+      lastError = curlError
     }
+    if (attempt < attempts) await sleep(700 * attempt)
   }
   throw lastError
 }

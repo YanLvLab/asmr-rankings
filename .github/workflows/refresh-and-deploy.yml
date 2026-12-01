@@ -35,6 +35,15 @@ jobs:
       - name: Install dependencies
         run: npm ci --onnxruntime-node-install-cuda=skip
 
+      - name: Backfill requested creators
+        if: github.event_name != 'push'
+        env:
+          BACKFILL_TARGET_CREATOR_IDS: 'UCk-8OcfL5KCsNKe1TL0V4nA,UCASDgvj_ZzylBX3sQ6WrLFg,35789774,629545145,3493117437151267'
+          BACKFILL_CREATORS_PER_PLATFORM: '3'
+          BACKFILL_DETAILS_PER_PLATFORM: '60'
+          BACKFILL_BILI_PAGES_PER_CREATOR: '2'
+        run: npm run backfill:creators
+
       - name: Backfill existing creator archives
         if: github.event_name != 'push'
         env:
@@ -69,6 +78,7 @@ jobs:
         if: github.event_name != 'push'
         env:
           COVER_SCAN_LIMIT: '120'
+          COVER_PRIORITY_CREATORS: 'UCk-8OcfL5KCsNKe1TL0V4nA,UCASDgvj_ZzylBX3sQ6WrLFg,35789774,629545145,3493117437151267,433872158'
         run: timeout 10m npm run classify:covers || echo 'Cover classifier unavailable; existing labels retained'
 
       - name: Re-apply duration and relevance rules

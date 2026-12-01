@@ -12,6 +12,7 @@ const statePath = path.join(root, 'public/data/backfill-state.json')
 const maxCreators = Number(process.env.BACKFILL_CREATORS_PER_PLATFORM || 4)
 const maxDetails = Number(process.env.BACKFILL_DETAILS_PER_PLATFORM || 45)
 const maxBiliPages = Number(process.env.BACKFILL_BILI_PAGES_PER_CREATOR || 3)
+const targetCreatorIds = new Set((process.env.BACKFILL_TARGET_CREATOR_IDS || '').split(',').map((id) => id.trim()).filter(Boolean))
 const rescanAfterMs = 7 * 86_400_000
 const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
 const count = (value) => Number(String(value || 0).replace(/[^\d]/g, '')) || 0
@@ -75,7 +76,7 @@ async function collectYoutube(data, state) {
   let added = 0
   let consecutiveDetailFailures = 0
   let unavailable = false
-  for (const creator of data.creators.youtube) {
+  for (const creator of data.creators.youtube.filter((item) => !targetCreatorIds.size || targetCreatorIds.has(String(item.id)))) {
     if (creators >= maxCreators || details >= maxDetails) break
     const lastScan = new Date(state.youtube.completed[creator.id] || 0).getTime()
     if (Number.isFinite(lastScan) && Date.now() - lastScan < rescanAfterMs) continue
@@ -116,6 +117,7 @@ async function collectYoutube(data, state) {
           state.youtube.checked[candidate.id] = true
           if (video.approved && video.creatorId === creator.id) {
             const { approved: _approved, followers: _followers, creatorUrl: _creatorUrl, ...record } = video
+            record.creatorName = creator.name
             known.set(video.id, record)
             added += 1
           }
@@ -158,7 +160,7 @@ async function collectBilibili(data, state) {
   let details = 0
   let added = 0
   let limited = false
-  for (const creator of data.creators.bilibili) {
+  for (const creator of data.creators.bilibili.filter((item) => !targetCreatorIds.size || targetCreatorIds.has(String(item.id)))) {
     if (creators >= maxCreators || details >= maxDetails || limited) break
     let startPage = state.bilibili.nextPage[creator.id] || 1
     if (startPage < 0) {

@@ -55,6 +55,16 @@ test('keeps adult suggestive ASMR when it has sleep intent', () => {
   assert.equal(result.approved, true)
 })
 
+test('accepts a gentle patting ASMR video that explicitly offers sleep support', () => {
+  const result = screenCandidate({
+    title: '声控助眠｜近距离拍拍哄睡 ASMR',
+    description: '高跟鞋角色扮演，缓慢轻拍与耳边声音。',
+    durationSeconds: 1056,
+  })
+  assert.equal(result.approved, true)
+  assert.ok(result.categories.includes('敲击'))
+})
+
 test('rejects underage and unrelated search results', () => {
   for (const title of [
     'ASMR 打劫幼女反被吸到腿软，睡前故事',
