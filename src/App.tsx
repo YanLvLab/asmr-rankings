@@ -1,3 +1,4 @@
+import Dial from './components/Dial';
 import { getLanguage, setLanguage, t } from "./lib/i18n";import { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowRight, ArrowUp, Bookmark, Compass, Download, Grid2X2, List, Search, Shuffle, SlidersHorizontal, Trash2, Trophy, Upload, Users, X } from 'lucide-react';
 import VideoCard from './components/VideoCard';
@@ -52,6 +53,15 @@ const sortOptions: Array<[string, string]> = [['latest', '最新发布'], ['view
 export default function App() {
   const [local, setLocal] = useState<LocalState>(() => {const stored = readState();setLanguage(stored.language);return { ...stored, filters: fromUrl(stored.filters) };});
   const [entered, setEntered] = useState(() => {try {return sessionStorage.getItem('hush-nsfw-notice-v1') === '1';} catch {return false;}});
+  const [powered, setPowered] = useState(false);
+  const [clock, setClock] = useState(() => new Date());
+  const [tuneAngle, setTuneAngle] = useState(0);
+  const screen = useRef<HTMLDivElement>(null);
+  const selected = useRef<HTMLElement | null>(null);
+  useEffect(() => {
+    const timer = window.setInterval(() => setClock(new Date()), 1000);
+    return () => window.clearInterval(timer);
+  }, []);
   const [page, setPage] = useState<Page>(route);
   const [data, setData] = useState<RankingData | null>(null);
   const [loading, setLoading] = useState(true);
@@ -74,6 +84,7 @@ export default function App() {
   const searchInput = useRef<HTMLInputElement>(null);
   const f = local.filters;
   useEffect(() => {
+    if (!powered || !entered) return;
     let active = true;
     setLoading(true);setLoadError(false);
     fetch(`${import.meta.env.BASE_URL}data/rankings.json`, { cache: 'no-store' }).
@@ -82,15 +93,14 @@ export default function App() {
     catch(() => {if (active) setLoadError(true);}).
     finally(() => {if (active) setLoading(false);});
     return () => {active = false;};
-  }, [reload]);
-  useEffect(() => {document.documentElement.lang = local.language === 'zh' ? 'zh-CN' : 'en'; document.title = local.language === 'zh' ? '静响榜 HUSH INDEX · ASMR 视频索引' : 'HUSH INDEX · ASMR Video Collection'; const description = document.querySelector('meta[name="description"]'); description?.setAttribute('content', local.language === 'zh' ? '静响榜汇总 YouTube 与哔哩哔哩的 ASMR 视频与创作者。搜索、筛选、收藏，然后直接前往原平台。' : 'Find ASMR videos and creators from YouTube and Bilibili. Search, filter and save, then open the original platform.'); if (!writeState(local)) setNotice(t('浏览器未开放本地存储，收藏仅在当前页面有效。'));}, [local]);
+  }, [reload, powered, entered]);
+  useEffect(() => {document.documentElement.lang = local.language === 'zh' ? 'zh-CN' : local.language === 'zh-Hant' ? 'zh-Hant' : 'en'; document.title = local.language === 'zh' ? '静响榜 HUSH INDEX · ASMR 视频索引' : 'HUSH INDEX · ASMR Video Collection'; const description = document.querySelector('meta[name="description"]'); description?.setAttribute('content', local.language === 'zh' ? '静响榜汇总 YouTube 与哔哩哔哩的 ASMR 视频与创作者。搜索、筛选、收藏，然后直接前往原平台。' : 'Find ASMR videos and creators from YouTube and Bilibili. Search, filter and save, then open the original platform.'); if (!writeState(local)) setNotice(t('浏览器未开放本地存储，收藏仅在当前页面有效。'));}, [local]);
   useEffect(() => {
-    const onHash = () => {setPage(route());setLocal((previous) => ({ ...previous, filters: fromUrl(previous.filters) }));setDrawer(false);window.scrollTo(0, 0);};
+    const onHash = () => {setPage(route());setLocal((previous) => ({ ...previous, filters: fromUrl(previous.filters) }));setDrawer(false);screen.current?.scrollTo(0, 0);};
     window.addEventListener('hashchange', onHash);
     return () => window.removeEventListener('hashchange', onHash);
   }, []);
   useEffect(() => {if (page === 'discover') {const q = toQuery(f);history.replaceState(null, '', `${location.pathname}${location.search}#/discover${q ? '?' + q : ''}`);}}, [f, page]);
-  useEffect(() => {const onScroll = () => setShowTop(window.scrollY > 500);window.addEventListener('scroll', onScroll, { passive: true });return () => window.removeEventListener('scroll', onScroll);}, []);
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if (event.key !== '/' || event.ctrlKey || event.metaKey || event.altKey || page !== 'discover') return;
@@ -119,22 +129,72 @@ export default function App() {
   function toggleCreator(key: string) {setLocal((p) => ({ ...p, savedCreators: p.savedCreators.includes(key) ? p.savedCreators.filter((i) => i !== key) : [...p.savedCreators, key] }));}
   function openVideo(v: RankedVideo) {setLocal((p) => p.rememberRecent ? { ...p, recent: [{ key: videoKey(v), openedAt: new Date().toISOString() }, ...p.recent.filter((i) => i.key !== videoKey(v))].slice(0, 50) } : p);}
   async function restore(file?: File) {if (!file) return;try {const imported = await importState(file);setLanguage(imported.language);setLocal((previous) => ({ ...imported, savedVideos: [...new Set([...previous.savedVideos, ...imported.savedVideos])], savedCreators: [...new Set([...previous.savedCreators, ...imported.savedCreators])], recent: [...imported.recent, ...previous.recent.filter((item) => !imported.recent.some((old) => old.key === item.key))].slice(0, 50) }));setNotice(t('备份已导入，收藏与现有内容合并。'));} catch (e) {setNotice(t(e instanceof Error ? e.message : '导入失败。'));}if (fileInput.current) fileInput.current.value = '';}
-  function changeLanguage() { const next = local.language === 'zh' ? 'en' : 'zh'; setLanguage(next); setLocal((previous) => ({ ...previous, language: next })); }
+  function changeLanguage() { const next = local.language === 'zh' ? 'zh-Hant' : local.language === 'zh-Hant' ? 'en' : 'zh'; setLanguage(next); setLocal((previous) => ({ ...previous, language: next })); }
   const activeFilters = JSON.stringify(f) !== JSON.stringify(defaultFilters);
   const catalogOffset = activeFilters ? 0 : 4;
   const videoCard = (v: RankedVideo, mode: 'grid' | 'list' = 'grid', rank?: number) => <VideoCard key={videoKey(v)} video={v} mode={mode} rank={rank} saved={local.savedVideos.includes(videoKey(v))} onSave={() => toggleVideo(v)} onOpen={() => openVideo(v)} />;
   const creatorCard = (key: string) => {const c = creatorMap.get(key);return c ? <CreatorCard key={key} creator={c} works={works.get(key) || []} saved={local.savedCreators.includes(key)} onSave={() => toggleCreator(key)} onOpenVideo={openVideo} /> : <div className="missing-item" key={key}><strong>{key}</strong><p>{t("目前数据中找不到这位创作者，收藏记录仍已保留。")}</p><button onClick={() => toggleCreator(key)}>{t("删除记录")}</button></div>;};
-  if (!entered) return <main className="entry-gate" aria-labelledby="entry-title"><div className="entry-gate-panel"><div className="entry-gate-top"><span className="entry-gate-brand">静响榜 <small>HUSH INDEX</small></span><button className="language-switch" type="button" onClick={changeLanguage} aria-label={local.language === 'zh' ? 'Switch to English' : '切换为中文'}>{local.language === 'zh' ? 'EN' : '中文'}</button></div><span className="entry-gate-kicker">NSFW / CONTENT NOTICE</span><h1 id="entry-title">{t("进入前请留意")}</h1><p>{t("本站索引的部分 ASMR 视频及封面可能包含成人向穿搭、裸露腿部或较刺激的内容。点击进入代表你已知悉；视频仍在原平台播放。")}</p><p className="entry-gate-note">{t("如不想浏览此类内容，请不要进入本站。")}</p><button className="button primary entry-gate-enter" type="button" onClick={() => {try {sessionStorage.setItem('hush-nsfw-notice-v1', '1');} catch {} setEntered(true);}}>{t("我已知悉，进入网站")} <ArrowRight size={16} /></button></div></main>;
-  return <div className="site-shell">
-    <a className="skip-link" href="#content">{t("跳转到内容")}</a>
-    <header className="site-header"><div className="header-inner"><Brand /><nav className="desktop-nav" aria-label={t("主导航")}>{nav.map(({ key }) => <a href={`#/${key}`} key={key} className={page === key ? 'active' : ''} aria-current={page === key ? 'page' : undefined}>{t(pageNames[key])}</a>)}</nav><div className="header-right"><span>{t("双平台 ASMR 作品索引")}</span></div><button className="language-switch" type="button" onClick={changeLanguage} aria-label={local.language === 'zh' ? 'Switch to English' : '切换为中文'}>{local.language === 'zh' ? 'EN' : '中文'}</button></div></header>
-    <main id="content" className="main-content">
+  const ready = powered && entered;
+  const filterMode = page === 'discover' || page === 'creators';
+  const sources: Scope[] = ['all', 'bilibili', 'youtube'];
+  const source = page === 'creators' ? creatorPlatform : page === 'rankings'
+    ? board === 'youtube' ? 'youtube' : 'bilibili' : f.platform;
+  const category = page === 'creators' ? creatorCategory : page === 'discover' ? f.category : '全部类型';
+  const typeIndex = Math.max(0, types.indexOf(category));
+  const lang = local.language === 'en' ? 'EN' : local.language === 'zh-Hant' ? '繁體' : '简体';
+  const sourceText = source === 'all' ? 'ALL' : source === 'youtube' ? 'YouTube' : 'Bilibili';
+
+  function stepSource(direction: number) {
+    const next = sources[(sources.indexOf(source) + direction + sources.length) % sources.length];
+    if (page === 'creators') setCreatorPlatform(next);
+    else setFilters({ platform: next });
+  }
+
+  function tune(direction: number) {
+    const links = Array.from(screen.current?.querySelectorAll<HTMLElement>(
+      '.video-title-row h3 a, .creator-discography summary, .creator-discography a, .recent-item a'
+    ) ?? []).filter((link) => link.getClientRects().length);
+    if (!links.length) return;
+    const index = links.indexOf(selected.current!);
+    const next = index < 0 ? (direction > 0 ? 0 : links.length - 1)
+      : Math.min(links.length - 1, Math.max(0, index + direction));
+    selected.current?.removeAttribute('data-tuned');
+    selected.current = links[next];
+    selected.current.setAttribute('data-tuned', '');
+    selected.current.scrollIntoView({ block: 'nearest' });
+    setTuneAngle((angle) => angle + direction * 18);
+  }
+
+  return <div className={'console-stage' + (powered ? ' powered' : '')}>
+    <div className="console">
+      <header className="console-header">
+        <div className="console-brand"><strong>HUSH<span> FM</span></strong><small>ASMR INDEX</small></div>
+        <div className="status-lcd" aria-label="LCD">
+          <div><time>{clock.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false })}</time><span>{powered ? t(pageNames[page]) : 'STANDBY'}</span><span>{lang}</span></div>
+          <div><span>{sourceText}</span><span>{t(category)}</span>{page === 'rankings' && <span>{t(boards.find((item) => item.key === board)!.label)}</span>}</div>
+        </div>
+        <button className="console-power" aria-label="Power" aria-pressed={powered} onClick={() => setPowered(!powered)}><span>⏻</span>POWER</button>
+      </header>
+      <nav className="console-modes" aria-label={t("主导航")}>
+        {nav.map(({key}) => <button key={key} disabled={!ready} aria-pressed={page === key} onClick={() => { location.hash = '/' + key; }}>
+          <small>{{ discover: 'DISCOVER', rankings: 'RANKING', creators: 'CREATORS', saved: 'SAVED', about: 'ABOUT' }[key]}</small>{t(pageNames[key])}
+        </button>)}
+      </nav>
+      <div className="console-bezel">
+      <div ref={screen} className="console-screen" tabIndex={0} onScroll={(event) => setShowTop(event.currentTarget.scrollTop > 350)}
+        onKeyDown={(event) => {
+          if (event.target !== event.currentTarget && !(event.target instanceof HTMLElement && event.target.hasAttribute('data-tuned'))) return;
+          if (event.key === 'ArrowDown' || event.key === 'ArrowUp') { event.preventDefault(); tune(event.key === 'ArrowDown' ? 1 : -1); }
+          if (event.key === 'Enter' && event.target === event.currentTarget && selected.current?.isConnected) selected.current.click();
+        }}>
+      {!powered ? <div className="console-standby"><span>HUSH FM</span><p>{local.language === 'en' ? 'Press POWER to start' : '按 POWER 啟動'.replace('啟動', local.language === 'zh' ? '启动' : '啟動')}</p></div>
+      : !entered ? <section className="entry-gate" aria-labelledby="entry-title"><div className="entry-gate-panel"><div className="entry-gate-top"><span className="entry-gate-brand">静响榜 <small>HUSH INDEX</small></span></div><span className="entry-gate-kicker">NSFW / CONTENT NOTICE</span><h1 id="entry-title">{t("进入前请留意")}</h1><p>{t("本站索引的部分 ASMR 视频及封面可能包含成人向穿搭、裸露腿部或较刺激的内容。点击进入代表你已知悉；视频仍在原平台播放。")}</p><p className="entry-gate-note">{t("如不想浏览此类内容，请不要进入本站。")}</p><button className="button primary entry-gate-enter" type="button" onClick={() => {try {sessionStorage.setItem('hush-nsfw-notice-v1', '1');} catch {} setEntered(true);}}>{t("我已知悉，进入网站")} <ArrowRight size={16} /></button></div></section>
+      : <><main id="content" className="main-content">
       {loading && <div className="load-state"><span className="loading-line" />{t("正在读取内容索引…")}</div>}
       {!loading && loadError && <Empty title={t("暂时无法读取内容")} text={t("请检查网络连接，然后重新尝试。已有收藏仍保存在本机。")} action={<button className="button primary" onClick={() => setReload((n) => n + 1)}>{t("重新加载 ")}<ArrowRight size={16} /></button>} />}
       {!loading && !loadError && data && page === 'discover' && <>
         <div className="page-heading discover-heading"><div><h1>{t("ASMR 视频索引 ")}<span>Browse the collection</span></h1><p>{t("收录 YouTube 与哔哩哔哩的助眠作品。挑选声音，直接前往原平台。")}</p></div><span className="heading-count"><strong>{videos.length}</strong>{t(" 支作品 ")}<i>·</i> {creators.length}{t(" 位创作者")}</span></div>
         <div className="search-shell"><Search size={21} /><input ref={searchInput} type="search" value={f.query} onChange={(e) => setFilters({ query: e.target.value })} placeholder={t("搜索视频或创作者")} aria-label={t("搜索视频或创作者")} />{f.query && <button className="icon-button" aria-label={t("清空搜索")} onClick={() => setFilters({ query: '' })}><X size={18} /></button>}<kbd>/</kbd></div>
-        <div className="filter-main"><div className="platform-switch" role="group" aria-label={t("平台筛选")}>{([['all', '全部平台'], ['bilibili', '哔哩哔哩'], ['youtube', 'YouTube']] as const).map(([key, label]) => <button key={key} className={f.platform === key ? 'selected' : ''} aria-pressed={f.platform === key} onClick={() => setFilters({ platform: key })}>{t(label)}</button>)}</div><div className="category-scroll">{types.map((type) => <button key={type} className={f.category === type ? 'selected' : ''} aria-pressed={f.category === type} onClick={() => setFilters({ category: type })}>{t(type)}</button>)}</div></div>
         <div className="tools-row"><div className="advanced-filters"><Select label={t("时长")} value={f.duration} onChange={(v) => setFilters({ duration: v as Filters['duration'] })} options={durationOptions} /><Select label={t("发布时间")} value={f.period} onChange={(v) => setFilters({ period: v as Filters['period'] })} options={periodOptions} /><label className="female-filter" title={t("仅显示已根据频道自述或人工核实确认的女性创作者；不根据封面或是否露脸判断，未确认的频道暂不显示。")}><input type="checkbox" checked={f.femaleOnly} onChange={(e) => setFilters({ femaleOnly: e.target.checked })} /><span>{t("只看小姐姐")}</span></label></div><button className="mobile-filter-button" onClick={() => setDrawer(true)}><SlidersHorizontal size={17} />{t("更多筛选")}</button><div className="tool-actions"><Select label={t("排序")} value={f.sort} onChange={(v) => setFilters({ sort: v as Filters['sort'] })} options={sortOptions} /><button className="text-button" onClick={() => setRandom(found.length ? found[Math.floor(Math.random() * found.length)] : null)}><Shuffle size={16} />{t("随机发现")}</button><div className="view-switch" role="group" aria-label={t("显示模式")}><button className={local.display === 'grid' ? 'selected' : ''} aria-label={t("网格显示")} aria-pressed={local.display === 'grid'} onClick={() => setLocal((p) => ({ ...p, display: 'grid' }))}><Grid2X2 size={17} /></button><button className={local.display === 'list' ? 'selected' : ''} aria-label={t("列表显示")} aria-pressed={local.display === 'list'} onClick={() => setLocal((p) => ({ ...p, display: 'list' }))}><List size={18} /></button></div></div></div>
         {f.femaleOnly && <p className="filter-note">{t("仅显示已根据频道自述或人工核实确认的女性创作者；不根据封面或是否露脸判断，未确认的频道暂不显示。")}</p>}
         {random && <div className="random-result"><span>{t("随机发现 / 当前筛选")}</span><strong>{random.title}</strong>{safeExternalUrl(random.url, random.platform, 'video') && <a href={safeExternalUrl(random.url, random.platform, 'video')!} target="_blank" rel="noopener noreferrer" onClick={() => openVideo(random)}>{t("前往原视频 ")}<ArrowRight size={16} /></a>}<button className="icon-button" aria-label={t("关闭随机发现")} onClick={() => setRandom(null)}><X size={18} /></button></div>}
@@ -153,9 +213,31 @@ export default function App() {
       {page === 'about' && <><div className="page-heading"><div><span className="eyebrow">HUSH INDEX / ABOUT</span><h1>{t("关于静响榜")}</h1><p>{t("一个把你带往原平台的 ASMR 内容索引。")}</p></div></div><div className="about-grid"><section><h2>{t("内容怎样入选")}</h2><p>{t("聚合 YouTube 与哔哩哔哩的公开资料，经自动清洗规则过滤非助眠内容与三分钟以下的视频。只看小姐姐依据频道自述或人工核实的创作者身份，不使用封面判断；尚未核实的频道暂不显示。")}</p><p>{t("硬是睡不着依据公开封面识别裸露腿部或较大胆穿搭，与助眠效果、创作者性别无关。自动识别可能有误；本站不会因成人向或刺激程度直接剔除合格作品。")}</p></section><section><h2>{t("榜单怎么算")}</h2><p>{t("B站热榜：0.35 播放 + 0.25 点赞率 + 0.20 收藏率 + 0.20 七日增速，乘以发布时间衰减。上升榜仅收录近 30 天作品：0.70 增速 + 0.15 点赞率 + 0.15 收藏率。长尾榜仅收录超过 30 天作品：0.45 收藏率 + 0.30 点赞率 + 0.25 播放。各分项按候选集归一化；缺少七日快照时增速取 0.5。")}</p><p>{t("YouTube 热门与 B站热门按公开播放量排序。")}</p></section><section><h2>{t("数据与隐私")}</h2><p>{t("本站不提供播放、账号或评论。收藏、筛选偏好及最近访问记录存在浏览器本地，可导入导出。数据更新时间是整份索引的更新时刻，不代表每支视频的收录时间。")}</p></section><section><h2>{t("来源与归属")}</h2><p>{t("视频、封面和创作者信息归原平台及权利人所有。静响榜与 YouTube、哔哩哔哩均无官方关联；平台数据可能有延迟或受访问限制。")}</p><a href="https://github.com/YanLvLab/asmr-rankings" target="_blank" rel="noopener noreferrer">{t("查看 GitHub 项目 ")}<ArrowRight size={16} /></a></section></div></>}
     </main>
     <footer className="site-footer"><div><Brand /><p>{t("安静地发现，然后回到原平台聆听。")}</p>{data && <p className="footer-status">YouTube {formatDate(data.sources.youtube.updatedAt)}{data.sources.youtube.status !== 'live' ? t(' · 暂未更新') : ''}{t("\u3000/\u3000哔哩哔哩 ")}{formatDate(data.sources.bilibili.updatedAt)}{data.sources.bilibili.status !== 'live' ? t(' · 暂未更新') : ''}</p>}</div><div className="footer-links"><a href="#/about">{t("方法与说明")}</a><a href={`${import.meta.env.BASE_URL}privacy.html?lang=${local.language}`}>{t("隐私说明")}</a><a href="https://github.com/YanLvLab/asmr-rankings" target="_blank" rel="noopener noreferrer">GitHub</a><span>{t("与两平台官方无关")}</span></div></footer>
-    {showTop && <button className="back-top" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} aria-label={t("返回顶部")}><ArrowUp size={19} /></button>}
-    <nav className="mobile-nav" aria-label={t("移动端主导航")}>{nav.map(({ key, icon: Icon }) => <a href={`#/${key}`} key={key} className={page === key ? 'active' : ''} aria-current={page === key ? 'page' : undefined}><Icon size={20} /><span>{t(pageNames[key])}</span></a>)}</nav>
+    {showTop && <button className="back-top" onClick={() => screen.current?.scrollTo({ top: 0, behavior: 'smooth' })} aria-label={t("返回顶部")}><ArrowUp size={19} /></button>}
     {drawer && <div className="drawer-backdrop" onClick={() => setDrawer(false)}><section className="filter-drawer" onClick={(e) => e.stopPropagation()} aria-label={t("更多筛选")}><div className="drawer-title"><h2>{t("更多筛选")}</h2><button className="icon-button" onClick={() => setDrawer(false)} aria-label={t("关闭筛选")}><X size={21} /></button></div><Select label={t("时长")} value={f.duration} onChange={(v) => setFilters({ duration: v as Filters['duration'] })} options={durationOptions} /><Select label={t("发布时间")} value={f.period} onChange={(v) => setFilters({ period: v as Filters['period'] })} options={periodOptions} /><Select label={t("排序")} value={f.sort} onChange={(v) => setFilters({ sort: v as Filters['sort'] })} options={sortOptions} /><label className="female-filter" title={t("仅显示已根据频道自述或人工核实确认的女性创作者；不根据封面或是否露脸判断，未确认的频道暂不显示。")}><input type="checkbox" checked={f.femaleOnly} onChange={(e) => setFilters({ femaleOnly: e.target.checked })} /><span>{t("只看小姐姐")}</span></label><button className="button primary" onClick={() => setDrawer(false)}>{t("查看 ")}{found.length}{t(" 支作品")}</button></section></div>}
+    </>}
+    </div>
+    </div>
+    <div className="console-controls">
+      <Dial label="SOURCE" value={sourceText} step={stepSource} angle={sources.indexOf(source) * 65 - 65} disabled={!ready || !filterMode} />
+      <div className="console-center">
+        <label className="band-track"><span>BAND <b>{t(category)}</b></span><input type="range" min="0" max={Math.max(0, types.length - 1)} step="1" value={typeIndex}
+          aria-label="BAND" aria-valuetext={t(category)} disabled={!ready || !filterMode || types.length < 2}
+          onChange={(event) => { const next = types[Number(event.target.value)]; if (page === 'creators') setCreatorCategory(next); else setFilters({ category: next }); }} /></label>
+        <div className="console-switches">
+          <button onClick={changeLanguage} aria-label="LANG">LANG <b>{lang}</b></button>
+          <button disabled={!ready || page !== 'rankings'} onClick={() => setBoard(boards[(boards.findIndex((item) => item.key === board) + 1) % boards.length].key)}>RANK ›</button>
+          <button disabled={!ready || page !== 'discover' || !found.length} onClick={() => {
+            setRandom(found[Math.floor(Math.random() * found.length)]);
+            screen.current?.scrollTo(0, 0);
+          }}>RANDOM</button>
+        </div>
+      </div>
+      <Dial label="TUNE" value={t(pageNames[page])} step={tune} angle={tuneAngle}
+        press={() => { if (selected.current?.isConnected) selected.current.click(); else tune(1); }}
+        disabled={!ready || loading || page === 'about'} />
+    </div>
+    </div>
     {notice && <div className="toast" role="status">{notice}<button className="icon-button" aria-label={t("关闭提示")} onClick={() => setNotice('')}><X size={16} /></button></div>}
   </div>;
 }

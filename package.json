@@ -21,6 +21,7 @@
     "@huggingface/transformers": "^3.8.1",
     "@vitejs/plugin-react": "latest",
     "lucide-react": "latest",
+    "opencc-js": "^1.4.2",
     "react": "latest",
     "react-dom": "latest",
     "typescript": "latest",

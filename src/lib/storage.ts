@@ -35,7 +35,7 @@ export function normalizeState(value: unknown): LocalState {
   const recent = Array.isArray(input.recent) ? input.recent.filter((item): item is RecentItem => !!item && typeof item === 'object' && validKey(item.key) && typeof item.openedAt === 'string' && !Number.isNaN(Date.parse(item.openedAt))).slice(0, 50) : []
   return { version: 2, savedVideos: strings(input.savedVideos), savedCreators: strings(input.savedCreators), recent,
     rememberRecent: input.rememberRecent !== false, filters: f,
-    display: input.display === 'list' ? 'list' : 'grid', theme: input.theme === 'deep' ? 'deep' : 'midnight', language: input.language === 'en' ? 'en' : 'zh' }
+    display: input.display === 'list' ? 'list' : 'grid', theme: input.theme === 'deep' ? 'deep' : 'midnight', language: input.language === 'en' || input.language === 'zh-Hant' ? input.language : 'zh' }
 }
 
 export function readState(): LocalState {

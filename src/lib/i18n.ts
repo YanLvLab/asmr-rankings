@@ -1,4 +1,7 @@
-export type Language = 'zh' | 'en'
+import { Converter } from 'opencc-js/cn2t'
+
+export type Language = 'zh' | 'zh-Hant' | 'en'
+const traditional = Converter({ from: 'cn', to: 'tw' })
 let currentLanguage: Language = 'zh'
 export function setLanguage(language: Language) { currentLanguage = language }
 export function getLanguage() { return currentLanguage }
@@ -93,9 +96,10 @@ const english: Record<string, string> = {
 }
 
 export function t(value: string): string {
+  if (currentLanguage === 'zh-Hant') return traditional(value)
   if (currentLanguage === 'zh') return value
   const trimmed = value.trim()
-  const translated = english[trimmed]
+  const translated = trimmed === '浏览该创作者的作品' ? 'Browse this creator’s videos' : english[trimmed]
   if (!translated) return value
   return value.replace(trimmed, translated)
 }
