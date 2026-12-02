@@ -1,6 +1,6 @@
 # 静响榜 · HUSH INDEX
 
-[打开线上稳定版](https://yanlvlab.github.io/asmr-rankings/) · [GitHub 仓库](https://github.com/YanLvLab/asmr-rankings)
+[打开线上 V5](https://yanlvlab.github.io/asmr-rankings/?v=cda700e#/discover) · [GitHub 仓库](https://github.com/YanLvLab/asmr-rankings)
 
 静响榜是 YouTube 与哔哩哔哩 ASMR 内容的静态索引站。搜索、筛选、收藏作品，然后直接前往原平台观看。本站没有账号、站内播放器或后端服务。
 
