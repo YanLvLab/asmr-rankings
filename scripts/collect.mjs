@@ -265,7 +265,7 @@ function candidateStillQualifies(video) {
   }).length === 0
 }
 
-function mergeVideos(previousVideos = [], freshVideos = [], platform, capturedAt) {
+export function mergeVideos(previousVideos = [], freshVideos = [], platform, capturedAt) {
   const byId = new Map()
   for (const video of previousVideos) {
     if (video.durationSeconds >= 180 && candidateStillQualifies(video)) byId.set(video.id, video)
@@ -274,9 +274,19 @@ function mergeVideos(previousVideos = [], freshVideos = [], platform, capturedAt
   for (const video of freshVideos) {
     freshIds.add(video.id)
     const previous = byId.get(video.id)
+    const sameCover = previous?.coverReview?.status === 'verified' &&
+      previous.coverReview.thumbnail === previous.thumbnail &&
+      (() => {
+        try { return new URL(previous.thumbnail).pathname === new URL(video.thumbnail).pathname }
+        catch { return previous.thumbnail === video.thumbnail }
+      })()
     byId.set(video.id, {
       ...previous,
       ...video,
+      categories: sameCover
+        ? [...new Set([...(video.categories || []), ...((previous.categories || []).filter((category) => category === '硬是睡不着'))])]
+        : video.categories,
+      coverReview: sameCover ? previous.coverReview : undefined,
       favorites: Number(video.favorites || 0) > 0 ? video.favorites : previous?.favorites,
       history: previous?.history || video.history,
       scores: previous?.scores,
@@ -370,4 +380,4 @@ async function main() {
   await fs.writeFile(outputPath, `${JSON.stringify(annotateHostProfiles(next), null, 2)}\n`, 'utf8')
 }
 
-await main()
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await main()

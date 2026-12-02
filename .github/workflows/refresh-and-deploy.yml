@@ -65,6 +65,7 @@ jobs:
         env:
           MAX_YOUTUBE_VIDEOS: '240'
           LIBRARY_LIMIT_PER_PLATFORM: '5000'
+          YOUTUBE_SEARCH_QUERIES: 'ASMR sleep thigh tapping|ASMR sleep stockings roleplay|ASMR bedtime maid roleplay'
         run: npm run collect:youtube
 
       - name: Cache cover model

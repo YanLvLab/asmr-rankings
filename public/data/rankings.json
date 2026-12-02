@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T15:38:35.384Z",
+  "generatedAt": "2026-12-02T01:41:39.868Z",
   "lookbackDays": 3650,
   "sources": {
     "youtube": {
       "status": "live",
-      "updatedAt": "2026-12-01T10:07:09.536Z",
-      "note": "公开页面无密钥采集；本次新增/更新 0 条"
+      "updatedAt": "2026-12-02T01:41:39.868Z",
+      "note": "公开页面无密钥采集；本次新增/更新 47 条"
     },
     "bilibili": {
       "status": "live",
@@ -255,6 +255,34 @@
           "典型 ASMR 触发"
         ],
         "femaleHost": false
+      },
+      {
+        "id": "eligMNZsAPw",
+        "platform": "youtube",
+        "title": "Healing Sleep Cafe🌙 / ASMR Sleep Care Service",
+        "description": "11:52 in the sleep room 20:13 hand movement 34:19 hair touching & brushing 42:09 scalp massage 50:36 brushing your face 56:34 ear cleaning 01:01:19 face massage Hi everyone! This is Latte :) In this video you are going to have some relaxing sleep care service ",
+        "url": "https://www.youtube.com/watch?v=eligMNZsAPw",
+        "thumbnail": "https://i.ytimg.com/vi_webp/eligMNZsAPw/maxresdefault.webp",
+        "creatorId": "UCQe2Y7V-C9bNMAcCJCBvzQQ",
+        "creatorName": "Latte ASMR",
+        "publishedAt": "2018-02-10T00:14:30.000Z",
+        "durationSeconds": 4088,
+        "views": 9970088,
+        "likes": 101408,
+        "comments": 0,
+        "categories": [
+          "掏耳",
+          "角色扮演",
+          "刷麦"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "耳部触发音",
+          "典型 ASMR 触发"
+        ],
+        "femaleHost": true
       },
       {
         "id": "J1g63xItZcc",
@@ -788,6 +816,31 @@
         "femaleHost": true
       },
       {
+        "id": "NUVOlP93QPQ",
+        "platform": "youtube",
+        "title": "ASMR 💤 2 Maids Relaxing Sleep 😴💤",
+        "description": "2 maids going to make sure you sleep well tonight, good night 💤",
+        "url": "https://www.youtube.com/watch?v=NUVOlP93QPQ",
+        "thumbnail": "https://i.ytimg.com/vi/NUVOlP93QPQ/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDzRgLGUz5umh30_rsHwJx6C6Ja7Q",
+        "creatorId": "UC1ml8mqcwOA0UHFwSPbu2vg",
+        "creatorName": "ASMR Zheng",
+        "publishedAt": "2023-06-15T13:07:23.000Z",
+        "durationSeconds": 980,
+        "views": 2420657,
+        "likes": 25545,
+        "comments": 0,
+        "categories": [
+          "综合触发"
+        ],
+        "screeningConfidence": 88,
+        "screeningReasons": [
+          "达到 3 分钟收录门槛",
+          "明确睡眠意图",
+          "放松用途"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "4MiMWsBXotQ",
         "platform": "youtube",
         "title": "ASMR Sleep Instantly ~ Deep Brain Triggers For Sleep (ASMR No Talking)",
@@ -893,6 +946,33 @@
           "明确睡眠意图",
           "低刺激声音形式",
           "典型 ASMR 触发"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "N0OCfanHSG0",
+        "platform": "youtube",
+        "title": "ASMR Tapping on KU100 and Chit Chat",
+        "description": "Hello everyone! I'm Hatomugi🐈 In today's video, I'm chatting in a whisper while tapping on the KU100. I look forward to working with you in 2023✨ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ ⏰Time Stamp: 00:00 Greetings & how to spend early January 10:36 The December project changes to",
+        "url": "https://www.youtube.com/watch?v=N0OCfanHSG0",
+        "thumbnail": "https://i.ytimg.com/vi_webp/N0OCfanHSG0/maxresdefault.webp?v=63cbd42e",
+        "creatorId": "UCue0AhOm8SARARIcT-0mE1w",
+        "creatorName": "Hatomugi ASMR",
+        "publishedAt": "2023-01-21T13:00:10.000Z",
+        "durationSeconds": 4072,
+        "views": 2180045,
+        "likes": 18373,
+        "comments": 0,
+        "categories": [
+          "耳语",
+          "敲击"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确助眠意图",
+          "明确睡眠意图",
+          "低刺激声音形式"
         ],
         "femaleHost": false
       },
@@ -1159,6 +1239,41 @@
           "典型 ASMR 触发"
         ],
         "femaleHost": false
+      },
+      {
+        "id": "5mPvj85fpFk",
+        "platform": "youtube",
+        "title": "TK-TK-TK FROM EAR TO EAR | asmr with the sounds of nature",
+        "description": "There’s a lot to discover. Just look closely https://www.instagram.com/velvety_asmr CUSTOM VIDEOS - https://buymeacoffee.com/belochka/commissions EMAIL FOR COLLABS - velvety.commercial@gmail.com",
+        "url": "https://www.youtube.com/watch?v=5mPvj85fpFk",
+        "thumbnail": "https://i.ytimg.com/vi_webp/5mPvj85fpFk/maxresdefault.webp",
+        "creatorId": "UC_q5_hnUvXJmqjClyxdwznA",
+        "creatorName": "velvety ASMR",
+        "publishedAt": "2025-06-04T19:53:56.000Z",
+        "durationSeconds": 3385,
+        "views": 1614701,
+        "likes": 21275,
+        "comments": 0,
+        "categories": [
+          "综合触发",
+          "硬是睡不着"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "耳部触发音",
+          "放松用途"
+        ],
+        "femaleHost": false,
+        "coverReview": {
+          "version": "manual-v2",
+          "thumbnail": "https://i.ytimg.com/vi_webp/5mPvj85fpFk/maxresdefault.webp",
+          "status": "verified",
+          "match": true,
+          "confidence": 1,
+          "checkedAt": "2026-12-02T01:46:15.645Z"
+        }
       },
       {
         "id": "_2IWGiVB2AI",
@@ -1513,6 +1628,31 @@
         "femaleHost": true
       },
       {
+        "id": "L0mVYNnVO2M",
+        "platform": "youtube",
+        "title": "숙면을 위한 조용하고 편안한 1:1 수면 검사 ASMR 📋🩺 | Sleep Doctor Roleplay for Sleep",
+        "description": "안녕하세요. 여러분 오늘은 1:1 수면 검사 롤플레이를 가지고 왔어요. This video is a sleep doctor roleplay featuring a gentle medical checkup to help you sleep. 조용하고 편안한 검사 소리, 나즈막한 목소리로 여러분의 숙면을 도와드리고 싶어서 준비했어요 ! 불면증이 있거나 잠들기 어려운 밤, 이 영상이 여러분의 수면 유도에 조금이나마 도움이 되길 바라며... 오늘도 편안한 밤 되길 바랄게요",
+        "url": "https://www.youtube.com/watch?v=L0mVYNnVO2M",
+        "thumbnail": "https://i.ytimg.com/vi/L0mVYNnVO2M/maxresdefault.jpg",
+        "creatorId": "UCe7NidSvGNk8P3m5pI7oMVw",
+        "creatorName": "Rang ASMR",
+        "publishedAt": "2025-05-11T13:00:36.000Z",
+        "durationSeconds": 2759,
+        "views": 1241346,
+        "likes": 15196,
+        "comments": 0,
+        "categories": [
+          "角色扮演"
+        ],
+        "screeningConfidence": 88,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "沉浸式角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "_P1ah40ZIkM",
         "platform": "youtube",
         "title": "ASMR Tapping Video – 1 Hour Of Relaxing Sounds to Help You Sleep",
@@ -1768,6 +1908,33 @@
           "明确睡眠意图",
           "低刺激声音形式",
           "典型 ASMR 触发"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "73m4vPIqrEs",
+        "platform": "youtube",
+        "title": "French maid helps you relax 🍷 | Wholesome | Bath | Hair Strokes | Poems | Humming | Part 1",
+        "description": "A cute French maid (✨real✨ accent included) helps you unwind in your mansion after a long day. She presents you with a tasty meal and a glass of the finest cognac, runs a bath for you and reads you some poems in French before humming you to sleep... ⚠️ This is",
+        "url": "https://www.youtube.com/watch?v=73m4vPIqrEs",
+        "thumbnail": "https://i.ytimg.com/vi/73m4vPIqrEs/maxresdefault.jpg",
+        "creatorId": "UCvkeDkgV5015Egqdf8U02Nw",
+        "creatorName": "Message in a bottle ASMR",
+        "publishedAt": "2024-02-11T18:00:06.000Z",
+        "durationSeconds": 1824,
+        "views": 907645,
+        "likes": 12511,
+        "comments": 0,
+        "categories": [
+          "角色扮演",
+          "刷麦"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "典型 ASMR 触发",
+          "放松用途"
         ],
         "femaleHost": false
       },
@@ -2312,6 +2479,32 @@
         "femaleHost": true
       },
       {
+        "id": "1uV2P6TQdqA",
+        "platform": "youtube",
+        "title": "ASMR Ultimate Tingly Deep Brain Penetrating Tapping for Better Sleep 😴",
+        "description": "Today is an ASMR video where the tapping sound moves left and right inside your head ⚡️ Listening with earphones or headphones is more enjoyable 🎧✨ 【Brain Penetration ASMR Playlist】 https://youtube.com/playlist?list=PLRChxMJ6CyUfxKPXuEnFXZIK8L4_WGJdd&si=8sx-o",
+        "url": "https://www.youtube.com/watch?v=1uV2P6TQdqA",
+        "thumbnail": "https://i.ytimg.com/vi_webp/1uV2P6TQdqA/maxresdefault.webp",
+        "creatorId": "UCmZb4LwQRhEzZX5Uqpcqziw",
+        "creatorName": "Coromo Sara. ASMR",
+        "publishedAt": "2025-01-18T02:00:01.000Z",
+        "durationSeconds": 4781,
+        "views": 589265,
+        "likes": 9137,
+        "comments": 0,
+        "categories": [
+          "敲击"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "耳部触发音",
+          "典型 ASMR 触发"
+        ],
+        "femaleHost": true
+      },
+      {
         "id": "XCNOIunb2JI",
         "platform": "youtube",
         "title": "ASMR To Make You Sleep 😴 (you can close your eyes)",
@@ -2662,6 +2855,33 @@
         "femaleHost": true
       },
       {
+        "id": "z-nDyWw7MZw",
+        "platform": "youtube",
+        "title": "asmr personal attention to help you fall asleep... (emily black)",
+        "description": "in today's ASMR video, let me help you fall asleep with some personal attention and positive affirmations :) Follow my ASMR Instagram : https://www.instagram.com/emilyblackasmr",
+        "url": "https://www.youtube.com/watch?v=z-nDyWw7MZw",
+        "thumbnail": "https://i.ytimg.com/vi_webp/z-nDyWw7MZw/maxresdefault.webp",
+        "creatorId": "UCMQL-d-Qkza_ltikkBXbQHQ",
+        "creatorName": "Emily Black ASMR",
+        "publishedAt": "2025-08-25T18:00:00.000Z",
+        "durationSeconds": 1207,
+        "views": 509411,
+        "likes": 8758,
+        "comments": 0,
+        "categories": [
+          "耳语",
+          "角色扮演"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "沉浸式角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "soJBYH4zTuA",
         "platform": "youtube",
         "title": "Relaxing ASMR Personal Attention for Sleep",
@@ -2801,6 +3021,60 @@
         "femaleHost": false
       },
       {
+        "id": "SxdGWSKxxhA",
+        "platform": "youtube",
+        "title": "ASMR Sleep Clinic 💤 Hi-Tech Doctor Exam Roleplay in 4K",
+        "description": "Soft-spoken sleep doctor will perform tingly tests using a high-tech computer to help determine what will help you fall asleep faster so you get a deep, relaxing sleep. Personal attention with soft talking male voice and whispering. My first ASMR video in 4K. ",
+        "url": "https://www.youtube.com/watch?v=SxdGWSKxxhA",
+        "thumbnail": "https://i.ytimg.com/vi/SxdGWSKxxhA/maxresdefault.jpg",
+        "creatorId": "UCbIEbDwsCk2eLXcncOYvN5g",
+        "creatorName": "Tom Who ASMR",
+        "publishedAt": "2024-07-08T21:00:14.000Z",
+        "durationSeconds": 2547,
+        "views": 479596,
+        "likes": 10980,
+        "comments": 0,
+        "categories": [
+          "耳语",
+          "角色扮演"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "放松用途"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "Sndkw-Mo5bA",
+        "platform": "youtube",
+        "title": "【ASMR】ASMR Sleep Clinic 💤 Testing Various Triggers On You To Help You Drift Off",
+        "description": "Using the Seraph Pro Mic in this stream. Get 10% off your \"Seraph Pro Binaural Microphone\" here: https://www.halomics.com/discount/REMV4MIRAI?redirect=%2Fcollections%2Fmicrophones or use code: REMV4MIRAI I'm officially partnered with Halo Mics! If you're looki",
+        "url": "https://www.youtube.com/watch?v=Sndkw-Mo5bA",
+        "thumbnail": "https://i.ytimg.com/vi/Sndkw-Mo5bA/maxresdefault.jpg?v=68647645",
+        "creatorId": "UCbZZlqASU668-wyW1K2kYBw",
+        "creatorName": "REM Kanashibari Ch.【V4Mirai】",
+        "publishedAt": "2025-07-01T23:59:11.000Z",
+        "durationSeconds": 4254,
+        "views": 469807,
+        "likes": 5945,
+        "comments": 0,
+        "categories": [
+          "耳语",
+          "角色扮演"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "典型 ASMR 触发"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "CFr2HU1sgMc",
         "platform": "youtube",
         "title": "ASMR Cranial Nerve Exam EYES CLOSED 😴 For Deep Sleep",
@@ -2821,6 +3095,33 @@
         "screeningReasons": [
           "适合长时间收听",
           "明确睡眠意图"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UW3mcuiZeKM",
+        "platform": "youtube",
+        "title": "Secret Spy Suit Tailor Measuring | James Bond ASMR Roleplay",
+        "description": "Check out my Gaming Channel HERE: @RespawnRyan117 007 First Light Gameplay HERE: https://youtu.be/Y15cv4KTAoM?si=TEzUDcrDZrcqwCFI Agent 007 needs a new suit and gadgets for their next mission! Please step into MI6 HQ and get yourself measured! If you're in the",
+        "url": "https://www.youtube.com/watch?v=UW3mcuiZeKM",
+        "thumbnail": "https://i.ytimg.com/vi/UW3mcuiZeKM/maxresdefault.jpg",
+        "creatorId": "UCY9Unx7HBAhKO5Eg4PBw8hg",
+        "creatorName": "The ASMR Ryan",
+        "publishedAt": "2026-06-02T21:00:13.000Z",
+        "durationSeconds": 2964,
+        "views": 464393,
+        "likes": 9839,
+        "comments": 0,
+        "categories": [
+          "敲击",
+          "角色扮演"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "典型 ASMR 触发",
+          "放松用途"
         ],
         "femaleHost": false
       },
@@ -3098,6 +3399,31 @@
         "femaleHost": true
       },
       {
+        "id": "sMfRsodtJs0",
+        "platform": "youtube",
+        "title": "ASMR | Twin Maids Prepare You For Sleep (Roleplay)",
+        "description": "#asmr #sleep Synopsis: You are a skilled messenger that has been hired by the royal government to deliver a set of important scrolls to a distant location. The night before your journey begins, the maids of the palace help you with your evening rituals. Tomorr",
+        "url": "https://www.youtube.com/watch?v=sMfRsodtJs0",
+        "thumbnail": "https://i.ytimg.com/vi/sMfRsodtJs0/maxresdefault.jpg",
+        "creatorId": "UCIJW9whMGyDK_iMweWSvX-w",
+        "creatorName": "Dreamscape ASMR",
+        "publishedAt": "2022-11-13T20:30:42.000Z",
+        "durationSeconds": 1056,
+        "views": 421577,
+        "likes": 11018,
+        "comments": 0,
+        "categories": [
+          "角色扮演"
+        ],
+        "screeningConfidence": 84,
+        "screeningReasons": [
+          "达到 3 分钟收录门槛",
+          "明确睡眠意图",
+          "沉浸式角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "MHWnSqcWYU0",
         "platform": "youtube",
         "title": "3 hours of ASMR for people who need DEEP sleep 🌙ྀི˚.༘⋆ (no mid-roll ads, no talking)",
@@ -3343,6 +3669,34 @@
         "femaleHost": true
       },
       {
+        "id": "UmQZqIEpIi4",
+        "platform": "youtube",
+        "title": "1 HOUR of Gentle ASMR for Sleep 💙💤 (whispers, tapping, trigger assortment)",
+        "description": "Upgrade your mattress with Helix Sleep! They're running an extended New Year Sale Extended with 20% Off! https://helixsleep.com/sarahlavender Hi guys! This is an extra long, whispered asmr video to help you sleep, relax, tingle, or play in the background! I ho",
+        "url": "https://www.youtube.com/watch?v=UmQZqIEpIi4",
+        "thumbnail": "https://i.ytimg.com/vi_webp/UmQZqIEpIi4/maxresdefault.webp",
+        "creatorId": "UCDwR_uew-XkbO0RjUAgrUug",
+        "creatorName": "Sarah Lavender ASMR",
+        "publishedAt": "2026-01-14T00:00:44.000Z",
+        "durationSeconds": 3597,
+        "views": 387934,
+        "likes": 4849,
+        "comments": 0,
+        "categories": [
+          "耳语",
+          "敲击",
+          "角色扮演"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "耳部触发音"
+        ],
+        "femaleHost": true
+      },
+      {
         "id": "wMmZgoUl3g4",
         "platform": "youtube",
         "title": "3 Hours of Gentle Brushing | Whispered ASMR",
@@ -3448,6 +3802,33 @@
           "放松用途"
         ],
         "femaleHost": true
+      },
+      {
+        "id": "O7heeZ1VQ4s",
+        "platform": "youtube",
+        "title": "ASMR The Most Relaxing Sleep Clinic RP. Layered Sounds, Personal Attention",
+        "description": "Start Speaking a new language in 3 weeks with Babbel 🎉. Get up to 60% OFF your subscription ➡️ Here: https://go.babbel.com/t?bsc=1200m60-youtube-liziasmr-oct-2022 you can subscribe and click 🔔 to get notified when I upload new ASMR videos. ***Ways you can su",
+        "url": "https://www.youtube.com/watch?v=O7heeZ1VQ4s",
+        "thumbnail": "https://i.ytimg.com/vi/O7heeZ1VQ4s/maxresdefault.jpg",
+        "creatorId": "UCite3fyBIq-46XlGxG2NXhQ",
+        "creatorName": "Lizi ASMR",
+        "publishedAt": "2022-10-20T20:00:06.000Z",
+        "durationSeconds": 1865,
+        "views": 354058,
+        "likes": 10364,
+        "comments": 0,
+        "categories": [
+          "耳语",
+          "角色扮演"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "典型 ASMR 触发"
+        ],
+        "femaleHost": false
       },
       {
         "id": "J_QI97SR1nA",
@@ -3591,6 +3972,33 @@
         "femaleHost": true
       },
       {
+        "id": "zHD_M6XxxYc",
+        "platform": "youtube",
+        "title": "ASMR 1h+ Immersive Sleep Clinic Roleplay 🌈😴 (eye & ear checks, tingly trigger boards, etc)",
+        "description": "🌈 welcome to your sleep clinic appointment 😴 today we'll guide you into deep relaxation with a series of calming checks, breathing exercises and soothing ASMR triggers to help you fall asleep this 1 hour immersive roleplay is to help slow your mind, relax yo",
+        "url": "https://www.youtube.com/watch?v=zHD_M6XxxYc",
+        "thumbnail": "https://i.ytimg.com/vi/zHD_M6XxxYc/maxresdefault.jpg",
+        "creatorId": "UCC2xZiqsdhsTd9AaC0achGQ",
+        "creatorName": "Oceans ASMR",
+        "publishedAt": "2026-04-24T19:01:01.000Z",
+        "durationSeconds": 4290,
+        "views": 324598,
+        "likes": 6801,
+        "comments": 0,
+        "categories": [
+          "敲击",
+          "角色扮演"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "典型 ASMR 触发",
+          "放松用途"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "2M_qIZOa6ks",
         "platform": "youtube",
         "title": "ASMR Best Tapping Triggers Collection For Instant Sleep — 3 Hours (No Talking)",
@@ -3667,6 +4075,33 @@
           "耳部触发音"
         ],
         "femaleHost": false
+      },
+      {
+        "id": "MilIxpBn7_g",
+        "platform": "youtube",
+        "title": "ASMR Nurse Exam: EYES CLOSED Edition 🩺 Sleep Triggers",
+        "description": "ASMR Nurse Exam: EYES CLOSED Edition 🩺 Sleep Triggers ►Business Inquiries email: contact@celaine.net ►LIKE, COMMENT & SUBSCRIBE! 🎵 ✨ Listen & Follow Me on All My Social Media! ✨ 🎵 ► 🌐 Websites With All My ASMR Links: https://beacons.ai/celainesasmr ► ⭐ Sub",
+        "url": "https://www.youtube.com/watch?v=MilIxpBn7_g",
+        "thumbnail": "https://i.ytimg.com/vi_webp/MilIxpBn7_g/maxresdefault.webp",
+        "creatorId": "UCxw_JBZaRWtL6JKvyxdUx5g",
+        "creatorName": "Celaine's ASMR",
+        "publishedAt": "2026-11-24T22:00:01.000Z",
+        "durationSeconds": 3723,
+        "views": 317869,
+        "likes": 3959,
+        "comments": 0,
+        "categories": [
+          "耳语",
+          "角色扮演"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "耳部触发音"
+        ],
+        "femaleHost": true
       },
       {
         "id": "ehsCDV7Y2G4",
@@ -3750,6 +4185,34 @@
           "明确睡眠意图",
           "低刺激声音形式",
           "耳部触发音"
+        ],
+        "femaleHost": true
+      },
+      {
+        "id": "BqKdaEPSfoQ",
+        "platform": "youtube",
+        "title": "ASMR Chinese Princess Helps You Sleep Roleplay",
+        "description": "https://linktr.ee/tingtingasmr Let Chinese Princess Tingting help you sleep tonight in this relaxing personal attention filled ASMR. Enjoy a soft spoken voice, tea making, herbal bag face massage, bubble sounds, cotton pads, face touching, wood tapping, and mo",
+        "url": "https://www.youtube.com/watch?v=BqKdaEPSfoQ",
+        "thumbnail": "https://i.ytimg.com/vi_webp/BqKdaEPSfoQ/maxresdefault.webp",
+        "creatorId": "UClqNSqnWeOOUVkzcJFj4rBw",
+        "creatorName": "Tingting ASMR",
+        "publishedAt": "2025-11-04T21:00:10.000Z",
+        "durationSeconds": 1582,
+        "views": 304831,
+        "likes": 9405,
+        "comments": 0,
+        "categories": [
+          "耳语",
+          "敲击",
+          "角色扮演"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "典型 ASMR 触发"
         ],
         "femaleHost": true
       },
@@ -3913,6 +4376,42 @@
         "femaleHost": false
       },
       {
+        "id": "J-TAkXjxyYs",
+        "platform": "youtube",
+        "title": "ASMR Tights Scratching, Pumpkin Tapping & Soft-Spoken Rambling 🎃 *NO MID-ROLL ADS*",
+        "description": "this ASMR video includes fabric scratching on my halloween tights, tapping on a pumpkin, and soft-spoken/whispered rambling. Happy Halloween sleepy peeps!! 🎃🐈‍⬛ ⭐️ Instagram → https://www.instagram.com/sleepysab.asmr/ ⭐️ Patreon → https://www.patreon.com/use",
+        "url": "https://www.youtube.com/watch?v=J-TAkXjxyYs",
+        "thumbnail": "https://i.ytimg.com/vi/J-TAkXjxyYs/maxresdefault.jpg",
+        "creatorId": "UCUOfJtVY2krFtH62fX1-m6Q",
+        "creatorName": "Sleepy Sab ASMR",
+        "publishedAt": "2026-10-26T01:04:41.000Z",
+        "durationSeconds": 1259,
+        "views": 294230,
+        "likes": 4286,
+        "comments": 0,
+        "categories": [
+          "耳语",
+          "敲击",
+          "硬是睡不着"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "典型 ASMR 触发"
+        ],
+        "femaleHost": false,
+        "coverReview": {
+          "version": "manual-v2",
+          "thumbnail": "https://i.ytimg.com/vi/J-TAkXjxyYs/maxresdefault.jpg",
+          "status": "verified",
+          "match": true,
+          "confidence": 1,
+          "checkedAt": "2026-12-02T01:46:15.645Z"
+        }
+      },
+      {
         "id": "1WC0zs2RhNQ",
         "platform": "youtube",
         "title": "Dark ASMR: Personal attention triggers for sleep 💤 ( minimal talking)",
@@ -3939,6 +4438,70 @@
         "femaleHost": true
       },
       {
+        "id": "wfd2htaH1eU",
+        "platform": "youtube",
+        "title": "|ASMR MAID RP| Preparing my Lady for Bed on a Rainy Night 🌧️ (facial care, hair brushing, foot bath)",
+        "description": "Allow me to get my lady ready for bed tonight with an oil facial and milk mask for your delicate skin. Also to loosen the muscles and to ease the mind, let me prepare a nice warm foot soak to help my lady fall asleep 😴. //Timestamps// 0:00-1:47 Preview 1:48-3",
+        "url": "https://www.youtube.com/watch?v=wfd2htaH1eU",
+        "thumbnail": "https://i.ytimg.com/vi_webp/wfd2htaH1eU/maxresdefault.webp",
+        "creatorId": "UC0I98KBJ3FBk1oN6SS2xi1w",
+        "creatorName": "PlainVanillaBean ASMR",
+        "publishedAt": "2022-01-31T04:07:41.000Z",
+        "durationSeconds": 2372,
+        "views": 289099,
+        "likes": 9124,
+        "comments": 0,
+        "categories": [
+          "耳语",
+          "角色扮演",
+          "刷麦",
+          "硬是睡不着"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "典型 ASMR 触发"
+        ],
+        "femaleHost": false,
+        "coverReview": {
+          "version": "manual-v2",
+          "thumbnail": "https://i.ytimg.com/vi_webp/wfd2htaH1eU/maxresdefault.webp",
+          "status": "verified",
+          "match": true,
+          "confidence": 1,
+          "checkedAt": "2026-12-02T01:46:15.645Z"
+        }
+      },
+      {
+        "id": "q1Lb3qRXGjg",
+        "platform": "youtube",
+        "title": "8D ASMR Brain Penetrating🧠 Slow Tapping | 1 Hour for Sleep (No Talking)",
+        "description": "We've reached 150,000 subscribers! ✨️ Thank you so much to everyone who always watches my videos!! 🥰 This time, I've prepared some tapping sounds that slowly move around inside your brain! Please enjoy with your earphones! 🎧️ Sweet dreams...💤 🎵 Spotify htt",
+        "url": "https://www.youtube.com/watch?v=q1Lb3qRXGjg",
+        "thumbnail": "https://i.ytimg.com/vi_webp/q1Lb3qRXGjg/maxresdefault.webp",
+        "creatorId": "UC9CzLe5eHd-Ja0jSrJS-vxw",
+        "creatorName": "tabi ASMR",
+        "publishedAt": "2026-10-13T15:00:31.000Z",
+        "durationSeconds": 5017,
+        "views": 288917,
+        "likes": 3376,
+        "comments": 0,
+        "categories": [
+          "无人声",
+          "敲击"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "典型 ASMR 触发"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "DHeGi44XGUQ",
         "platform": "youtube",
         "title": "4K ASMR | Shift Recalibrates You 🛠️",
@@ -3963,6 +4526,33 @@
           "放松用途"
         ],
         "femaleHost": true
+      },
+      {
+        "id": "jvRYTnxk7LU",
+        "platform": "youtube",
+        "title": "【ASMR】Clumsy Nun Helps You Atone ♥ Oil, Thigh Cupping & More",
+        "description": "You're seeking atonement for your sins, so you seek out a nun at your local church...there's only one on duty, so you'll have to make do with her. But you find yourself getting surprisingly relaxed with her... Hope you enjoy this themed ASMR video pengoons~ As",
+        "url": "https://www.youtube.com/watch?v=jvRYTnxk7LU",
+        "thumbnail": "https://i.ytimg.com/vi_webp/jvRYTnxk7LU/maxresdefault.webp?v=677c6571",
+        "creatorId": "UCvoQO7lOcmlD5WVuOLmCgmQ",
+        "creatorName": "Zenya Hima Ch.",
+        "publishedAt": "2025-01-09T00:00:06.000Z",
+        "durationSeconds": 2599,
+        "views": 280163,
+        "likes": 5706,
+        "comments": 0,
+        "categories": [
+          "耳语",
+          "口腔音"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "典型 ASMR 触发"
+        ],
+        "femaleHost": false
       },
       {
         "id": "o55ymbBLlh8",
@@ -4125,6 +4715,33 @@
         "femaleHost": false
       },
       {
+        "id": "pUQ46DVccrw",
+        "platform": "youtube",
+        "title": "[ASMR] 💙 Your Dandere Maid Helps You Sleep 💤 [Binaural/Hair Brushing]",
+        "description": "Your dandere maid welcomes you home and helps you fall asleep, but she's only able to confess her true feelings for you when you're no longer awake. - new audio! this one was a commission for a maid helping you sleep! i know we just had a maid (and a kuudere) ",
+        "url": "https://www.youtube.com/watch?v=pUQ46DVccrw",
+        "thumbnail": "https://i.ytimg.com/vi/pUQ46DVccrw/maxresdefault.jpg",
+        "creatorId": "UCWDJ7OAQZk4l_tQUV11USXA",
+        "creatorName": "LemonLeafASMR",
+        "publishedAt": "2020-07-03T01:01:45.000Z",
+        "durationSeconds": 1168,
+        "views": 260332,
+        "likes": 5645,
+        "comments": 0,
+        "categories": [
+          "角色扮演",
+          "刷麦"
+        ],
+        "screeningConfidence": 92,
+        "screeningReasons": [
+          "达到 3 分钟收录门槛",
+          "明确睡眠意图",
+          "典型 ASMR 触发",
+          "沉浸式角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "CAbg8Upq1ww",
         "platform": "youtube",
         "title": "ASMR | Whispers and Tapping for Deep Sleep 🌙",
@@ -4179,6 +4796,33 @@
         "femaleHost": true
       },
       {
+        "id": "8-fH0pSNZ5s",
+        "platform": "youtube",
+        "title": "ASMR Tucking You Into Bed ~ Cozy and Warm",
+        "description": "https://linktr.ee/tingtingasmr Let me help you get the best sleep ever tonight in this relaxing personal attention filled ASMR. Enjoy close up whispers, tucking you in, cleaning and pampering your face, lots of face touching and hand movements, relaxing sounds",
+        "url": "https://www.youtube.com/watch?v=8-fH0pSNZ5s",
+        "thumbnail": "https://i.ytimg.com/vi_webp/8-fH0pSNZ5s/maxresdefault.webp",
+        "creatorId": "UClqNSqnWeOOUVkzcJFj4rBw",
+        "creatorName": "Tingting ASMR",
+        "publishedAt": "2026-11-25T00:57:02.000Z",
+        "durationSeconds": 1819,
+        "views": 245460,
+        "likes": 5384,
+        "comments": 0,
+        "categories": [
+          "耳语",
+          "角色扮演"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "放松用途"
+        ],
+        "femaleHost": true
+      },
+      {
         "id": "E_ZZn6St3vw",
         "platform": "youtube",
         "title": "ASMR My Favorite Tapping Collection | 1 Hour for Sleep (No Talking)",
@@ -4206,6 +4850,35 @@
         "femaleHost": false
       },
       {
+        "id": "21eOhwuPTVw",
+        "platform": "youtube",
+        "title": "ASMR Tapping Directly Into Your Brain",
+        "description": "I like to tap on things, can I pls borrow your brain this time? :3 I'll give it back once I'm done with it, I promise!!! ----------------------------------------------------------------------------------------- My website: https://linktr.ee/diddly Twitch: http",
+        "url": "https://www.youtube.com/watch?v=21eOhwuPTVw",
+        "thumbnail": "https://i.ytimg.com/vi_webp/21eOhwuPTVw/maxresdefault.webp",
+        "creatorId": "UCdvYSTbhmzWgWyfGnhet03Q",
+        "creatorName": "Diddly ASMR",
+        "publishedAt": "2026-09-25T22:00:31.000Z",
+        "durationSeconds": 1879,
+        "views": 240356,
+        "likes": 3294,
+        "comments": 0,
+        "categories": [
+          "耳语",
+          "敲击",
+          "角色扮演",
+          "口腔音"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "典型 ASMR 触发"
+        ],
+        "femaleHost": true
+      },
+      {
         "id": "mX08iVlvzWs",
         "platform": "youtube",
         "title": "ASMR Doctor Ear Exam & Cleaning👂🏼 Binaural Brushing For Deep Sleep",
@@ -4231,6 +4904,33 @@
           "典型 ASMR 触发"
         ],
         "femaleHost": false
+      },
+      {
+        "id": "nWWFoZo_eNQ",
+        "platform": "youtube",
+        "title": "ASMR Tapping With Long Nail For Instant Tingles",
+        "description": "Hi everyone! In today’s video, enjoy some super satisfying long nail tapping and scratching on different surfaces. Hope you enjoy! 🤍 My Spotify Nanou ASMR: https://open.spotify.com/artist/2trBlqLudMsagZhxpFKbku My TikTok ASMR: nanouasmrofficial My Dutch vlog ",
+        "url": "https://www.youtube.com/watch?v=nWWFoZo_eNQ",
+        "thumbnail": "https://i.ytimg.com/vi_webp/nWWFoZo_eNQ/maxresdefault.webp",
+        "creatorId": "UCJyZfWrqaGX4nwXGKOEdM6Q",
+        "creatorName": "Nanou ASMR",
+        "publishedAt": "2026-11-22T13:00:38.000Z",
+        "durationSeconds": 2689,
+        "views": 232849,
+        "likes": 3684,
+        "comments": 0,
+        "categories": [
+          "耳语",
+          "敲击"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "典型 ASMR 触发"
+        ],
+        "femaleHost": true
       },
       {
         "id": "YFI8FFIP5ng",
@@ -4692,6 +5392,32 @@
         "femaleHost": false
       },
       {
+        "id": "ZOl16uQABXE",
+        "platform": "youtube",
+        "title": "Paying Off Your Sleep Debt ASMR | Boring Paperwork, Sleep Loss Adjustment, and Accountant Roleplay",
+        "description": "It’s not something anyone enjoys discussing, but it’s time to talk about debt. Not finances, though… Your sleep debt! It’s out of control! In the red (eye)! We need to do something about it. Perhaps this friendly Sleep Debt Loss Adjuster Forensic Accountant AS",
+        "url": "https://www.youtube.com/watch?v=ZOl16uQABXE",
+        "thumbnail": "https://i.ytimg.com/vi/ZOl16uQABXE/maxresdefault.jpg",
+        "creatorId": "UC4eO8gplCQQqD8yvuey1TxQ",
+        "creatorName": "Jimち ASMR",
+        "publishedAt": "2025-08-02T20:00:18.000Z",
+        "durationSeconds": 2128,
+        "views": 184813,
+        "likes": 4964,
+        "comments": 0,
+        "categories": [
+          "角色扮演"
+        ],
+        "screeningConfidence": 96,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "放松用途",
+          "沉浸式角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "pfPBV9DpgjM",
         "platform": "youtube",
         "title": "ASMR Sleep Recovery - Soothing Triggers For Sleep and Tingles (ASMR No Talking)",
@@ -4940,6 +5666,32 @@
         "durationSeconds": 7533,
         "views": 158595,
         "likes": 2909,
+        "comments": 0,
+        "categories": [
+          "角色扮演"
+        ],
+        "screeningConfidence": 96,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "放松用途",
+          "沉浸式角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "yvCiVxfnqmM",
+        "platform": "youtube",
+        "title": "ASMR MAID RP Giving My Lady Her Bedtime Bath (soap, water sounds, soft spoken, personal attention)",
+        "description": "Giving my Lady a nice relaxing rose bath 🥀 in front of the toasty fire. De-stress for the day and have a great night's sleep my Lady 😌 Sorry for being away for some time. Honestly I was in a mental rut. I would have wanted to get this video out sooner but ed",
+        "url": "https://www.youtube.com/watch?v=yvCiVxfnqmM",
+        "thumbnail": "https://i.ytimg.com/vi/yvCiVxfnqmM/maxresdefault.jpg",
+        "creatorId": "UC0I98KBJ3FBk1oN6SS2xi1w",
+        "creatorName": "PlainVanillaBean ASMR",
+        "publishedAt": "2021-01-22T01:15:11.000Z",
+        "durationSeconds": 1622,
+        "views": 158272,
+        "likes": 4694,
         "comments": 0,
         "categories": [
           "角色扮演"
@@ -5417,6 +6169,61 @@
         "femaleHost": false
       },
       {
+        "id": "P9tofSMrXWw",
+        "platform": "youtube",
+        "title": "【 3Dio ASMR 】 THIGH CUPPING | OIL | NO TALKING",
+        "description": "DONOTHON REWARD - 30 minutes of thigh ASMR",
+        "url": "https://www.youtube.com/watch?v=P9tofSMrXWw",
+        "thumbnail": "https://i.ytimg.com/vi/P9tofSMrXWw/maxresdefault.jpg",
+        "creatorId": "UCz_8ztQ9rcu_UpUp0hv7bYw",
+        "creatorName": "Orchid The Orca",
+        "publishedAt": "2025-04-17T10:00:48.000Z",
+        "durationSeconds": 1763,
+        "views": 128228,
+        "likes": 2038,
+        "comments": 0,
+        "categories": [
+          "无人声",
+          "口腔音"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "典型 ASMR 触发"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "Tcj4kiO3RHE",
+        "platform": "youtube",
+        "title": "ASMR 🎀 Lap Pillow Maid | Soft Spoken Deep Ear Cleaning & Eyebrow Plucking",
+        "description": "This is the best VTuber ASMR Lap Pillow Maid | Soft Spoken Deep Ear Cleaning & Eyebrow Plucking of all time. VRChat ASMR. :3 ---------------------------------------------------------------------- ♥ Join Membersheep! https://www.youtube.com/channel/UCkkNp9yS5ND",
+        "url": "https://www.youtube.com/watch?v=Tcj4kiO3RHE",
+        "thumbnail": "https://i.ytimg.com/vi/Tcj4kiO3RHE/maxresdefault.jpg",
+        "creatorId": "UCkkNp9yS5NDzN_VEukrtTaQ",
+        "creatorName": "Sleep Sheep Ch.",
+        "publishedAt": "2026-09-25T23:49:10.000Z",
+        "durationSeconds": 1573,
+        "views": 124617,
+        "likes": 2385,
+        "comments": 0,
+        "categories": [
+          "耳语",
+          "掏耳",
+          "角色扮演"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "耳部触发音"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "4Zlt_G_7JUk",
         "platform": "youtube",
         "title": "[F4A] Soft Girlfriend Helps With Your Insomnia [GF ASMR] [Anxiety Relief] [Stress Relief] Sleep Aid",
@@ -5521,6 +6328,31 @@
           "典型 ASMR 触发"
         ],
         "femaleHost": true
+      },
+      {
+        "id": "Prsc5Fz7Iz0",
+        "platform": "youtube",
+        "title": "【VRChat ASMR/SR3D】A Maid's Loving Haircut ♡ Gentle Visuals, Personal Attention & Pampering for Sleep",
+        "description": "Thanks to your positive reviews, I'm back with another ASMR RP in VRChat! I recorded the video and audio separately so I apologize if it's a bit out of sync with my hand and mouth movements at times. There was less opportunity for camera angles due to the natu",
+        "url": "https://www.youtube.com/watch?v=Prsc5Fz7Iz0",
+        "thumbnail": "https://i.ytimg.com/vi_webp/Prsc5Fz7Iz0/maxresdefault.webp",
+        "creatorId": "UCtYcXOx-gE5RUhL7rd57Ayw",
+        "creatorName": "MadCat Ch. マッドキャット",
+        "publishedAt": "2025-12-11T17:00:51.000Z",
+        "durationSeconds": 1724,
+        "views": 115640,
+        "likes": 2838,
+        "comments": 0,
+        "categories": [
+          "角色扮演"
+        ],
+        "screeningConfidence": 88,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "沉浸式角色扮演"
+        ],
+        "femaleHost": false
       },
       {
         "id": "xFFqJqg3Clo",
@@ -5630,6 +6462,60 @@
           "沉浸式角色扮演"
         ],
         "femaleHost": true
+      },
+      {
+        "id": "kpZeRc1HJlA",
+        "platform": "youtube",
+        "title": "ASMR ♡ Tingly Tapping To Make You So Sleepy",
+        "description": "Hi everyone! I hope you all enjoy these tingly tapping triggers 😴 ❤︎ Brands I love & use ❤︎ 💅 Joyee Nails Discount code: Cashmere15 Link: https://tinyurl.com/23tvqx8a 🌺 Flower Knows Discount code: cashmereasmr Link: https://flowerknowscosmeticsinc.sjv.io/c/",
+        "url": "https://www.youtube.com/watch?v=kpZeRc1HJlA",
+        "thumbnail": "https://i.ytimg.com/vi/kpZeRc1HJlA/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCOV5rKnTE3MhiqNdoMRrykt-bRyA",
+        "creatorId": "UCtbdboqDep1QoZOrNIigMVQ",
+        "creatorName": "Cashmere ASMR",
+        "publishedAt": "2026-11-22T15:45:45.000Z",
+        "durationSeconds": 3523,
+        "views": 103394,
+        "likes": 1057,
+        "comments": 0,
+        "categories": [
+          "敲击"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "典型 ASMR 触发",
+          "放松用途"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "LcQZ0CkfZ-0",
+        "platform": "youtube",
+        "title": "ASMR Sleep 💫 Wooden Sounds on a Rainy Night 🌧️ gentle tapping, sh sh, tk tk, plucking, +",
+        "description": "If you’re looking for ASMR to help you sleep, you’re in the right place. In this video, I created a cozy, dark environment filled with soft wooden sounds and gentle mouth sounds to guide you into deep relaxation and peaceful sleep. Everything was recorded deli",
+        "url": "https://www.youtube.com/watch?v=LcQZ0CkfZ-0",
+        "thumbnail": "https://i.ytimg.com/vi/LcQZ0CkfZ-0/maxresdefault.jpg",
+        "creatorId": "UCLv09I2lBsJ7j4KKgrMvRRw",
+        "creatorName": "Till You Sleep ASMR",
+        "publishedAt": "2025-04-10T19:59:22.000Z",
+        "durationSeconds": 4310,
+        "views": 101547,
+        "likes": 2176,
+        "comments": 0,
+        "categories": [
+          "敲击",
+          "口腔音",
+          "环境音"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "典型 ASMR 触发",
+          "放松用途"
+        ],
+        "femaleHost": false
       },
       {
         "id": "OogBoeWlTMU",
@@ -6006,6 +6892,31 @@
         "femaleHost": false
       },
       {
+        "id": "TgSVkqDD_Pw",
+        "platform": "youtube",
+        "title": "[ASMR F4A] Maid Takes Care of Her Master [Hair Brushing][Sleep Aid][3Dio]",
+        "description": "Hope you all enjoy this one, my silly darlings ^^ Apologies if i sound stuffy! Character Art By: saint_ghoul Script by: Future-witness!!! Absolutely midroll ad free, for your listening pleasure~ I do not make the character art in the thumbnails of my videos. I",
+        "url": "https://www.youtube.com/watch?v=TgSVkqDD_Pw",
+        "thumbnail": "https://i.ytimg.com/vi/TgSVkqDD_Pw/maxresdefault.jpg",
+        "creatorId": "UCYO8gopzJRPK2aSPwV09GLg",
+        "creatorName": "Sillywifi ASMR",
+        "publishedAt": "2026-11-04T00:00:13.000Z",
+        "durationSeconds": 10877,
+        "views": 75487,
+        "likes": 1573,
+        "comments": 0,
+        "categories": [
+          "刷麦"
+        ],
+        "screeningConfidence": 92,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "典型 ASMR 触发"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "dCqMlSEoBKo",
         "platform": "youtube",
         "title": "ASMR Best Tapping Triggers Collection For Deep Sleep & Anxiety Relief (No Talking) — 3 Hour",
@@ -6086,6 +6997,32 @@
           "明确睡眠意图",
           "低刺激声音形式",
           "典型 ASMR 触发"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "BMP4Oue7sEU",
+        "platform": "youtube",
+        "title": "ASMR Maid Realistic Roleplay for Relaxation and Sleep",
+        "description": "This cozy cinematic ASMR video includes realistic roleplay in the atmosphere of old times. Become a patron on Patreon 👉 https://www.patreon.com/asmrtingleplay Other https://www.patreon.com/asmrmania Thank you! 00:00 Intro 01:02 ASMR 02:48 ASMR triggers with t",
+        "url": "https://www.youtube.com/watch?v=BMP4Oue7sEU",
+        "thumbnail": "https://i.ytimg.com/vi/BMP4Oue7sEU/maxresdefault.jpg",
+        "creatorId": "UCghVO_Tw0E_tHyTlycRomEA",
+        "creatorName": "ASMR TinglePlay",
+        "publishedAt": "2022-04-21T21:20:23.000Z",
+        "durationSeconds": 1239,
+        "views": 69793,
+        "likes": 1869,
+        "comments": 0,
+        "categories": [
+          "角色扮演"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "典型 ASMR 触发",
+          "放松用途"
         ],
         "femaleHost": false
       },
@@ -6200,6 +7137,31 @@
         "femaleHost": false
       },
       {
+        "id": "QX294Gxu8Yg",
+        "platform": "youtube",
+        "title": "Strict Maid Insists You Rest ♡ (comfort) (sleep aid) | F4M ASMR",
+        "description": "POV: At this noble estate, you're taken care of by a very dutiful servant who may know you better than you even know yourself.~ CREDIT: Art: Pixiv user 40597659 Script: Lupinstolemyheart on r/ASMR Script Haven 💖",
+        "url": "https://www.youtube.com/watch?v=QX294Gxu8Yg",
+        "thumbnail": "https://i.ytimg.com/vi/QX294Gxu8Yg/maxresdefault.jpg",
+        "creatorId": "UCyRCMSzw2MY2FVEtghDpBAA",
+        "creatorName": "Dreams of Peaches",
+        "publishedAt": "2022-02-04T22:42:53.000Z",
+        "durationSeconds": 505,
+        "views": 59817,
+        "likes": 1891,
+        "comments": 0,
+        "categories": [
+          "角色扮演"
+        ],
+        "screeningConfidence": 84,
+        "screeningReasons": [
+          "达到 3 分钟收录门槛",
+          "明确睡眠意图",
+          "沉浸式角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "QPTd4q7Qjio",
         "platform": "youtube",
         "title": "Guaranteed Sleep ASMR | Professional Bores You To Sleep Roleplay",
@@ -6306,6 +7268,106 @@
         "femaleHost": true
       },
       {
+        "id": "-KYYCTvWryI",
+        "platform": "youtube",
+        "title": "ASMR Sleepy Shark \"Maid\" Is Obsessed With You 🦈 Maid Roleplay, Personal Attention, For sleep",
+        "description": "Hello everyone! In this video, you've hired a maid from the Maid service, Victoria Housekeeping, and they've sent you their finest employee, Ellen Joe, to provide you their services in this Zenless Zone Zero ASMR roleplay for sleep! In this Maid roleplay video",
+        "url": "https://www.youtube.com/watch?v=-KYYCTvWryI",
+        "thumbnail": "https://i.ytimg.com/vi/-KYYCTvWryI/maxresdefault.jpg",
+        "creatorId": "UCci9EeuCNF0_dftBmbyN4iA",
+        "creatorName": "SleepTightWicket ASMR",
+        "publishedAt": "2026-07-30T21:30:05.000Z",
+        "durationSeconds": 1913,
+        "views": 53671,
+        "likes": 1894,
+        "comments": 0,
+        "categories": [
+          "角色扮演"
+        ],
+        "screeningConfidence": 88,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "沉浸式角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "RkEyTIP9-sM",
+        "platform": "youtube",
+        "title": "Maid Soothes you to Sleep during a Storm ASMR",
+        "description": "Thank you for watching! If you enjoyed, please like & subscribe! ❤️👍 💚 Art By: Dreamxiety 💚 Want to support the channel AND get exclusive ASMR? Become a member here: (https://www.youtube.com/channel/UCOkVXNenrZf9oh3tOq5xCeQ/join) ───── ⋆⋅☆⋅⋆ ────────── ⋆⋅☆⋅",
+        "url": "https://www.youtube.com/watch?v=RkEyTIP9-sM",
+        "thumbnail": "https://i.ytimg.com/vi/RkEyTIP9-sM/maxresdefault.jpg",
+        "creatorId": "UCOkVXNenrZf9oh3tOq5xCeQ",
+        "creatorName": "GentleGfASMR",
+        "publishedAt": "2026-11-27T23:00:17.000Z",
+        "durationSeconds": 1506,
+        "views": 52677,
+        "likes": 1403,
+        "comments": 0,
+        "categories": [
+          "角色扮演"
+        ],
+        "screeningConfidence": 88,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "沉浸式角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "XVbjg-44NiY",
+        "platform": "youtube",
+        "title": "ASMR Let Me Serve You (Badly), Master 🎀 Victorian Maid Roleplay, Personal Attention For Sleep",
+        "description": "Hello everyone! In this video, you're being served by Rina, a Maid from Victorian Housekeeping, in this Zenless Zonbe Zero roleplay for sleep! In this Maid Roleplay video, you're parents have sent you a maid from Victoria Housekeeping, Rina, to take care of yo",
+        "url": "https://www.youtube.com/watch?v=XVbjg-44NiY",
+        "thumbnail": "https://i.ytimg.com/vi/XVbjg-44NiY/maxresdefault.jpg",
+        "creatorId": "UCci9EeuCNF0_dftBmbyN4iA",
+        "creatorName": "SleepTightWicket ASMR",
+        "publishedAt": "2026-09-24T21:00:01.000Z",
+        "durationSeconds": 1440,
+        "views": 52289,
+        "likes": 1249,
+        "comments": 0,
+        "categories": [
+          "角色扮演"
+        ],
+        "screeningConfidence": 88,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "沉浸式角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "VqPRpaMtDy0",
+        "platform": "youtube",
+        "title": "older boyfriend carries you to bed [ASMR roleplay] [sleep aid] [shower noises] [cuddling]",
+        "description": "Thanks for waiting up for me, baby. Let's get you to bed :)",
+        "url": "https://www.youtube.com/watch?v=VqPRpaMtDy0",
+        "thumbnail": "https://i.ytimg.com/vi/VqPRpaMtDy0/maxresdefault.jpg",
+        "creatorId": "UClNMZ0tmxdyHMsrvXQ7ATRw",
+        "creatorName": "Simon Hayes ASMR",
+        "publishedAt": "2026-11-24T01:00:22.000Z",
+        "durationSeconds": 1698,
+        "views": 51622,
+        "likes": 770,
+        "comments": 0,
+        "categories": [
+          "角色扮演"
+        ],
+        "screeningConfidence": 88,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "沉浸式角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "OcjHEqKuN9M",
         "platform": "youtube",
         "title": "ASMR ♡✨TAPPING YOU TO SLEEP..🌙😴✨ (DEEP BRAIN MELTING TAPPING + SCRATCHING TINGLES 💤)",
@@ -6385,6 +7447,33 @@
         "femaleHost": false
       },
       {
+        "id": "ZB84shxvZA4",
+        "platform": "youtube",
+        "title": "ASMR Sleep Clinic | Close Your Eyes & Follow My Instructions 🩺💤",
+        "description": "This is the best VTuber ASMR Sleep Clinic | Close Your Eyes & Follow My Instructions of all time. VRChat ASMR. :3 ---------------------------------------------------------------------- ♥ Join Membersheep! https://www.youtube.com/channel/UCkkNp9yS5NDzN_VEukrtTa",
+        "url": "https://www.youtube.com/watch?v=ZB84shxvZA4",
+        "thumbnail": "https://i.ytimg.com/vi_webp/ZB84shxvZA4/maxresdefault.webp",
+        "creatorId": "UCkkNp9yS5NDzN_VEukrtTaQ",
+        "creatorName": "Sleep Sheep Ch.",
+        "publishedAt": "2026-11-28T11:23:19.000Z",
+        "durationSeconds": 2054,
+        "views": 44061,
+        "likes": 1326,
+        "comments": 0,
+        "categories": [
+          "耳语",
+          "角色扮演"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "沉浸式角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "jsI_2o9HYG8",
         "platform": "youtube",
         "title": "Clingy Elf Best Friend Shares Her Sleeping Bag (And Her Feelings!) | ASMR Roleplay",
@@ -6408,6 +7497,67 @@
           "沉浸式角色扮演"
         ],
         "femaleHost": false
+      },
+      {
+        "id": "jhHvCUpLePM",
+        "platform": "youtube",
+        "title": "ASMR SLEEP MAID ❤︎ Turndown Service, Luxury Scottish Hotel",
+        "description": "Welcome to this luxury hotel in the Scottish Highlands where this sleep maid will perform the turndown service and help you fall fast asleep. This video is intended to calm your anxieties, relieve stress and help you sleep. ____________________________________",
+        "url": "https://www.youtube.com/watch?v=jhHvCUpLePM",
+        "thumbnail": "https://i.ytimg.com/vi_webp/jhHvCUpLePM/maxresdefault.webp",
+        "creatorId": "UCLcyg3kjSwlUxjnQhSMqfmg",
+        "creatorName": "Scottish Murmurs ASMR",
+        "publishedAt": "2024-11-13T22:00:20.000Z",
+        "durationSeconds": 1773,
+        "views": 40738,
+        "likes": 1283,
+        "comments": 0,
+        "categories": [
+          "耳语",
+          "角色扮演"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "耳部触发音"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "ZP1zm32wH_E",
+        "platform": "youtube",
+        "title": "ASMR Sleepy Thigh-High Sock Scratching 💤 Long Nails & Floor Sounds",
+        "description": "🏆 PATREON — exclusive videos → https://www.patreon.com/VelvetNightASMR ⭐️ YouTube Membership — join for badges & channel perks → youtube.com/@VelvetNighttASMR/join ☕️ Tip Jar → paypal.me/VelvetNightASMR 💌 Email: velvetnightasmr@gmail.com",
+        "url": "https://www.youtube.com/watch?v=ZP1zm32wH_E",
+        "thumbnail": "https://i.ytimg.com/vi_webp/ZP1zm32wH_E/maxresdefault.webp",
+        "creatorId": "UCKNb6scEPZYnFrtmA3J5jUw",
+        "creatorName": "VelvetNight ASMR",
+        "publishedAt": "2026-07-20T23:00:01.000Z",
+        "durationSeconds": 632,
+        "views": 40599,
+        "likes": 749,
+        "comments": 0,
+        "categories": [
+          "综合触发",
+          "硬是睡不着"
+        ],
+        "screeningConfidence": 88,
+        "screeningReasons": [
+          "达到 3 分钟收录门槛",
+          "明确睡眠意图",
+          "典型 ASMR 触发"
+        ],
+        "femaleHost": false,
+        "coverReview": {
+          "version": "manual-v2",
+          "thumbnail": "https://i.ytimg.com/vi_webp/ZP1zm32wH_E/maxresdefault.webp",
+          "status": "verified",
+          "match": true,
+          "confidence": 1,
+          "checkedAt": "2026-12-02T01:46:15.645Z"
+        }
       },
       {
         "id": "jxMeGgNO8oQ",
@@ -6459,6 +7609,32 @@
           "明确睡眠意图",
           "典型 ASMR 触发",
           "沉浸式角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "U2QcH0juovQ",
+        "platform": "youtube",
+        "title": "轩子的双重助眠体验：ASMR触发音与雨声助眠 Xuan Zi's Dual Sleep Aid Experience: ASMR Triggers with Rain Sounds",
+        "description": "Hello everyone, I am ASMR host Xuanzi, and here I will bring you a comfortable and relaxing ASMR experience.",
+        "url": "https://www.youtube.com/watch?v=U2QcH0juovQ",
+        "thumbnail": "https://i.ytimg.com/vi/U2QcH0juovQ/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAfKE8zJ0nL2JQqpB5Boej1Zd_TIQ",
+        "creatorId": "UCk-8OcfL5KCsNKe1TL0V4nA",
+        "creatorName": "轩子巨2兔（轩子老师）",
+        "publishedAt": "2024-06-01T22:57:46.000Z",
+        "durationSeconds": 5576,
+        "views": 32511,
+        "likes": 664,
+        "comments": 0,
+        "categories": [
+          "环境音"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确助眠意图",
+          "明确睡眠意图",
+          "典型 ASMR 触发"
         ],
         "femaleHost": false
       },
@@ -6643,6 +7819,31 @@
           "明确睡眠意图",
           "低刺激声音形式",
           "典型 ASMR 触发"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "Mnk5dyPzE9c",
+        "platform": "youtube",
+        "title": "ASMR French maid gives you personal attention (sleep aid, positive affirmation)",
+        "description": "Members-only audios : https://bit.ly/AudiosJuicyMeela Donate : https://bit.ly/DonateJuicyMeela ASMR Playlist : https://www.youtube.com/playlist?list=PL1qXVf8-TKRbwdFe_xOI9VpiaKEbJrryP Hi I'm JuicyMeela, an Orange turned into a vtuber and now I do ASMR audios w",
+        "url": "https://www.youtube.com/watch?v=Mnk5dyPzE9c",
+        "thumbnail": "https://i.ytimg.com/vi/Mnk5dyPzE9c/maxresdefault.jpg",
+        "creatorId": "UCSAqJwWzeH15tRgWxWhE4VA",
+        "creatorName": "JuicyMeela",
+        "publishedAt": "2026-05-17T19:00:26.000Z",
+        "durationSeconds": 1955,
+        "views": 28819,
+        "likes": 963,
+        "comments": 0,
+        "categories": [
+          "角色扮演"
+        ],
+        "screeningConfidence": 88,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "沉浸式角色扮演"
         ],
         "femaleHost": false
       },
@@ -6973,6 +8174,66 @@
         "femaleHost": true
       },
       {
+        "id": "cyNUffIeOjU",
+        "platform": "youtube",
+        "title": "ASMR Maid Roleplay for Sleep (Servant, Historical, Cinematic, Realistic)",
+        "description": "Watch a realistic cinematic almost historical ASMR maid roleplay. Become a patron 👉 https://patreon.com/asmrtingleplay This video is a realistic role play for sleep, relaxation and ASMR tingles. Put on your headphones to feel ASMR sounds for the best tingles.",
+        "url": "https://www.youtube.com/watch?v=cyNUffIeOjU",
+        "thumbnail": "https://i.ytimg.com/vi/cyNUffIeOjU/maxresdefault.jpg",
+        "creatorId": "UCghVO_Tw0E_tHyTlycRomEA",
+        "creatorName": "ASMR TinglePlay",
+        "publishedAt": "2024-06-19T22:07:20.000Z",
+        "durationSeconds": 435,
+        "views": 17222,
+        "likes": 605,
+        "comments": 0,
+        "categories": [
+          "角色扮演"
+        ],
+        "screeningConfidence": 92,
+        "screeningReasons": [
+          "达到 3 分钟收录门槛",
+          "明确睡眠意图",
+          "放松用途",
+          "沉浸式角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "MO6LN5FGq0E",
+        "platform": "youtube",
+        "title": "轩子ASMR 互动轻语助眠#46",
+        "description": "",
+        "url": "https://www.youtube.com/watch?v=MO6LN5FGq0E",
+        "thumbnail": "https://i.ytimg.com/vi/MO6LN5FGq0E/maxresdefault.jpg",
+        "creatorId": "UCk-8OcfL5KCsNKe1TL0V4nA",
+        "creatorName": "轩子巨2兔（轩子老师）",
+        "publishedAt": "2025-01-26T14:56:23.000Z",
+        "durationSeconds": 1774,
+        "views": 8923,
+        "likes": 81,
+        "comments": 0,
+        "categories": [
+          "耳语",
+          "硬是睡不着"
+        ],
+        "screeningConfidence": 96,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确助眠意图",
+          "低刺激声音形式"
+        ],
+        "femaleHost": false,
+        "coverReview": {
+          "version": "manual-v2",
+          "thumbnail": "https://i.ytimg.com/vi/MO6LN5FGq0E/maxresdefault.jpg",
+          "status": "verified",
+          "match": true,
+          "confidence": 1,
+          "checkedAt": "2026-12-02T01:46:15.645Z"
+        }
+      },
+      {
         "id": "NM0K50KwAKc",
         "platform": "youtube",
         "title": "剧情向ASMR【小护士的耳道清洁】！高能不间断酥麻温柔触发音ASMR | 轩子ASMR#91 #relax #助眠 #asmr #治愈",
@@ -7065,6 +8326,33 @@
           "confidence": 1,
           "checkedAt": "2026-12-01T15:24:05.245Z"
         }
+      },
+      {
+        "id": "ukDk0lSYwqI",
+        "platform": "youtube",
+        "title": "【ASMR RP】Your Maid's Birthday Wish [F4M] [Maid x Master] [Forbidden Crush] [Sleep Aid]",
+        "description": "\"I always get what I want.\" Triggers: personal attention, soft spoken, hairbrushing Headphones are heavily recommended. #Vtuber #ENVtuber #ASMRRP #ASMRRoleplay ━━━━━━━━━ ღ ━━━━━━━━━ Hi! I'm your personal Sleepy ex-NEET Demon Vtuber who ditches her job to play ",
+        "url": "https://www.youtube.com/watch?v=ukDk0lSYwqI",
+        "thumbnail": "https://i.ytimg.com/vi/ukDk0lSYwqI/maxresdefault.jpg",
+        "creatorId": "UCAivmkXQv6Nrp-HLQsS1YWw",
+        "creatorName": "AkuNEET",
+        "publishedAt": "2025-08-12T18:01:00.000Z",
+        "durationSeconds": 743,
+        "views": 6865,
+        "likes": 219,
+        "comments": 0,
+        "categories": [
+          "角色扮演",
+          "刷麦"
+        ],
+        "screeningConfidence": 92,
+        "screeningReasons": [
+          "达到 3 分钟收录门槛",
+          "明确睡眠意图",
+          "典型 ASMR 触发",
+          "沉浸式角色扮演"
+        ],
+        "femaleHost": false
       },
       {
         "id": "9aDhKbzetTA",
@@ -7680,6 +8968,41 @@
           "match": true,
           "confidence": 1,
           "checkedAt": "2026-12-01T15:24:05.245Z"
+        }
+      },
+      {
+        "id": "y9mfmncGhiM",
+        "platform": "youtube",
+        "title": "ASMR: Thigh high boots & fishnet stockings. Tapping| Walking sounds. For relaxing, anxiety, sleep.",
+        "description": "Tips are appreciated. CashApp $SouthernPedi2 Email southernpedi@gmail.com #legs​ #barbie​ #barefoot​ #viewerrequest​ #viralvideo​ #views_viral_video_subscribers_grow​ Subscribe for foot play, relaxing sounds, and a whole world of feet focused pleasure. Want mo",
+        "url": "https://www.youtube.com/watch?v=y9mfmncGhiM",
+        "thumbnail": "https://i.ytimg.com/vi/y9mfmncGhiM/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDHCjdAoV66E8iCXdNusEEyTtE3Rw",
+        "creatorId": "UCagKpKy3HvkZbGgt79mcafw",
+        "creatorName": "Southern Pedi ASMR",
+        "publishedAt": "2026-04-10T01:00:05.000Z",
+        "durationSeconds": 339,
+        "views": 1802,
+        "likes": 23,
+        "comments": 0,
+        "categories": [
+          "敲击",
+          "硬是睡不着"
+        ],
+        "screeningConfidence": 96,
+        "screeningReasons": [
+          "达到 3 分钟收录门槛",
+          "明确睡眠意图",
+          "典型 ASMR 触发",
+          "放松用途"
+        ],
+        "femaleHost": false,
+        "coverReview": {
+          "version": "manual-v2",
+          "thumbnail": "https://i.ytimg.com/vi/y9mfmncGhiM/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDHCjdAoV66E8iCXdNusEEyTtE3Rw",
+          "status": "verified",
+          "match": true,
+          "confidence": 1,
+          "checkedAt": "2026-12-02T01:46:15.645Z"
         }
       },
       {
@@ -8574,6 +9897,33 @@
         "femaleHost": false
       },
       {
+        "id": "7l4NRjsD3o0",
+        "platform": "youtube",
+        "title": "Thigh Tapping & Soothing Oil Massage",
+        "description": "✨ Soothing oil massage and rhythmic thigh tapping sounds for deep sleep and relaxation. High-quality audio with no talking. ✨ #ASMR #ThighTapping #OilMassage",
+        "url": "https://www.youtube.com/watch?v=7l4NRjsD3o0",
+        "thumbnail": "https://i.ytimg.com/vi/7l4NRjsD3o0/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgSCgyMA8=&rs=AOn4CLBRiW7nk22yL1oVoUsLgyNt9DcBFA",
+        "creatorId": "UC5Xi3Q_LWlUdXWGNi2m9k1g",
+        "creatorName": "Sticky ASMR",
+        "publishedAt": "2026-04-30T15:00:12.000Z",
+        "durationSeconds": 1826,
+        "views": 396,
+        "likes": 3,
+        "comments": 0,
+        "categories": [
+          "无人声",
+          "敲击"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "典型 ASMR 触发"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "IETRcTMLSM8",
         "platform": "youtube",
         "title": "#ASMR #助眠 #哄睡",
@@ -8690,7 +10040,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0333,
+          "hot": 0.0332,
           "rising": null,
           "longtail": 0.3411,
           "hasSevenDaySnapshot": true
@@ -8871,7 +10221,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0239,
+          "hot": 0.0238,
           "rising": null,
           "longtail": 0.3836,
           "hasSevenDaySnapshot": true
@@ -10705,7 +12055,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0287,
+          "hot": 0.0286,
           "rising": null,
           "longtail": 0.3345,
           "hasSevenDaySnapshot": true
@@ -10834,7 +12184,7 @@
           "耳部触发音"
         ],
         "scores": {
-          "hot": 0.033,
+          "hot": 0.0329,
           "rising": null,
           "longtail": 0.4251,
           "hasSevenDaySnapshot": true
@@ -10924,7 +12274,7 @@
           "放松用途"
         ],
         "scores": {
-          "hot": 0.0304,
+          "hot": 0.0303,
           "rising": null,
           "longtail": 0.3369,
           "hasSevenDaySnapshot": true
@@ -11769,7 +13119,7 @@
           }
         ],
         "scores": {
-          "hot": 0.071,
+          "hot": 0.0708,
           "rising": null,
           "longtail": 0.3396,
           "hasSevenDaySnapshot": true
@@ -12363,7 +13713,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0263,
+          "hot": 0.0262,
           "rising": null,
           "longtail": 0.3242,
           "hasSevenDaySnapshot": true
@@ -12623,7 +13973,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0213,
+          "hot": 0.0212,
           "rising": null,
           "longtail": 0.3742,
           "hasSevenDaySnapshot": true
@@ -12713,7 +14063,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0417,
+          "hot": 0.0416,
           "rising": null,
           "longtail": 0.3169,
           "hasSevenDaySnapshot": true
@@ -12803,7 +14153,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0241,
+          "hot": 0.024,
           "rising": null,
           "longtail": 0.3114,
           "hasSevenDaySnapshot": true
@@ -13075,7 +14425,7 @@
           }
         ],
         "scores": {
-          "hot": 0.003,
+          "hot": 0.0029,
           "rising": null,
           "longtail": 0.363,
           "hasSevenDaySnapshot": true
@@ -14144,7 +15494,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0309,
+          "hot": 0.0308,
           "rising": null,
           "longtail": 0.4367,
           "hasSevenDaySnapshot": true
@@ -15359,7 +16709,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0548,
+          "hot": 0.0547,
           "rising": null,
           "longtail": 0.3818,
           "hasSevenDaySnapshot": true
@@ -15852,7 +17202,7 @@
           }
         ],
         "scores": {
-          "hot": 0.1328,
+          "hot": 0.1325,
           "rising": null,
           "longtail": 0.3336,
           "hasSevenDaySnapshot": true
@@ -16562,7 +17912,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0317,
+          "hot": 0.0316,
           "rising": null,
           "longtail": 0.3847,
           "hasSevenDaySnapshot": true
@@ -17317,7 +18667,7 @@
           }
         ],
         "scores": {
-          "hot": 0.1381,
+          "hot": 0.1378,
           "rising": null,
           "longtail": 0.3866,
           "hasSevenDaySnapshot": true
@@ -17653,7 +19003,7 @@
           }
         ],
         "scores": {
-          "hot": 0.1985,
+          "hot": 0.1981,
           "rising": null,
           "longtail": 0.3411,
           "hasSevenDaySnapshot": true
@@ -17736,7 +19086,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0661,
+          "hot": 0.0659,
           "rising": null,
           "longtail": 0.4492,
           "hasSevenDaySnapshot": true
@@ -17891,7 +19241,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0219,
+          "hot": 0.0218,
           "rising": null,
           "longtail": 0.3557,
           "hasSevenDaySnapshot": true
@@ -17970,7 +19320,7 @@
           }
         ],
         "scores": {
-          "hot": 0.1536,
+          "hot": 0.1533,
           "rising": null,
           "longtail": 0.4472,
           "hasSevenDaySnapshot": true
@@ -18361,7 +19711,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0432,
+          "hot": 0.0431,
           "rising": null,
           "longtail": 0.3311,
           "hasSevenDaySnapshot": true
@@ -18525,7 +19875,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0298,
+          "hot": 0.0297,
           "rising": null,
           "longtail": 0.3614,
           "hasSevenDaySnapshot": true
@@ -18690,7 +20040,7 @@
           }
         ],
         "scores": {
-          "hot": 0.1209,
+          "hot": 0.1206,
           "rising": null,
           "longtail": 0.3491,
           "hasSevenDaySnapshot": true
@@ -19171,7 +20521,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0401,
+          "hot": 0.04,
           "rising": null,
           "longtail": 0.3268,
           "hasSevenDaySnapshot": true
@@ -19250,7 +20600,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0226,
+          "hot": 0.0225,
           "rising": null,
           "longtail": 0.3008,
           "hasSevenDaySnapshot": true
@@ -19334,7 +20684,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0372,
+          "hot": 0.0371,
           "rising": null,
           "longtail": 0.3198,
           "hasSevenDaySnapshot": true
@@ -19413,7 +20763,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0095,
+          "hot": 0.0094,
           "rising": null,
           "longtail": 0.3602,
           "hasSevenDaySnapshot": true
@@ -19649,7 +20999,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0316,
+          "hot": 0.0315,
           "rising": null,
           "longtail": 0.6842,
           "hasSevenDaySnapshot": true
@@ -19727,7 +21077,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0513,
+          "hot": 0.0512,
           "rising": null,
           "longtail": 0.3246,
           "hasSevenDaySnapshot": true
@@ -20048,7 +21398,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0312,
+          "hot": 0.0311,
           "rising": null,
           "longtail": 0.3821,
           "hasSevenDaySnapshot": true
@@ -20126,7 +21476,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0695,
+          "hot": 0.0693,
           "rising": null,
           "longtail": 0.3934,
           "hasSevenDaySnapshot": true
@@ -20517,7 +21867,7 @@
           }
         ],
         "scores": {
-          "hot": 0.1453,
+          "hot": 0.145,
           "rising": null,
           "longtail": 0.3413,
           "hasSevenDaySnapshot": true
@@ -20594,7 +21944,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0202,
+          "hot": 0.0201,
           "rising": null,
           "longtail": 0.3113,
           "hasSevenDaySnapshot": true
@@ -20749,7 +22099,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2089,
+          "hot": 0.2084,
           "rising": null,
           "longtail": 0.3507,
           "hasSevenDaySnapshot": true
@@ -21216,7 +22566,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3089,
+          "hot": 0.3082,
           "rising": null,
           "longtail": 0.4086,
           "hasSevenDaySnapshot": true
@@ -21294,7 +22644,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2394,
+          "hot": 0.2388,
           "rising": null,
           "longtail": 0.3177,
           "hasSevenDaySnapshot": true
@@ -21373,7 +22723,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0107,
+          "hot": 0.0106,
           "rising": null,
           "longtail": 0.3324,
           "hasSevenDaySnapshot": true
@@ -21684,7 +23034,7 @@
           }
         ],
         "scores": {
-          "hot": 0.16,
+          "hot": 0.1597,
           "rising": null,
           "longtail": 0.3433,
           "hasSevenDaySnapshot": true
@@ -21997,7 +23347,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2748,
+          "hot": 0.2742,
           "rising": null,
           "longtail": 0.3298,
           "hasSevenDaySnapshot": true
@@ -22077,7 +23427,7 @@
           }
         ],
         "scores": {
-          "hot": 0.1589,
+          "hot": 0.1585,
           "rising": null,
           "longtail": 0.3807,
           "hasSevenDaySnapshot": true
@@ -22233,7 +23583,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0043,
+          "hot": 0.0042,
           "rising": null,
           "longtail": 0.3434,
           "hasSevenDaySnapshot": true
@@ -22403,7 +23753,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0392,
+          "hot": 0.0391,
           "rising": null,
           "longtail": 0.3809,
           "hasSevenDaySnapshot": true
@@ -22447,7 +23797,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0238,
+          "hot": 0.0237,
           "rising": null,
           "longtail": 0.3691,
           "hasSevenDaySnapshot": true
@@ -22539,7 +23889,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0201,
+          "hot": 0.02,
           "rising": null,
           "longtail": 0.3867,
           "hasSevenDaySnapshot": true
@@ -22630,7 +23980,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0263,
+          "hot": 0.0262,
           "rising": null,
           "longtail": 0.3531,
           "hasSevenDaySnapshot": true
@@ -22673,7 +24023,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0087,
+          "hot": 0.0086,
           "rising": null,
           "longtail": 0.3709,
           "hasSevenDaySnapshot": true
@@ -22757,7 +24107,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0249,
+          "hot": 0.0248,
           "rising": null,
           "longtail": 0.4545,
           "hasSevenDaySnapshot": true
@@ -22800,7 +24150,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0841,
+          "hot": 0.0839,
           "rising": null,
           "longtail": 0.3392,
           "hasSevenDaySnapshot": true
@@ -22890,7 +24240,7 @@
           }
         ],
         "scores": {
-          "hot": 0.1924,
+          "hot": 0.192,
           "rising": null,
           "longtail": 0.386,
           "hasSevenDaySnapshot": true
@@ -22933,7 +24283,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0208,
+          "hot": 0.0207,
           "rising": null,
           "longtail": 0.3624,
           "hasSevenDaySnapshot": true
@@ -22981,7 +24331,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0086,
+          "hot": 0.0085,
           "rising": null,
           "longtail": 0.2886,
           "hasSevenDaySnapshot": true
@@ -23024,7 +24374,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0754,
+          "hot": 0.0753,
           "rising": null,
           "longtail": 0.3239,
           "hasSevenDaySnapshot": true
@@ -23110,7 +24460,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0219,
+          "hot": 0.0218,
           "rising": null,
           "longtail": 0.3121,
           "hasSevenDaySnapshot": true
@@ -23196,7 +24546,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0445,
+          "hot": 0.0444,
           "rising": null,
           "longtail": 0.2598,
           "hasSevenDaySnapshot": true
@@ -23376,7 +24726,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0318,
+          "hot": 0.0317,
           "rising": null,
           "longtail": 0.26,
           "hasSevenDaySnapshot": true
@@ -23419,7 +24769,7 @@
           }
         ],
         "scores": {
-          "hot": 0.1515,
+          "hot": 0.1512,
           "rising": null,
           "longtail": 0.3375,
           "hasSevenDaySnapshot": true
@@ -23559,7 +24909,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2548,
+          "hot": 0.2542,
           "rising": null,
           "longtail": 0.3561,
           "hasSevenDaySnapshot": true
@@ -23746,7 +25096,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0728,
+          "hot": 0.0726,
           "rising": null,
           "longtail": 0.3343,
           "hasSevenDaySnapshot": true
@@ -23842,7 +25192,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0445,
+          "hot": 0.0444,
           "rising": null,
           "longtail": 0.3305,
           "hasSevenDaySnapshot": true
@@ -23890,7 +25240,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0315,
+          "hot": 0.0314,
           "rising": null,
           "longtail": 0.325,
           "hasSevenDaySnapshot": true
@@ -23986,7 +25336,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0764,
+          "hot": 0.0762,
           "rising": null,
           "longtail": 0.3301,
           "hasSevenDaySnapshot": true
@@ -24029,7 +25379,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0256,
+          "hot": 0.0255,
           "rising": null,
           "longtail": 0.3196,
           "hasSevenDaySnapshot": true
@@ -24073,7 +25423,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0513,
+          "hot": 0.0511,
           "rising": null,
           "longtail": 0.3794,
           "hasSevenDaySnapshot": true
@@ -24121,7 +25471,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0386,
+          "hot": 0.0385,
           "rising": null,
           "longtail": 0.3285,
           "hasSevenDaySnapshot": true
@@ -24349,7 +25699,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0254,
+          "hot": 0.0253,
           "rising": null,
           "longtail": 0.2829,
           "hasSevenDaySnapshot": false
@@ -24391,7 +25741,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0161,
+          "hot": 0.016,
           "rising": null,
           "longtail": 0.2895,
           "hasSevenDaySnapshot": false
@@ -24434,7 +25784,7 @@
           }
         ],
         "scores": {
-          "hot": 0.024,
+          "hot": 0.0239,
           "rising": null,
           "longtail": 0.318,
           "hasSevenDaySnapshot": true
@@ -24484,7 +25834,7 @@
           }
         ],
         "scores": {
-          "hot": 0.1342,
+          "hot": 0.1339,
           "rising": null,
           "longtail": 0.3562,
           "hasSevenDaySnapshot": true
@@ -24571,7 +25921,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0255,
+          "hot": 0.0254,
           "rising": null,
           "longtail": 0.3724,
           "hasSevenDaySnapshot": true
@@ -24613,7 +25963,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0403,
+          "hot": 0.0402,
           "rising": null,
           "longtail": 0.2939,
           "hasSevenDaySnapshot": true
@@ -24697,7 +26047,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2152,
+          "hot": 0.2147,
           "rising": null,
           "longtail": 0.3425,
           "hasSevenDaySnapshot": true
@@ -24739,7 +26089,7 @@
           }
         ],
         "scores": {
-          "hot": 0.1243,
+          "hot": 0.124,
           "rising": null,
           "longtail": 0.3097,
           "hasSevenDaySnapshot": true
@@ -24781,7 +26131,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2527,
+          "hot": 0.2521,
           "rising": null,
           "longtail": 0.3656,
           "hasSevenDaySnapshot": true
@@ -24823,7 +26173,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0211,
+          "hot": 0.021,
           "rising": null,
           "longtail": 0.293,
           "hasSevenDaySnapshot": true
@@ -24908,7 +26258,7 @@
           }
         ],
         "scores": {
-          "hot": 0.216,
+          "hot": 0.2155,
           "rising": null,
           "longtail": 0.3322,
           "hasSevenDaySnapshot": true
@@ -25077,7 +26427,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3204,
+          "hot": 0.3196,
           "rising": 0.0648,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -25119,7 +26469,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3645,
+          "hot": 0.3637,
           "rising": 0.1038,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -25160,7 +26510,7 @@
           }
         ],
         "scores": {
-          "hot": 0.1435,
+          "hot": 0.1432,
           "rising": null,
           "longtail": 0.4173,
           "hasSevenDaySnapshot": true
@@ -25202,7 +26552,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0703,
+          "hot": 0.0701,
           "rising": null,
           "longtail": 0.3004,
           "hasSevenDaySnapshot": true
@@ -25244,7 +26594,7 @@
           }
         ],
         "scores": {
-          "hot": 0.0751,
+          "hot": 0.075,
           "rising": null,
           "longtail": 0.2906,
           "hasSevenDaySnapshot": true
@@ -25288,7 +26638,7 @@
           }
         ],
         "scores": {
-          "hot": 0.435,
+          "hot": 0.434,
           "rising": 0.1575,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -25339,7 +26689,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4424,
+          "hot": 0.4414,
           "rising": 0.1593,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -25389,7 +26739,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4466,
+          "hot": 0.4455,
           "rising": 0.4344,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -25432,7 +26782,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2328,
+          "hot": 0.2323,
           "rising": 0.0272,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -25476,7 +26826,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3927,
+          "hot": 0.3918,
           "rising": 0.1493,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -25518,7 +26868,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4397,
+          "hot": 0.4387,
           "rising": 0.4404,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -25561,7 +26911,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3004,
+          "hot": 0.2997,
           "rising": 0.0709,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -25602,7 +26952,7 @@
           }
         ],
         "scores": {
-          "hot": 0.509,
+          "hot": 0.5078,
           "rising": 0.4971,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -25644,7 +26994,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4044,
+          "hot": 0.4035,
           "rising": 0.419,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -25686,7 +27036,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4971,
+          "hot": 0.496,
           "rising": 0.196,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -25727,7 +27077,7 @@
           }
         ],
         "scores": {
-          "hot": 0.482,
+          "hot": 0.4809,
           "rising": 0.49,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -25769,7 +27119,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4766,
+          "hot": 0.4755,
           "rising": 0.4723,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -25810,7 +27160,7 @@
           }
         ],
         "scores": {
-          "hot": 0.273,
+          "hot": 0.2723,
           "rising": 0.0649,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -25858,7 +27208,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3688,
+          "hot": 0.3679,
           "rising": 0.3074,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -25901,7 +27251,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3653,
+          "hot": 0.3644,
           "rising": 0.1166,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -25942,7 +27292,7 @@
           }
         ],
         "scores": {
-          "hot": 0.5091,
+          "hot": 0.5079,
           "rising": 0.504,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -25984,7 +27334,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4171,
+          "hot": 0.4161,
           "rising": 0.1616,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -26027,7 +27377,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4933,
+          "hot": 0.4921,
           "rising": 0.22,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -26078,7 +27428,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4966,
+          "hot": 0.4954,
           "rising": 0.4807,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -26121,7 +27471,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3766,
+          "hot": 0.3757,
           "rising": 0.4119,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -26164,7 +27514,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3898,
+          "hot": 0.3889,
           "rising": 0.4171,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -26205,7 +27555,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3461,
+          "hot": 0.3453,
           "rising": 0.1266,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -26247,7 +27597,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4575,
+          "hot": 0.4564,
           "rising": 0.4818,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -26290,7 +27640,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4791,
+          "hot": 0.478,
           "rising": 0.4871,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -26332,7 +27682,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4878,
+          "hot": 0.4867,
           "rising": 0.4936,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -26374,7 +27724,7 @@
           }
         ],
         "scores": {
-          "hot": 0.5163,
+          "hot": 0.5151,
           "rising": 0.5041,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -26417,7 +27767,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4036,
+          "hot": 0.4026,
           "rising": 0.4331,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -26459,7 +27809,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4703,
+          "hot": 0.4692,
           "rising": 0.4765,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -26500,7 +27850,7 @@
           }
         ],
         "scores": {
-          "hot": 0.458,
+          "hot": 0.457,
           "rising": 0.4713,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -26542,7 +27892,7 @@
           }
         ],
         "scores": {
-          "hot": 0.5456,
+          "hot": 0.5443,
           "rising": 0.5469,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -26585,7 +27935,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4958,
+          "hot": 0.4946,
           "rising": 0.4921,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -26629,7 +27979,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4494,
+          "hot": 0.4484,
           "rising": 0.2104,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -26671,7 +28021,7 @@
           }
         ],
         "scores": {
-          "hot": 0.5349,
+          "hot": 0.5337,
           "rising": 0.5173,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -26714,7 +28064,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2886,
+          "hot": 0.2879,
           "rising": 0.0878,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -26756,7 +28106,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3101,
+          "hot": 0.3094,
           "rising": 0.0973,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -26799,7 +28149,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4092,
+          "hot": 0.4082,
           "rising": 0.1568,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -26841,7 +28191,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3229,
+          "hot": 0.3222,
           "rising": 0.1087,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -26884,7 +28234,7 @@
           }
         ],
         "scores": {
-          "hot": 0.5481,
+          "hot": 0.5468,
           "rising": 0.5426,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -26926,7 +28276,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3079,
+          "hot": 0.3072,
           "rising": 0.3906,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -26967,7 +28317,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3776,
+          "hot": 0.3768,
           "rising": 0.423,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -27009,7 +28359,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3029,
+          "hot": 0.3022,
           "rising": 0.103,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -27051,7 +28401,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4826,
+          "hot": 0.4815,
           "rising": 0.5011,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -27092,7 +28442,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2568,
+          "hot": 0.2562,
           "rising": 0.0613,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -27135,7 +28485,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3487,
+          "hot": 0.3479,
           "rising": 0.1197,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -27178,7 +28528,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3045,
+          "hot": 0.3038,
           "rising": 0.1056,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -27220,7 +28570,7 @@
           }
         ],
         "scores": {
-          "hot": 0.346,
+          "hot": 0.3452,
           "rising": 0.1254,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -27262,7 +28612,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3748,
+          "hot": 0.3739,
           "rising": 0.4198,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -27303,7 +28653,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3534,
+          "hot": 0.3526,
           "rising": 0.1293,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -27346,7 +28696,7 @@
           }
         ],
         "scores": {
-          "hot": 0.5631,
+          "hot": 0.5618,
           "rising": 0.5368,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -27388,7 +28738,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3677,
+          "hot": 0.3668,
           "rising": 0.1422,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -27439,7 +28789,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4211,
+          "hot": 0.4201,
           "rising": 0.4617,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -27482,7 +28832,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4905,
+          "hot": 0.4893,
           "rising": 0.509,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -27524,7 +28874,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4791,
+          "hot": 0.478,
           "rising": 0.4989,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -27567,7 +28917,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3396,
+          "hot": 0.3388,
           "rising": 0.1208,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -27610,7 +28960,7 @@
           }
         ],
         "scores": {
-          "hot": 0.447,
+          "hot": 0.446,
           "rising": 0.4689,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -27652,7 +29002,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4437,
+          "hot": 0.4426,
           "rising": 0.1914,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -27695,7 +29045,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2942,
+          "hot": 0.2935,
           "rising": 0.0922,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -27736,7 +29086,7 @@
           }
         ],
         "scores": {
-          "hot": 0.5118,
+          "hot": 0.5106,
           "rising": 0.2467,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -27778,7 +29128,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2467,
+          "hot": 0.2462,
           "rising": 0.0551,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -27821,7 +29171,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3722,
+          "hot": 0.3713,
           "rising": 0.4336,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -27863,7 +29213,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3154,
+          "hot": 0.3147,
           "rising": 0.1135,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -27911,7 +29261,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3021,
+          "hot": 0.3014,
           "rising": 0.1172,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -27953,7 +29303,7 @@
           }
         ],
         "scores": {
-          "hot": 0.5361,
+          "hot": 0.5349,
           "rising": 0.2573,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -28003,7 +29353,7 @@
           }
         ],
         "scores": {
-          "hot": 0.465,
+          "hot": 0.464,
           "rising": 0.4958,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -28044,7 +29394,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4002,
+          "hot": 0.3992,
           "rising": 0.4407,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -28087,7 +29437,7 @@
           }
         ],
         "scores": {
-          "hot": 0.5144,
+          "hot": 0.5132,
           "rising": 0.2448,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -28129,7 +29479,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4226,
+          "hot": 0.4217,
           "rising": 0.4666,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -28171,7 +29521,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3608,
+          "hot": 0.3599,
           "rising": 0.137,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -28220,8 +29570,8 @@
           }
         ],
         "scores": {
-          "hot": 0.3709,
-          "rising": 0.2082,
+          "hot": 0.3492,
+          "rising": 0.1316,
           "longtail": null,
           "hasSevenDaySnapshot": true
         },
@@ -28263,7 +29613,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4604,
+          "hot": 0.4593,
           "rising": 0.4937,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -28306,7 +29656,7 @@
           }
         ],
         "scores": {
-          "hot": 0.5132,
+          "hot": 0.512,
           "rising": 0.5234,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -28348,7 +29698,7 @@
           }
         ],
         "scores": {
-          "hot": 0.334,
+          "hot": 0.3332,
           "rising": 0.1239,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -28391,7 +29741,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4461,
+          "hot": 0.4451,
           "rising": 0.4771,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -28434,7 +29784,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3934,
+          "hot": 0.3925,
           "rising": 0.4378,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -28478,7 +29828,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4577,
+          "hot": 0.4566,
           "rising": 0.4887,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -28520,7 +29870,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3803,
+          "hot": 0.3794,
           "rising": 0.1511,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -28570,7 +29920,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3411,
+          "hot": 0.3403,
           "rising": 0.2516,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -28611,7 +29961,7 @@
           }
         ],
         "scores": {
-          "hot": 0.5681,
+          "hot": 0.5668,
           "rising": 0.5574,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -28653,7 +30003,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4553,
+          "hot": 0.4543,
           "rising": 0.5077,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -28696,7 +30046,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2839,
+          "hot": 0.2832,
           "rising": 0.0915,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -28740,7 +30090,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3349,
+          "hot": 0.3341,
           "rising": 0.3985,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -28783,7 +30133,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3859,
+          "hot": 0.385,
           "rising": 0.1568,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -28826,7 +30176,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3457,
+          "hot": 0.3449,
           "rising": 0.1318,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -28868,7 +30218,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2891,
+          "hot": 0.2884,
           "rising": 0.0955,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -28911,7 +30261,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3978,
+          "hot": 0.3969,
           "rising": 0.443,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -28954,7 +30304,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4239,
+          "hot": 0.4229,
           "rising": 0.4722,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -28995,7 +30345,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3987,
+          "hot": 0.3978,
           "rising": 0.175,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -29038,7 +30388,7 @@
           }
         ],
         "scores": {
-          "hot": 0.38,
+          "hot": 0.3791,
           "rising": 0.4334,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -29080,7 +30430,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4964,
+          "hot": 0.4953,
           "rising": 0.5099,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -29122,7 +30472,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2774,
+          "hot": 0.2768,
           "rising": 0.0916,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -29166,7 +30516,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2528,
+          "hot": 0.2522,
           "rising": 0.0768,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -29208,7 +30558,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3026,
+          "hot": 0.3019,
           "rising": 0.1267,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -29257,7 +30607,7 @@
           }
         ],
         "scores": {
-          "hot": 0.278,
+          "hot": 0.2774,
           "rising": 0.0988,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -29301,7 +30651,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3903,
+          "hot": 0.3894,
           "rising": 0.4479,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -29344,7 +30694,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4485,
+          "hot": 0.4474,
           "rising": 0.4847,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -29387,7 +30737,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3675,
+          "hot": 0.3666,
           "rising": 0.159,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -29429,7 +30779,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4034,
+          "hot": 0.4024,
           "rising": 0.4561,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -29477,8 +30827,8 @@
           }
         ],
         "scores": {
-          "hot": 0.3992,
-          "rising": 0.2265,
+          "hot": 0.381,
+          "rising": 0.1633,
           "longtail": null,
           "hasSevenDaySnapshot": true
         },
@@ -29518,7 +30868,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3895,
+          "hot": 0.3886,
           "rising": 0.4459,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -29561,7 +30911,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3973,
+          "hot": 0.3964,
           "rising": 0.4493,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -29604,7 +30954,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2683,
+          "hot": 0.2677,
           "rising": 0.0832,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -29647,7 +30997,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2866,
+          "hot": 0.2859,
           "rising": 0.096,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -29689,7 +31039,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2789,
+          "hot": 0.2783,
           "rising": 0.0884,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -29733,7 +31083,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3211,
+          "hot": 0.3204,
           "rising": 0.1383,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -29776,7 +31126,7 @@
           }
         ],
         "scores": {
-          "hot": 0.317,
+          "hot": 0.3163,
           "rising": 0.1155,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -29817,7 +31167,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3983,
+          "hot": 0.3974,
           "rising": 0.449,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -29859,7 +31209,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2625,
+          "hot": 0.2619,
           "rising": 0.0793,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -29901,7 +31251,7 @@
           }
         ],
         "scores": {
-          "hot": 0.5273,
+          "hot": 0.526,
           "rising": 0.539,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -29942,7 +31292,7 @@
           }
         ],
         "scores": {
-          "hot": 0.5683,
+          "hot": 0.5669,
           "rising": 0.5679,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -29984,7 +31334,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2762,
+          "hot": 0.2755,
           "rising": 0.0865,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -30026,7 +31376,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4587,
+          "hot": 0.4576,
           "rising": 0.484,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -30069,7 +31419,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2961,
+          "hot": 0.2954,
           "rising": 0.1004,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -30111,7 +31461,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3459,
+          "hot": 0.3451,
           "rising": 0.4106,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -30153,7 +31503,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3423,
+          "hot": 0.3415,
           "rising": 0.1338,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -30196,7 +31546,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4109,
+          "hot": 0.4099,
           "rising": 0.4608,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -30238,7 +31588,7 @@
           }
         ],
         "scores": {
-          "hot": 0.5127,
+          "hot": 0.5115,
           "rising": 0.5336,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -30281,7 +31631,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4103,
+          "hot": 0.4094,
           "rising": 0.188,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -30325,7 +31675,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4812,
+          "hot": 0.4801,
           "rising": 0.4968,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -30368,7 +31718,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3338,
+          "hot": 0.333,
           "rising": 0.4115,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -30412,7 +31762,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3071,
+          "hot": 0.3064,
           "rising": 0.3895,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -30454,7 +31804,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3451,
+          "hot": 0.3443,
           "rising": 0.1427,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -30497,7 +31847,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2694,
+          "hot": 0.2688,
           "rising": 0.0805,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -30540,7 +31890,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3156,
+          "hot": 0.3149,
           "rising": 0.1199,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -30583,7 +31933,7 @@
           }
         ],
         "scores": {
-          "hot": 0.38,
+          "hot": 0.3791,
           "rising": 0.4468,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -30632,7 +31982,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4106,
+          "hot": 0.4097,
           "rising": 0.464,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -30675,7 +32025,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3649,
+          "hot": 0.3641,
           "rising": 0.4302,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -30717,7 +32067,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3432,
+          "hot": 0.3424,
           "rising": 0.1361,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -30759,7 +32109,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3139,
+          "hot": 0.3131,
           "rising": 0.109,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -30801,7 +32151,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4954,
+          "hot": 0.4942,
           "rising": 0.5302,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -30843,7 +32193,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2266,
+          "hot": 0.2261,
           "rising": 0.0649,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -30886,7 +32236,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4014,
+          "hot": 0.4005,
           "rising": 0.1831,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -30928,7 +32278,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2967,
+          "hot": 0.2961,
           "rising": 0.1091,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -30970,7 +32320,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4439,
+          "hot": 0.4428,
           "rising": 0.4762,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -31013,7 +32363,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2707,
+          "hot": 0.2701,
           "rising": 0.0901,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -31062,7 +32412,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4384,
+          "hot": 0.4374,
           "rising": 0.5276,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -31103,7 +32453,7 @@
           }
         ],
         "scores": {
-          "hot": 0.434,
+          "hot": 0.433,
           "rising": 0.4798,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -31147,7 +32497,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2978,
+          "hot": 0.2971,
           "rising": 0.3865,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -31189,7 +32539,7 @@
           }
         ],
         "scores": {
-          "hot": 0.3192,
+          "hot": 0.3184,
           "rising": 0.402,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -31231,7 +32581,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2763,
+          "hot": 0.2757,
           "rising": 0.0908,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -31273,7 +32623,7 @@
           }
         ],
         "scores": {
-          "hot": 0.402,
+          "hot": 0.4011,
           "rising": 0.4549,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -31316,7 +32666,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2171,
+          "hot": 0.2166,
           "rising": 0.0509,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -31358,7 +32708,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2608,
+          "hot": 0.2602,
           "rising": 0.0766,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -31401,7 +32751,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4565,
+          "hot": 0.4554,
           "rising": 0.4896,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -31443,7 +32793,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4359,
+          "hot": 0.4348,
           "rising": 0.4822,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -31486,7 +32836,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2982,
+          "hot": 0.2975,
           "rising": 0.1056,
           "longtail": null,
           "hasSevenDaySnapshot": true
@@ -31528,7 +32878,7 @@
           }
         ],
         "scores": {
-          "hot": 0.4421,
+          "hot": 0.4411,
           "rising": 0.4834,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -31571,7 +32921,7 @@
           }
         ],
         "scores": {
-          "hot": 0.2787,
+          "hot": 0.278,
           "rising": 0.3707,
           "longtail": null,
           "hasSevenDaySnapshot": false
@@ -51275,7 +52625,7 @@
         "description": "",
         "followers": 3060000,
         "femaleHostEvidence": "curated-channel",
-        "qualifyingVideos": 5,
+        "qualifyingVideos": 6,
         "topCategories": [
           "敲击",
           "无人声",
@@ -51307,10 +52657,11 @@
         "description": "",
         "followers": 2580000,
         "femaleHostEvidence": "curated-channel",
-        "qualifyingVideos": 2,
+        "qualifyingVideos": 4,
         "topCategories": [
-          "综合触发",
-          "角色扮演"
+          "角色扮演",
+          "耳语",
+          "综合触发"
         ],
         "femaleHost": true
       },
@@ -51353,13 +52704,13 @@
         "url": "https://www.youtube.com/@CelainesASMR",
         "avatar": "",
         "description": "",
-        "followers": 2250000,
+        "followers": 2260000,
         "femaleHostEvidence": "curated-channel",
-        "qualifyingVideos": 4,
+        "qualifyingVideos": 5,
         "topCategories": [
           "角色扮演",
-          "无人声",
-          "耳语"
+          "耳语",
+          "无人声"
         ],
         "femaleHost": true
       },
@@ -51389,10 +52740,11 @@
         "description": "",
         "followers": 2160000,
         "femaleHostEvidence": "curated-channel",
-        "qualifyingVideos": 1,
+        "qualifyingVideos": 2,
         "topCategories": [
-          "耳语",
-          "掏耳"
+          "掏耳",
+          "角色扮演",
+          "刷麦"
         ],
         "femaleHost": true
       },
@@ -51422,11 +52774,11 @@
         "description": "",
         "followers": 1900000,
         "femaleHostEvidence": "curated-channel",
-        "qualifyingVideos": 4,
+        "qualifyingVideos": 5,
         "topCategories": [
           "耳语",
           "角色扮演",
-          "无人声"
+          "敲击"
         ],
         "femaleHost": true
       },
@@ -51544,6 +52896,22 @@
         "femaleHost": true
       },
       {
+        "id": "UCY9Unx7HBAhKO5Eg4PBw8hg",
+        "platform": "youtube",
+        "name": "The ASMR Ryan",
+        "url": "https://www.youtube.com/@TheASMRRyan",
+        "avatar": "",
+        "description": "",
+        "followers": 1300000,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "敲击",
+          "角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "UCR3m5LGZuqORVdUZ1KaieYg",
         "platform": "youtube",
         "name": "Karuna Satori ASMR",
@@ -51659,6 +53027,38 @@
         "femaleHost": false
       },
       {
+        "id": "UCC2xZiqsdhsTd9AaC0achGQ",
+        "platform": "youtube",
+        "name": "Oceans ASMR",
+        "url": "https://www.youtube.com/@OceansASMR",
+        "avatar": "",
+        "description": "",
+        "followers": 1070000,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "敲击",
+          "角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UCue0AhOm8SARARIcT-0mE1w",
+        "platform": "youtube",
+        "name": "Hatomugi ASMR",
+        "url": "https://www.youtube.com/@HatomugiASMR",
+        "avatar": "",
+        "description": "",
+        "followers": 1040000,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "耳语",
+          "敲击"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "UCMWQbdU4kjCB49xkuQ8nYRw",
         "platform": "youtube",
         "name": "RaffyTaphyASMR",
@@ -51723,6 +53123,22 @@
         "femaleHost": true
       },
       {
+        "id": "UCite3fyBIq-46XlGxG2NXhQ",
+        "platform": "youtube",
+        "name": "Lizi ASMR",
+        "url": "https://www.youtube.com/@LiziASMR",
+        "avatar": "",
+        "description": "",
+        "followers": 783000,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "耳语",
+          "角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "UCFsmoWCbExiMFwkKaVmEyvg",
         "platform": "youtube",
         "name": "Rapunzel ASMR",
@@ -51746,9 +53162,9 @@
         "url": "https://www.youtube.com/@DiddlyASMR",
         "avatar": "",
         "description": "",
-        "followers": 687000,
+        "followers": 688000,
         "femaleHostEvidence": "curated-channel",
-        "qualifyingVideos": 1,
+        "qualifyingVideos": 2,
         "topCategories": [
           "耳语",
           "敲击",
@@ -51874,9 +53290,9 @@
         "url": "https://www.youtube.com/@SarahLavenderASMR",
         "avatar": "",
         "description": "",
-        "followers": 506000,
+        "followers": 507000,
         "femaleHostEvidence": "curated-channel",
-        "qualifyingVideos": 5,
+        "qualifyingVideos": 6,
         "topCategories": [
           "耳语",
           "敲击",
@@ -51907,6 +53323,37 @@
         "avatar": "",
         "description": "",
         "followers": 470000,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UCLcyg3kjSwlUxjnQhSMqfmg",
+        "platform": "youtube",
+        "name": "Scottish Murmurs ASMR",
+        "url": "https://www.youtube.com/@ScottishMurmurs",
+        "avatar": "",
+        "description": "",
+        "followers": 460000,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "耳语",
+          "角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UCIJW9whMGyDK_iMweWSvX-w",
+        "platform": "youtube",
+        "name": "Dreamscape ASMR",
+        "url": "https://www.youtube.com/@DreamscapeASMRofficial",
+        "avatar": "",
+        "description": "",
+        "followers": 454000,
         "femaleHostEvidence": null,
         "qualifyingVideos": 1,
         "topCategories": [
@@ -51975,6 +53422,21 @@
           "角色扮演"
         ],
         "femaleHost": true
+      },
+      {
+        "id": "UCe7NidSvGNk8P3m5pI7oMVw",
+        "platform": "youtube",
+        "name": "Rang ASMR",
+        "url": "https://www.youtube.com/@RangASMR",
+        "avatar": "",
+        "description": "",
+        "followers": 388000,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "角色扮演"
+        ],
+        "femaleHost": false
       },
       {
         "id": "UCn8vv6lF-BYyTr5m3qa9vDg",
@@ -52094,7 +53556,7 @@
         "description": "",
         "followers": 311000,
         "femaleHostEvidence": null,
-        "qualifyingVideos": 2,
+        "qualifyingVideos": 3,
         "topCategories": [
           "角色扮演",
           "耳语"
@@ -52223,10 +53685,25 @@
         "description": "",
         "followers": 254000,
         "femaleHostEvidence": null,
+        "qualifyingVideos": 2,
+        "topCategories": [
+          "敲击",
+          "无人声"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UC1ml8mqcwOA0UHFwSPbu2vg",
+        "platform": "youtube",
+        "name": "ASMR Zheng",
+        "url": "https://www.youtube.com/@asmrzheng",
+        "avatar": "",
+        "description": "",
+        "followers": 239000,
+        "femaleHostEvidence": null,
         "qualifyingVideos": 1,
         "topCategories": [
-          "无人声",
-          "敲击"
+          "综合触发"
         ],
         "femaleHost": false
       },
@@ -52243,6 +53720,40 @@
         "topCategories": [
           "耳语",
           "敲击"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UCWDJ7OAQZk4l_tQUV11USXA",
+        "platform": "youtube",
+        "name": "LemonLeafASMR",
+        "url": "https://www.youtube.com/@LemonLeafASMR",
+        "avatar": "",
+        "description": "",
+        "followers": 214000,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "角色扮演",
+          "刷麦"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UC0I98KBJ3FBk1oN6SS2xi1w",
+        "platform": "youtube",
+        "name": "PlainVanillaBean ASMR",
+        "url": "https://www.youtube.com/@plainvanillabeanasmr",
+        "avatar": "",
+        "description": "",
+        "followers": 211000,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 2,
+        "topCategories": [
+          "角色扮演",
+          "耳语",
+          "刷麦",
+          "硬是睡不着"
         ],
         "femaleHost": false
       },
@@ -52318,7 +53829,7 @@
         "description": "",
         "followers": 193000,
         "femaleHostEvidence": null,
-        "qualifyingVideos": 4,
+        "qualifyingVideos": 5,
         "topCategories": [
           "耳语",
           "刷麦",
@@ -52400,13 +53911,13 @@
         "url": "https://www.youtube.com/@tabi_ASMR",
         "avatar": "",
         "description": "",
-        "followers": 158000,
+        "followers": 160000,
         "femaleHostEvidence": null,
-        "qualifyingVideos": 2,
+        "qualifyingVideos": 3,
         "topCategories": [
           "无人声",
-          "掏耳",
-          "敲击"
+          "敲击",
+          "掏耳"
         ],
         "femaleHost": false
       },
@@ -52441,6 +53952,21 @@
         "femaleHost": false
       },
       {
+        "id": "UCyRCMSzw2MY2FVEtghDpBAA",
+        "platform": "youtube",
+        "name": "Dreams of Peaches",
+        "url": "https://www.youtube.com/@DreamsofPeaches",
+        "avatar": "",
+        "description": "",
+        "followers": 136000,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "UC5K74ZbsjkUi3ohnq-vCcEw",
         "platform": "youtube",
         "name": "Jellybean Green ASMR",
@@ -52452,6 +53978,22 @@
         "qualifyingVideos": 1,
         "topCategories": [
           "掏耳",
+          "角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UCbIEbDwsCk2eLXcncOYvN5g",
+        "platform": "youtube",
+        "name": "Tom Who ASMR",
+        "url": "https://www.youtube.com/@TomWhoASMR",
+        "avatar": "",
+        "description": "",
+        "followers": 133000,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "耳语",
           "角色扮演"
         ],
         "femaleHost": false
@@ -52505,6 +54047,38 @@
         "femaleHost": false
       },
       {
+        "id": "UCvkeDkgV5015Egqdf8U02Nw",
+        "platform": "youtube",
+        "name": "Message in a bottle ASMR",
+        "url": "https://www.youtube.com/@messageinabottle-ASMR",
+        "avatar": "",
+        "description": "",
+        "followers": 119000,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "角色扮演",
+          "刷麦"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UCbZZlqASU668-wyW1K2kYBw",
+        "platform": "youtube",
+        "name": "REM Kanashibari Ch.【V4Mirai】",
+        "url": "https://www.youtube.com/@REMKanashibari",
+        "avatar": "",
+        "description": "",
+        "followers": 114000,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "耳语",
+          "角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "UCsr9ZL41tukMWLrqK-Edqaw",
         "platform": "youtube",
         "name": "KJ TINGLES",
@@ -52521,6 +54095,23 @@
         "femaleHost": false
       },
       {
+        "id": "UCUOfJtVY2krFtH62fX1-m6Q",
+        "platform": "youtube",
+        "name": "Sleepy Sab ASMR",
+        "url": "https://www.youtube.com/@SleepySabASMR",
+        "avatar": "",
+        "description": "",
+        "followers": 112000,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "耳语",
+          "敲击",
+          "硬是睡不着"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "UChAG-EFW-QuARjnTKT2cKgA",
         "platform": "youtube",
         "name": "Eggsmr",
@@ -52532,6 +54123,22 @@
         "qualifyingVideos": 1,
         "topCategories": [
           "综合触发"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UCMQL-d-Qkza_ltikkBXbQHQ",
+        "platform": "youtube",
+        "name": "Emily Black ASMR",
+        "url": "https://www.youtube.com/@EmilyBlackASMR",
+        "avatar": "",
+        "description": "",
+        "followers": 107000,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "耳语",
+          "角色扮演"
         ],
         "femaleHost": false
       },
@@ -52599,6 +54206,21 @@
         "femaleHost": true
       },
       {
+        "id": "UCci9EeuCNF0_dftBmbyN4iA",
+        "platform": "youtube",
+        "name": "SleepTightWicket ASMR",
+        "url": "https://www.youtube.com/@SleepTightWicket",
+        "avatar": "",
+        "description": "",
+        "followers": 93700,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 2,
+        "topCategories": [
+          "角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "UCFHEajJ2TtlLoIR78tOos1A",
         "platform": "youtube",
         "name": "Ashterisk ASMR",
@@ -52626,6 +54248,23 @@
         "qualifyingVideos": 1,
         "topCategories": [
           "角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UCkkNp9yS5NDzN_VEukrtTaQ",
+        "platform": "youtube",
+        "name": "Sleep Sheep Ch.",
+        "url": "https://www.youtube.com/@SleepSheepASMR",
+        "avatar": "",
+        "description": "",
+        "followers": 81900,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 2,
+        "topCategories": [
+          "耳语",
+          "角色扮演",
+          "掏耳"
         ],
         "femaleHost": false
       },
@@ -52669,12 +54308,28 @@
         "url": "https://www.youtube.com/@GentleGF",
         "avatar": "",
         "description": "",
-        "followers": 75700,
+        "followers": 75900,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 2,
+        "topCategories": [
+          "角色扮演",
+          "掏耳"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UCvoQO7lOcmlD5WVuOLmCgmQ",
+        "platform": "youtube",
+        "name": "Zenya Hima Ch.",
+        "url": "https://www.youtube.com/@zenyahima",
+        "avatar": "",
+        "description": "",
+        "followers": 75600,
         "femaleHostEvidence": null,
         "qualifyingVideos": 1,
         "topCategories": [
-          "掏耳",
-          "角色扮演"
+          "耳语",
+          "口腔音"
         ],
         "femaleHost": false
       },
@@ -52685,11 +54340,28 @@
         "url": "https://www.youtube.com/@valeriiavelvetyASMR",
         "avatar": "",
         "description": "",
-        "followers": 72300,
+        "followers": 73800,
         "femaleHostEvidence": null,
-        "qualifyingVideos": 1,
+        "qualifyingVideos": 2,
         "topCategories": [
+          "综合触发",
           "耳语",
+          "角色扮演",
+          "硬是睡不着"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UCghVO_Tw0E_tHyTlycRomEA",
+        "platform": "youtube",
+        "name": "ASMR TinglePlay",
+        "url": "https://www.youtube.com/@asmrtingleplay",
+        "avatar": "",
+        "description": "",
+        "followers": 70900,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 2,
+        "topCategories": [
           "角色扮演"
         ],
         "femaleHost": false
@@ -52851,6 +54523,21 @@
         "femaleHost": false
       },
       {
+        "id": "UClNMZ0tmxdyHMsrvXQ7ATRw",
+        "platform": "youtube",
+        "name": "Simon Hayes ASMR",
+        "url": "https://www.youtube.com/@SimonHayesASMR",
+        "avatar": "",
+        "description": "",
+        "followers": 14000,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "UCE0w_GXmZpeWBCRjTDpBtXA",
         "platform": "youtube",
         "name": "Wendy’s Whispers",
@@ -52862,6 +54549,99 @@
         "qualifyingVideos": 1,
         "topCategories": [
           "综合触发"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UCtYcXOx-gE5RUhL7rd57Ayw",
+        "platform": "youtube",
+        "name": "MadCat Ch. マッドキャット",
+        "url": "https://www.youtube.com/@MaidMadCat",
+        "avatar": "",
+        "description": "",
+        "followers": 13200,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UCz_8ztQ9rcu_UpUp0hv7bYw",
+        "platform": "youtube",
+        "name": "Orchid The Orca",
+        "url": "https://www.youtube.com/@OrchidTheOrcaVT",
+        "avatar": "",
+        "description": "",
+        "followers": 12800,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "无人声",
+          "口腔音"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UCSAqJwWzeH15tRgWxWhE4VA",
+        "platform": "youtube",
+        "name": "JuicyMeela",
+        "url": "https://www.youtube.com/@JuicyMeela",
+        "avatar": "",
+        "description": "",
+        "followers": 12500,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "角色扮演"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UCYO8gopzJRPK2aSPwV09GLg",
+        "platform": "youtube",
+        "name": "Sillywifi ASMR",
+        "url": "https://www.youtube.com/@SillywifiASMR",
+        "avatar": "",
+        "description": "",
+        "followers": 10300,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "刷麦"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UCKNb6scEPZYnFrtmA3J5jUw",
+        "platform": "youtube",
+        "name": "VelvetNight ASMR",
+        "url": "https://www.youtube.com/@VelvetNighttASMR",
+        "avatar": "",
+        "description": "",
+        "followers": 8610,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "综合触发",
+          "硬是睡不着"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UCAivmkXQv6Nrp-HLQsS1YWw",
+        "platform": "youtube",
+        "name": "AkuNEET",
+        "url": "https://www.youtube.com/@AkuNEET",
+        "avatar": "",
+        "description": "",
+        "followers": 6490,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "角色扮演",
+          "刷麦"
         ],
         "femaleHost": false
       },
@@ -52882,37 +54662,70 @@
         "femaleHost": false
       },
       {
+        "id": "UCagKpKy3HvkZbGgt79mcafw",
+        "platform": "youtube",
+        "name": "Southern Pedi ASMR",
+        "url": "https://www.youtube.com/@SouthernPediASMRfeet",
+        "avatar": "",
+        "description": "",
+        "followers": 1460,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "敲击",
+          "硬是睡不着"
+        ],
+        "femaleHost": false
+      },
+      {
+        "id": "UC5Xi3Q_LWlUdXWGNi2m9k1g",
+        "platform": "youtube",
+        "name": "Sticky ASMR",
+        "url": "https://www.youtube.com/@StickyASMR-z7s",
+        "avatar": "",
+        "description": "",
+        "followers": 13,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 1,
+        "topCategories": [
+          "无人声",
+          "敲击"
+        ],
+        "femaleHost": false
+      },
+      {
         "id": "UCk-8OcfL5KCsNKe1TL0V4nA",
         "platform": "youtube",
         "name": "轩子巨2兔（轩子老师）",
         "url": "https://www.youtube.com/@xuanziju2tu819",
+        "avatar": "",
         "description": "Hi~我是轩子巨2兔，这里是我的youtube官方频道，我会和大家分享我原创的ASMR视频。\nHi~ I'm Xuanzi , and this is my official YouTube channel. I will share my original ASMR videos with everyone here.\n",
         "followers": 0,
-        "qualifyingVideos": 35,
+        "femaleHostEvidence": null,
+        "qualifyingVideos": 37,
         "topCategories": [
           "综合触发",
           "硬是睡不着",
           "耳语"
         ],
-        "femaleHost": false,
-        "femaleHostEvidence": null
+        "femaleHost": false
       },
       {
         "id": "UCASDgvj_ZzylBX3sQ6WrLFg",
         "platform": "youtube",
         "name": "你的圈圈儿【声控助眠】",
         "url": "https://www.youtube.com/channel/UCASDgvj_ZzylBX3sQ6WrLFg",
+        "avatar": "",
         "description": "",
         "followers": 0,
+        "femaleHostEvidence": null,
         "qualifyingVideos": 19,
         "topCategories": [
+          "硬是睡不着",
           "耳语",
-          "掏耳",
-          "综合触发",
-          "硬是睡不着"
+          "掏耳"
         ],
-        "femaleHost": false,
-        "femaleHostEvidence": null
+        "femaleHost": false
       }
     ],
     "bilibili": [

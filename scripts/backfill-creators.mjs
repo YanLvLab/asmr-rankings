@@ -199,7 +199,7 @@ async function collectBilibili(data, state) {
               added += 1
             }
           } catch (error) {
-            if (/Bilibili -(?:799|412|352)|HTTP 429/.test(String(error.message))) { limited = true; break }
+            if (/Bilibili -(?:799|412|352)|HTTP (?:412|429)/.test(String(error.message))) { limited = true; break }
             console.warn(`bilibili detail ${item.bvid}: ${String(error.message || error)}`)
           }
           await pause(1200)
@@ -211,7 +211,7 @@ async function collectBilibili(data, state) {
         await pause(1800)
       } catch (error) {
         console.warn(`bilibili channel ${creator.id}: ${String(error.message || error)}`)
-        if (/Bilibili -(?:799|412|352)|HTTP 429/.test(String(error.message))) limited = true
+        if (/Bilibili -(?:799|412|352)|HTTP (?:412|429)/.test(String(error.message))) limited = true
         break
       }
     }

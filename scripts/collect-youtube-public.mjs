@@ -13,7 +13,8 @@ const outputPath = path.resolve(here, '../public/data/rankings.json')
 const maxVideos = Number(process.env.MAX_YOUTUBE_VIDEOS || 240)
 const libraryLimit = Number(process.env.LIBRARY_LIMIT_PER_PLATFORM || 5000)
 const userAgent = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
-const searchQueries = [
+const customSearchQueries = (process.env.YOUTUBE_SEARCH_QUERIES || '').split('|').map((query) => query.trim()).filter(Boolean)
+const searchQueries = [...customSearchQueries,
   'ASMR sleep',
   'ASMR no talking sleep',
   'ASMR whisper sleep',
@@ -223,7 +224,7 @@ function creatorsFrom(videos) {
     .sort((a, b) => b.followers - a.followers || b.qualifyingVideos - a.qualifyingVideos)
 }
 
-function mergeVideos(previousVideos = [], freshVideos = []) {
+export function mergeVideos(previousVideos = [], freshVideos = []) {
   const videos = new Map()
   for (const video of previousVideos) {
     const screening = screenCandidate({
@@ -235,7 +236,23 @@ function mergeVideos(previousVideos = [], freshVideos = []) {
     })
     if (screening.approved && video.durationSeconds >= 180) videos.set(video.id, video)
   }
-  for (const video of freshVideos) videos.set(video.id, { ...videos.get(video.id), ...video })
+  for (const video of freshVideos) {
+    const previous = videos.get(video.id)
+    const sameCover = previous?.coverReview?.status === 'verified' &&
+      previous.coverReview.thumbnail === previous.thumbnail &&
+      (() => {
+        try { return new URL(previous.thumbnail).pathname === new URL(video.thumbnail).pathname }
+        catch { return previous.thumbnail === video.thumbnail }
+      })()
+    videos.set(video.id, {
+      ...previous,
+      ...video,
+      categories: sameCover
+        ? [...new Set([...(video.categories || []), ...((previous.categories || []).filter((category) => category === '硬是睡不着'))])]
+        : video.categories,
+      coverReview: sameCover ? previous.coverReview : undefined,
+    })
+  }
   return [...videos.values()].sort((a, b) => b.views - a.views).slice(0, libraryLimit)
 }
 
@@ -275,6 +292,8 @@ function creatorsForLibrary(videos, previousCreators = [], freshCreators = []) {
 }
 
 async function main() {
+  const data = JSON.parse(await fs.readFile(outputPath, 'utf8'))
+  const existingIds = new Set(data.videos?.youtube?.map((video) => video.id) || [])
   const candidates = new Map()
   let failedSearches = 0
   for (const query of searchQueries.slice(0, maxSearchQueries)) {
@@ -285,7 +304,8 @@ async function main() {
       if (!initialData) throw new Error('搜索页没有可解析的视频结果')
       for (const renderer of collectRenderers(initialData)) {
         const candidate = parseSearchRenderer(renderer)
-        if (candidate.id && candidate.durationSeconds >= 180 && !candidates.has(candidate.id)) candidates.set(candidate.id, candidate)
+        if (candidate.id && candidate.durationSeconds >= 180 && !candidates.has(candidate.id) &&
+          (process.env.YOUTUBE_ONLY_NEW !== '1' || !existingIds.has(candidate.id))) candidates.set(candidate.id, candidate)
       }
       console.log(`search: ${query} (${candidates.size} unique)`)
     } catch (error) {
@@ -320,7 +340,6 @@ async function main() {
     .sort((a, b) => b.views - a.views)
     .slice(0, maxVideos)
     .map(({ approved: _approved, followers: _followers, creatorUrl: _creatorUrl, ...video }) => video)
-  const data = JSON.parse(await fs.readFile(outputPath, 'utf8'))
   const freshCreators = creatorsFrom(enriched.slice(0, maxVideos))
   const videos = mergeVideos(data.videos?.youtube, freshVideos)
   const updatedAt = new Date().toISOString()
