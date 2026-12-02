@@ -1,0 +1,165 @@
+.console-stage {
+  --vent-height: 15dvh;
+  --fascia-width: 100%;
+  /* Both layers meet at the same source row, 75% down the photograph. */
+  --fascia-upper-size: calc((100% - var(--vent-height)) / .75);
+  position: relative; isolation: isolate; display: grid; grid-template-rows: minmax(0, 1fr);
+  padding: 8vh 0 var(--vent-height); gap: 0;
+  background: #191a18 url('./assets/r34-fascia.jpg') center top / var(--fascia-width) var(--fascia-upper-size) no-repeat;
+}
+.console-stage::before, .console-stage::after { content: ''; position: absolute; inset: auto 0 0; height: var(--vent-height); background: url('./assets/r34-fascia.jpg') center bottom / var(--fascia-width) 400% no-repeat; }
+.console-stage::before { z-index: -1; }
+.console {
+  width: min(100%,74vw); padding: 3px clamp(8px,1.6vw,22px) 5px;
+  border-radius: 0; border: 0; box-shadow: none;
+  background: linear-gradient(90deg,#15171500,#151715ed 7%,#151715ed 93%,#15171500);
+}
+.console-header { gap: 12px; }
+.console-header .console-power { width: 49px; height: 49px; }
+.console-header .status-lcd { min-height: 43px; padding-block: 4px; }
+.console-brand { gap: 0; padding-left: 0; }
+.console-brand > span { font-size: 11px; color: #d0d0c2; }
+.console-brand strong { font-size: clamp(16px,2vw,27px); font-style: normal; letter-spacing: .015em; }
+.console-brand small { font-size: 8px; }
+.oem-modes { display: grid; grid-template-columns: 1fr minmax(0,2.2fr) 1fr 1fr; gap: 5px; min-width: 0; }
+.oem-modes button { min-height: 44px; width: 100%; padding: 2px 4px; white-space: nowrap; border: 1px solid #10120f; border-radius: 3px; color: #deded0; background: linear-gradient(#454740,#252821); box-shadow: inset 0 1px #72766a,0 2px #0f110f; font-size: 12px; }
+.oem-modes button:active { transform: translateY(1px); box-shadow: inset 0 2px 4px #0009; }
+.oem-modes button[aria-current=page], .oem-modes button[aria-pressed=true] { color: #ffd091; background: linear-gradient(#40352a,#292721); box-shadow: inset 0 -2px #cf9458,0 2px #0f110f; }
+.ranking-hardware { display: grid; grid-template-columns: 1fr 1.65fr; gap: 3px; }
+.period-hardware { align-self: center; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); padding: 2px; border: 1px solid #090a09; border-radius: 4px; background: #121412; }
+.period-hardware button { min-height: 30px; border: 0; border-right: 1px solid #151715; background: #30332e; box-shadow: none; font: 10px Consolas,monospace; }
+.period-hardware button:last-child { border-right: 0; }
+.screen-mount { min-height: 0; min-width: 0; display: grid; place-items: stretch center; container-type: size; background: #141814; box-shadow: inset 0 1px 9px #000; }
+.screen-mount .console-bezel { width: 100%; min-width: 0; border-radius: 5px; padding: 3px; background: linear-gradient(110deg,#555b55,#91978f 35%,#484f47 75%,#777d73); }
+.hazard-filter {
+  position: absolute; z-index: 2; left: 50%; bottom: 7.2%; transform: translate(-50%,50%);
+  width: clamp(44px,5.5vw,88px); height: clamp(44px,12vh,108px);
+  border: 1px solid transparent; border-radius: 8px; background: transparent; cursor: pointer;
+}
+.console-stage::after {
+  z-index: 1; pointer-events: none; opacity: 0; transition: opacity .16s ease;
+  /* Sample the existing emblem at exactly the same coordinates as the vent layer. */
+  clip-path: ellipse(2% 14% at 50.2% 54%);
+  filter: saturate(3) contrast(1.65) brightness(1.65);
+  mix-blend-mode: lighten;
+}
+.console-stage:has(> .hazard-filter:is(:hover,:focus-visible,[aria-pressed=true]:not(:disabled)))::after { opacity: 1; }
+.hazard-filter:focus-visible { outline: none; }
+@media (prefers-reduced-motion: reduce) { .console-stage::after { transition: none; } }
+.hazard-filter:active:not(:disabled) { transform: translate(-50%,50%) scale(.96); }
+.hazard-filter:disabled { cursor: default; }
+.lcd-female { color: #f3c18c; font-weight: 700; }
+.powered .console-power::after { opacity: 0; }
+.powered .console-screen {
+  --paper:#10171c; --sheet:#202b32; --rule:#35444b; --ink:#f1f3f4; --muted:#a9b6bb; --faint:#a1b0b5; --olive:#a8d58f; --brown:#e3b779;
+  background: #10171c; box-shadow: inset 0 0 14px #070c10; scrollbar-color: #62747c #151f25; color: var(--ink);
+  font-family: system-ui,'Microsoft YaHei','Microsoft JhengHei',sans-serif;
+}
+.console-screen :is(h1,h2,h3,.brand-type strong) { font-family: inherit; }
+.console-screen .page-heading h1 { font-size: clamp(21px, 2.4vw, 32px); font-weight: 720; letter-spacing: -.025em; }
+.console-screen :is(.eyebrow,.discover-heading h1 span) { display: none; }
+.console-screen .main-content { padding: 14px clamp(10px,2vw,26px) 24px; }
+.console-screen .search-shell,.console-screen .creator-search { background: #202b32; border: 1px solid #35444b; border-radius: 12px; }
+.console-screen .tools-row { min-height: 46px; border-bottom: 0; margin-top: 4px; }
+.console-screen .tools-row select,.console-screen .tools-row .view-switch button,.console-screen .mobile-filter-button,.female-chip { min-height: 44px; }
+.console-screen :is(.select-field select,.view-switch,.mobile-filter-button,.button,.backup-panel,.empty-state,.recent-item,.about-grid section) { background: var(--sheet); color: var(--ink); border-color: var(--rule); border-radius: 12px; }
+.console-screen :is(.button,.icon-button,.creator-discography summary,.board-tabs button,.saved-tabs button) { min-height: 44px; }
+.female-chip { padding: 0 10px; border: 1px solid #45575f; border-radius: 12px; background: #27353c; color: var(--ink); white-space: nowrap; font-size: 12px; }
+.female-chip span { margin-inline-end: 5px; font-size: 16px; }
+.female-chip[aria-pressed=true] { background: #b0d59d; color: #19271a; border-color: #b0d59d; }
+.console-screen .video-grid { gap: 10px; }
+.console-screen .filter-deck + .video-grid { margin-top: 6px; }
+.filter-deck { margin-top: 5px; }
+.filter-strip,.filter-options { display: flex; align-items: center; gap: 6px; overflow-x: auto; scrollbar-width: thin; }
+.filter-strip { min-height: 46px; }
+.filter-options { margin-top: 5px; padding: 3px 1px; border-radius: 9px; background: #17232a; }
+.filter-strip > *, .filter-options > * { flex: none; }
+.filter-pill {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 10px;
+  white-space: nowrap; border: 1px solid #40525c; border-radius: 11px; background: #22313a; color: #ecf1f4; font-size: 12px;
+}
+.filter-pill small { color: #bac8ce; }
+.filter-pill strong { font-size: 12px; }
+.filter-pill:is([aria-expanded=true],[aria-pressed=true]) { border-color: #d9ac6b; background: #3a342a; color: #ffdaa2; }
+.filter-strip .clear-button { min-height: 44px; white-space: nowrap; }
+.console-screen .video-rank { color: #e6b87e; font-size: 18px; font-variant-numeric: tabular-nums; }
+.console-screen .creator-avatar { background: #344650; color: #cfe0e8; }
+.console-screen .creator-card { border: 1px solid #35444b; }
+.console-screen .saved-tabs button[aria-selected=true] { color: #e6b87e; }
+.console-screen :is(.video-card,.creator-card) { border: 0; border-radius: 14px; background: #202b32; overflow: hidden; }
+.console-screen .video-cover { border-radius: 12px; background: #35444b; }
+.console-screen .video-info { padding: 8px 10px; }
+.console-screen .video-title-row .save-button { margin: -4px -4px 0 0; min-width: 44px; }
+.console-screen .cover-duration { top: 7px; bottom: auto; }
+.console-screen :is(.cover-duration,.cover-platform) { border-radius: 5px; background: #10171ce6; }
+.console-screen .ranking-list { gap: 6px; }
+.console-screen .ranking-list .video-card { padding: 5px; }
+.console-screen .creator-card { padding: 12px; }
+.console-screen .creator-discography summary { align-content: center; }
+.console-screen.notice-screen { overflow: hidden; }
+.console-screen .entry-gate {
+  height: 100%; min-height: 0; padding: 0; display: grid; place-items: stretch; place-content: stretch;
+  background: linear-gradient(135deg, #223039, #141e25 70%);
+}
+.console-screen .entry-gate-panel {
+  display: grid; align-content: center; gap: clamp(7px, 3cqh, 16px); width: 100%; max-width: 680px;
+  margin-inline: auto; padding: clamp(8px, 4cqh, 24px) clamp(12px, 5vw, 48px);
+  border: 0; background: transparent;
+}
+.entry-gate-heading { display: flex; align-items: center; gap: 12px; }
+.entry-warning-icon {
+  flex: none; display: grid; place-items: center; width: clamp(32px, 14cqh, 52px); aspect-ratio: 1;
+  border: 1px solid #d9ac6b; border-radius: 12px; background: #d9ac6b24; color: #ffcc82;
+  font: 750 clamp(20px, 9cqh, 33px)/1 system-ui, sans-serif;
+}
+.console-screen .entry-gate h1 { margin: 2px 0 0; font-size: clamp(19px, 9cqh, 32px); }
+.console-screen .entry-gate p { margin: 0; max-width: 65ch; color: #d3dce0; font-size: clamp(12px, 5cqh, 15px); line-height: 1.48; }
+.entry-gate-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.console-screen .entry-gate-enter { margin: 0; background: #e2b473; color: #211b13; border-color: #e2b473; }
+.period-badge { font: 12px Consolas,monospace; color: #e3b779; }
+.console-screen [data-tuned] { background: #364b45; }
+.console-screen .discover-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.console-screen .discover-heading .heading-count { margin: 0; white-space: nowrap; font-size: 11px; }
+.console-screen .discover-heading h1 { font-size: clamp(18px,2.3vw,29px); }
+.console-screen .search-shell { height: 44px; }
+.console-screen .tools-row { display: flex; flex-wrap: nowrap; justify-content: flex-start; min-height: 46px; overflow-x: auto; scrollbar-width: thin; }
+.console-screen .tools-row :is(.advanced-filters,.tool-actions) { display: flex; flex: none; gap: 6px; }
+.console-screen .tools-row .select-field { flex: none; white-space: nowrap; }
+.console-screen .tools-row .text-button:has(.lucide-shuffle) { display: none; }
+.console-screen .tools-row + .video-grid { margin-top: 5px; }
+.console-screen .tools-row .clear-button { flex: none; white-space: nowrap; }
+.dial-buttons .dial { width: clamp(36px,6vh,60px); background: url('./assets/r34-dial.png') center / contain no-repeat; border: 0; box-shadow: none; }
+.dial-buttons .dial:active { transform: translateY(2px) scale(.97); }
+@media(max-width:650px) {
+  .console-stage { --vent-height: 12dvh; --fascia-width: 125%; padding-top: 4vh; }
+  .console-stage::after { clip-path: ellipse(2.5% 14% at 50.25% 54%); }
+  .hazard-filter { bottom: 5.8%; height: clamp(44px,9vh,80px); }
+  .console { width: 100%; }
+  .screen-mount .console-bezel { width: 100%; }
+  .oem-modes { grid-template-columns: repeat(4,minmax(0,1fr)); row-gap: 3px; }
+  .ranking-hardware { display: contents; }
+  .period-hardware { grid-row: 2; grid-column: 1/-1; }
+  .period-hardware button { min-height: 30px; }
+  .console-screen .tool-actions { gap: 4px; }
+}
+
+
+/* Detents and power transitions for the R34 hardware panel. */
+.console-stage.starting .status-lcd { opacity: 1; color: #c6f7a5; }
+.console-stage.powered .console-screen { animation: display-start 240ms ease-out; }
+.console-stage.dimming .console-screen { filter: brightness(.15); transition: filter 260ms ease-in; pointer-events: none; }
+@keyframes display-start { from { filter: brightness(.2); } to { filter: brightness(1); } }
+.console-screen :is(.video-card, .creator-card, .recent-item):has([data-tuned]) {
+  outline: 2px solid #e9a66b;
+  outline-offset: -2px;
+  scroll-margin-block: 5px;
+}
+.console-screen [data-tuned] { outline: none; background: transparent; }
+.console-controls button:not(:disabled):active, .period-hardware button:not(:disabled):active {
+  translate: 0 1px;
+  filter: brightness(.82);
+}
+@media (prefers-reduced-motion: reduce) {
+  .console-stage.powered .console-screen { animation: none; }
+  .console-stage.dimming .console-screen { transition: none; }
+}

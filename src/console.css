@@ -13,7 +13,7 @@ html, body, #root { height: 100%; overflow: hidden; }
   background: repeating-linear-gradient(0deg, #ffffff03 0 1px, transparent 1px 3px), linear-gradient(#303231, #1b1d1e);
   box-shadow: inset 0 1px 2px #ffffff50, 0 12px 28px #0009;
 }
-.console-header { display: grid; grid-template-columns: 1fr minmax(0, 3fr) 1fr; align-items: center; gap: 12px; }
+.console-header { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 14px; }
 .console-brand { padding-left: 10px; display: grid; gap: 2px; }
 .console-brand strong { font-style: italic; font-size: clamp(16px, 2.4vw, 34px); letter-spacing: -.06em; white-space: nowrap; }
 .console-brand strong span { color: #bdc1bf; }
@@ -23,29 +23,42 @@ html, body, #root { height: 100%; overflow: hidden; }
   min-width: 0; padding: 8px 12px; min-height: 52px; border: 3px solid #111513; border-radius: 5px;
   background: repeating-linear-gradient(0deg, #080d0960 0 1px, transparent 1px 3px), #17251b;
   box-shadow: inset 0 2px 6px #000a, 0 1px #4b514c; color: #8a9f83;
-  font: 13px/1.35 Consolas, 'Microsoft JhengHei', monospace;
+  display: grid; align-content: center; gap: 3px;
+  container-type: inline-size; white-space: nowrap;
+  font: 700 clamp(12px, 2vw, 28px)/1.05 Consolas, 'Microsoft JhengHei', monospace;
 }
 .powered .status-lcd { background-color: #253c29; color: #c0f7a5; text-shadow: 0 0 6px #96e87755; }
-.status-lcd > div { display: flex; gap: 10px; min-width: 0; }
 .status-lcd span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lcd-line { display: flex; align-items: center; gap: clamp(6px, 2cqw, 15px); min-height: 1em; font-size: clamp(10px, 3cqw, 19px); }
+.status-lcd time { flex: none; }
 .status-lcd time { font-weight: bold; }
-.console-power, .console-modes button, .console-switches button, .dial-buttons button {
+.console-power, .console-female, .console-switches button, .dial-buttons button {
   color: inherit; border: 1px solid #090a0a; background: linear-gradient(#414443, #262828 55%, #222424);
   box-shadow: inset 0 1px #ffffff24, 0 2px 2px #0009; border-radius: 5px;
 }
-.console-power:active, .console-modes button:active, .console-switches button:active, .dial-buttons button:active { transform: translateY(1px); box-shadow: inset 0 2px 3px #0009; }
+.console-power:active, .console-switches button:active, .dial-buttons button:active { transform: translateY(1px); box-shadow: inset 0 2px 3px #0009; }
+.console-header-buttons { display: flex; align-items: center; gap: 10px; }
+.console-female { width: 54px; height: 54px; padding: 4px; border-radius: 4px; font-size: 11px; line-height: 1.15; }
+.console-female[aria-pressed=true], .console-female:active { transform: translateY(2px); color: var(--amber); background: #191a19; box-shadow: inset 0 3px 7px #000, 0 1px #666; }
 .console :focus-visible { outline: 2px solid #df9453; outline-offset: 2px; }
 .console button:disabled { opacity: .55; cursor: default; }
 .console-power { position: relative; justify-self: end; width: 62px; height: 62px; border-radius: 50%; font-size: 10px; }
 .console-power span { display: block; font-size: 24px; line-height: 1; color: var(--amber); }
 .console-power::after { content: ''; position: absolute; inset: -4px; border: 1px solid #ffb56d; border-radius: 50%; pointer-events: none; animation: power-guide 2s ease-out infinite; }
 .powered .console-power::after { animation: none; opacity: .35; }
+.console-power { box-shadow: inset 0 1px #ffffff24, inset 0 0 10px #d5894329, 0 2px 2px #0009; }
+.starting .console-power { transform: translateY(2px); opacity: 1; }
+.starting .console-power::after { animation: power-start 260ms ease-in both; }
+@keyframes power-start { from { opacity: .8; transform: scale(1.15); } to { opacity: 0; transform: scale(.9); } }
 @keyframes power-guide { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(1.22); } }
-.console-modes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; }
-.console-modes button { min-height: 42px; font-size: 12px; padding: 4px; }
-.console-modes small { display: block; font-size: 9px; color: #bdbfbc; }
-.powered .console-modes button[aria-pressed=true], .powered .console-switches button:not(:disabled) { color: var(--amber); }
-.powered .console-modes button[aria-pressed=true] small { color: var(--amber); }
+.mode-rail { min-width: 0; display: grid; padding-inline: 3px; }
+.mode-detents { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3px; }
+.mode-detents button { color: #c4c6c3; border: 0; background: none; font-size: 11px; min-height: 21px; padding: 0 2px; }
+.mode-detents button::before { content: ''; display: inline-block; width: 5px; height: 5px; border-radius: 50%; margin-inline-end: 5px; background: #686d67; box-shadow: inset 0 1px #161816; vertical-align: middle; }
+.mode-detents [aria-current=page]:not(:disabled)::before { background: #ffb872; box-shadow: 0 0 4px #f3a35970; }
+.mode-detents button:first-child { text-align: left; }
+.mode-detents button:last-child { text-align: right; }
+.powered .mode-detents [aria-current=page], .powered .console-switches button:not(:disabled) { color: var(--amber); }
 .console-bezel {
   min-height: 0; padding: 5px; border-radius: 8px; position: relative;
   background: repeating-linear-gradient(0deg, #ffffff25 0 1px, #0002 1px 2px, transparent 2px 4px), linear-gradient(110deg,#666c6c,#a1a6a3 25%,#4e5353 65%,#8c9291);
@@ -55,17 +68,33 @@ html, body, #root { height: 100%; overflow: hidden; }
   height: 100%; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; position: relative;
   background: #14191b; color: var(--ink); border: 2px solid #0b1011; border-radius: 4px;
 }
-.powered .console-screen { background: #e3e7e5; --paper: #e3e7e5; --sheet: #edf0ee; --rule: #b5beba; }
-.console-screen .main-content { padding: 20px clamp(12px, 2.3vw, 32px) 30px; }
+.powered .console-screen { background: repeating-linear-gradient(0deg, #354a3606 0 1px, transparent 1px 4px), #e0e7df; box-shadow: inset 0 2px 9px #34463855; --paper: #e0e7df; --sheet: #edf0eb; --rule: #b5beba; animation: lcd-on 180ms ease-out; }
+@keyframes lcd-on { from { opacity: .55; } to { opacity: 1; } }
+.console-screen { scrollbar-width: thin; scrollbar-color: #788879 #cdd7cd; }
+.console-screen::-webkit-scrollbar { width: 7px; }
+.console-screen::-webkit-scrollbar-button { display: none; }
+.console-screen .main-content { padding: 12px clamp(12px, 2.3vw, 32px) 24px; }
 .console-screen .site-footer { padding: 16px clamp(12px, 2.3vw, 32px); }
-.console-screen .page-heading { margin-bottom: 14px; padding-bottom: 12px; }
+.console-screen .page-heading { margin: 0 0 8px; padding: 0; border: 0; }
 .console-screen .page-heading h1 { font-size: clamp(22px, 3vw, 34px); }
-.console-screen .search-shell { margin-bottom: 8px; }
+.console-screen .discover-heading p { margin: 3px 0 0; }
+.console-screen .search-shell { height: 46px; margin: 0; }
+.console-screen .tools-row { min-height: 38px; padding: 0; gap: 6px; }
+.console-screen .tools-row select, .console-screen .tools-row .view-switch button { height: 34px; min-height: 0; }
+.console-screen .results-heading { margin: 8px 0; padding: 0; border: 0; }
+.console-screen .results-heading h2 { margin: 0; font-size: 21px; }
+.console-screen .editorial-split { margin-top: 24px; }
+.console-screen .video-card:hover .video-cover img { filter: none; }
+.console-screen :is(.video-card,.creator-card):has([data-tuned]) { outline: 2px solid #a7612d; outline-offset: 2px; }
+.period-options { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+.period-options button { border: 1px solid var(--rule); background: var(--sheet); padding: 3px 8px; font: 11px Consolas, monospace; }
+.period-options [aria-pressed=true] { background: #c6d1c4; }
 .console-screen .back-top { position: sticky; inset: auto; bottom: 10px; margin: 0 12px 10px auto; }
 .console-screen [data-tuned] { outline: 2px solid #a24d16; outline-offset: 2px; background: #f8d9be; }
 .console-standby, .console-screen .entry-gate { min-height: 100%; display: grid; place-content: center; }
 .console-standby { color: #a7b5b2; text-align: center; font-family: Consolas, monospace; }
 .console-standby span { font-size: clamp(32px, 6vw, 72px); letter-spacing: .12em; }
+.console-standby strong { color: #eeb883; letter-spacing: .15em; font-size: 12px; }
 .console-standby p { color: #a9a89c; }
 .console-screen .entry-gate { padding: 12px; }
 .console-screen .entry-gate-panel { padding: clamp(12px, 3vw, 30px); }
@@ -82,28 +111,43 @@ html, body, #root { height: 100%; overflow: hidden; }
 .dial-buttons > button { min-width: 24px; min-height: 30px; }
 .dial-buttons .dial {
   touch-action: none; display: grid; place-items: center; width: clamp(36px, 6vw, 64px); aspect-ratio: 1;
-  border-radius: 50%; border: 2px solid #0a0c0c;
-  background: repeating-conic-gradient(#6c716e 0deg 2deg, #262a29 2deg 14deg);
+  border-radius: 50%; border: 2px solid #0a0b0b;
+  background: linear-gradient(#353636, #101111 65%);
+  box-shadow: inset 0 1px #6b6d6c, 0 4px 0 #080909, 0 5px 5px #0009;
 }
-.dial span { display: block; position: relative; width: 78%; height: 78%; border-radius: 50%; background: radial-gradient(circle at 40% 28%, #444947,#212423 75%); box-shadow: 0 0 0 1px #121514; }
+.dial span { display: block; position: relative; width: 92%; height: 92%; border-radius: 50%; transition: transform 180ms ease-out; }
 .dial span::before { content: ''; position: absolute; top: 4px; left: calc(50% - 1px); width: 2px; height: 8px; background: var(--amber); }
 .console-center { min-width: 0; }
 .band-track { display: grid; font-size: 10px; gap: 2px; }
 .band-track span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .band-track b { margin-left: 7px; color: #f4c09a; }
-.band-track input { width: 100%; margin: 0; accent-color: #b97e52; height: 20px; }
+.band-track small { margin-left: 8px; color: #a9b6aa; }
+.band-stepper { display: grid; grid-template-columns: 22px minmax(0, 1fr) 22px; gap: 5px; align-items: center; }
+.band-stepper button { height: 23px; border: 1px solid #141616; border-radius: 3px; background: #2a2d2c; color: #e2c3a7; }
+.band-stepper .mechanical-rail { background-image: linear-gradient(90deg, #858d81 1px, transparent 1px); background-repeat: repeat-x; background-position: left bottom; }
+.mechanical-rail {
+  appearance: none; width: 100%; min-width: 0; margin: 0; height: 25px;
+  background: transparent; cursor: ew-resize;
+}
+.mechanical-rail::-webkit-slider-runnable-track { height: 10px; border-radius: 3px; background: #101212; box-shadow: inset 0 2px 4px #000, 0 1px #5b5d5b; }
+.mechanical-rail::-moz-range-track { height: 10px; border-radius: 3px; background: #101212; box-shadow: inset 0 2px 4px #000, 0 1px #5b5d5b; }
+.mechanical-rail::-webkit-slider-thumb { appearance: none; width: 28px; height: 20px; margin-top: -6px; border-radius: 3px; border: 1px solid #080909; background: repeating-linear-gradient(90deg, transparent 0 4px, #ffffff25 4px 5px) center / 13px 11px no-repeat, linear-gradient(#505251, #202221); box-shadow: inset 0 1px #ffffff45, 0 3px 0 #050606; }
+.mechanical-rail::-moz-range-thumb { width: 26px; height: 18px; border-radius: 3px; border: 1px solid #080909; background: repeating-linear-gradient(90deg, transparent 0 4px, #ffffff25 4px 5px) center / 13px 11px no-repeat, linear-gradient(#505251, #202221); box-shadow: inset 0 1px #ffffff45, 0 3px 0 #050606; }
+.mechanical-rail:active::-webkit-slider-thumb { box-shadow: inset 0 2px 4px #000, 0 1px #050606; }
+.mechanical-rail:active::-moz-range-thumb { box-shadow: inset 0 2px 4px #000, 0 1px #050606; }
+.mechanical-rail:disabled { opacity: .5; cursor: default; }
 .console-switches { display: flex; gap: 4px; }
 .console-switches button { flex: 1; min-width: 0; padding: 3px; min-height: 27px; font-size: clamp(8px, 1.3vw, 11px); white-space: nowrap; }
 @media (max-width: 570px) {
   .console { border-radius: 10px; }
-  .console-header { grid-template-columns: minmax(0,1fr) 46px; gap: 9px; }
+  .console-header { grid-template-columns: minmax(0,1fr) auto; gap: 7px; }
   .console-brand { display: none; }
   .console-power { width: 43px; height: 43px; font-size: 8px; }
   .console-power span { font-size: 17px; }
-  .status-lcd { min-height: 44px; font-size: 11px; padding: 4px 8px; }
-  .console-modes button { min-height: 34px; font-size: 10px; }
-  .console-modes small { font-size: 8px; }
+  .status-lcd { min-height: 44px; padding: 4px 5px; gap: 4px; }
+  .console-header-buttons { gap: 5px; }
+  .console-female { width: 40px; height: 40px; font-size: 9px; }
   .dial-buttons { gap: 2px; }
   .dial-buttons > button { min-width: 19px; }
 }
-@media (prefers-reduced-motion: reduce) { .console-power::after { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .console-power::after, .starting .console-power::after, .powered .console-screen { animation: none; } .dial span { transition: none; } }
