@@ -1,15 +1,16 @@
 {
-  "generatedAt": "2026-12-03T21:10:42.316Z",
+  "generatedAt": "2026-12-04T10:50:29.528Z",
   "lookbackDays": 3650,
   "sources": {
     "youtube": {
       "status": "live",
-      "updatedAt": "2026-12-03T21:10:00.101Z",
+      "updatedAt": "2026-12-04T10:49:47.576Z",
       "note": "公开页面无密钥采集；本次新增/更新 0 条"
     },
     "bilibili": {
-      "status": "live",
-      "updatedAt": "2026-12-03T21:00:51.275Z"
+      "status": "stale",
+      "updatedAt": "2026-12-03T21:00:51.275Z",
+      "note": "Bilibili verification required"
     }
   },
   "videos": {
@@ -220,7 +221,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/2WDphvKaL7w/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:15.413Z"
+        }
       },
       {
         "id": "3VPFzo50yiM",
@@ -244,7 +254,16 @@
           "适合长时间收听",
           "明确睡眠意图"
         ],
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/3VPFzo50yiM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLClW0dZMo8crymo0KuWK1a1W6ELLA",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.01,
+          "checkedAt": "2026-12-04T10:50:15.593Z"
+        }
       },
       {
         "id": "CB_g47q-08g",
@@ -308,7 +327,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/QD_shzfvFiU/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCdNPsqF1a9RyaQPnfJF_9UcZFpbQ",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.051,
+          "checkedAt": "2026-12-04T10:50:15.761Z"
+        }
       },
       {
         "id": "eligMNZsAPw",
@@ -372,7 +400,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/J1g63xItZcc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB17zt7QUKCzRTdUukVGsik8WwCww",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.039,
+          "checkedAt": "2026-12-04T10:50:15.930Z"
+        }
       },
       {
         "id": "BSmYxnvUDHw",
@@ -397,7 +434,16 @@
           "明确睡眠意图",
           "放松用途"
         ],
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/BSmYxnvUDHw/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB1AaAAuADigIMCAAQARh_ID0oIjAP&rs=AOn4CLBs0ReDRtuWpSasOAJvf_4WxPEfQw",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:16.493Z"
+        }
       },
       {
         "id": "h9BZ77q33N8",
@@ -421,7 +467,16 @@
           "适合长时间收听",
           "明确睡眠意图"
         ],
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/h9BZ77q33N8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD5t-a00eb6PF8W_dIL8V_Jghn68w&usqp=CBQ",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.025,
+          "checkedAt": "2026-12-04T10:50:16.664Z"
+        }
       },
       {
         "id": "bNSMgOA79Qo",
@@ -552,7 +607,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/_4uJ-08cgBo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA8nY78kTDHwyPbhgmlXYWJ3Eqnig",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:18.935Z"
+        }
       },
       {
         "id": "ZhXTCDnPja8",
@@ -648,7 +712,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/EGXFMmKiznY/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:20.773Z"
+        }
       },
       {
         "id": "t6lXfoK3680",
@@ -676,7 +749,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/t6lXfoK3680/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.074,
+          "checkedAt": "2026-12-04T10:50:23.761Z"
+        }
       },
       {
         "id": "e0pWWSFHBA4",
@@ -886,7 +968,16 @@
           "低刺激声音形式",
           "放松用途"
         ],
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/3gOqY9O3dP4/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLBMxQLmg6miWQHZ5ui97GNAXuyh5Q",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.001,
+          "checkedAt": "2026-12-04T10:50:24.681Z"
+        }
       },
       {
         "id": "rWk3TjhaVHA",
@@ -948,7 +1039,16 @@
           "放松用途",
           "沉浸式角色扮演"
         ],
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/HEB44D2_AG0/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.004,
+          "checkedAt": "2026-12-04T10:50:26.969Z"
+        }
       },
       {
         "id": "dlOKBYb3aRA",
@@ -1009,7 +1109,16 @@
           "明确睡眠意图",
           "放松用途"
         ],
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/NUVOlP93QPQ/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDzRgLGUz5umh30_rsHwJx6C6Ja7Q",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.115,
+          "checkedAt": "2026-12-04T10:50:27.184Z"
+        }
       },
       {
         "id": "4MiMWsBXotQ",
@@ -4970,7 +5079,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/Z7YtrS_6t9k/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCXUrSsJjZSFdQL0xDbubZdfcnOzg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.022,
+          "checkedAt": "2026-12-04T10:49:53.492Z"
+        }
       },
       {
         "id": "DcuC5t3DcEc",
@@ -5058,7 +5176,16 @@
           "典型 ASMR 触发",
           "沉浸式角色扮演"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/1WC0zs2RhNQ/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.149,
+          "checkedAt": "2026-12-04T10:49:53.846Z"
+        }
       },
       {
         "id": "wfd2htaH1eU",
@@ -5148,7 +5275,16 @@
           "耳部触发音",
           "放松用途"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/DHeGi44XGUQ/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.008,
+          "checkedAt": "2026-12-04T10:49:55.384Z"
+        }
       },
       {
         "id": "o55ymbBLlh8",
@@ -5177,7 +5313,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/o55ymbBLlh8/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.179,
+          "checkedAt": "2026-12-04T10:49:55.579Z"
+        }
       },
       {
         "id": "Jv-pP7UoxZs",
@@ -5203,7 +5348,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/Jv-pP7UoxZs/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLBW_r2OrvIgdj161jU8o8bLrXGGNw",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.018,
+          "checkedAt": "2026-12-04T10:49:55.819Z"
+        }
       },
       {
         "id": "rTXdbj9tovE",
@@ -5231,7 +5385,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/rTXdbj9tovE/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.122,
+          "checkedAt": "2026-12-04T10:49:57.305Z"
+        }
       },
       {
         "id": "cDAp44KEC6M",
@@ -5256,7 +5419,16 @@
           "明确睡眠意图",
           "低刺激声音形式"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/cDAp44KEC6M/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBvkszgZT_iIuNW9hyGLCVpUdAN0w",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.063,
+          "checkedAt": "2026-12-04T10:49:57.492Z"
+        }
       },
       {
         "id": "zjFDCaeS090",
@@ -5281,7 +5453,16 @@
           "明确睡眠意图",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/zjFDCaeS090/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.042,
+          "checkedAt": "2026-12-04T10:49:57.664Z"
+        }
       },
       {
         "id": "2Kzg87hdL2A",
@@ -5364,7 +5545,16 @@
           "低刺激声音形式",
           "耳部触发音"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/CAbg8Upq1ww/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.027,
+          "checkedAt": "2026-12-04T10:49:58.586Z"
+        }
       },
       {
         "id": "1zYrAehQUOc",
@@ -5389,7 +5579,16 @@
           "明确睡眠意图",
           "放松用途"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/1zYrAehQUOc/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.019,
+          "checkedAt": "2026-12-04T10:49:58.801Z"
+        }
       },
       {
         "id": "8-fH0pSNZ5s",
@@ -5416,7 +5615,16 @@
           "低刺激声音形式",
           "放松用途"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/8-fH0pSNZ5s/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.005,
+          "checkedAt": "2026-12-04T10:49:58.975Z"
+        }
       },
       {
         "id": "E_ZZn6St3vw",
@@ -5499,7 +5707,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/YFI8FFIP5ng/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:49:59.717Z"
+        }
       },
       {
         "id": "lUbnU__SNHI",
@@ -5527,7 +5744,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/lUbnU__SNHI/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.002,
+          "checkedAt": "2026-12-04T10:49:59.922Z"
+        }
       },
       {
         "id": "5XV5FHiVBWg",
@@ -5553,7 +5779,16 @@
           "放松用途",
           "沉浸式角色扮演"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/5XV5FHiVBWg/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.09,
+          "checkedAt": "2026-12-04T10:50:00.103Z"
+        }
       },
       {
         "id": "h_nSSiaeNp0",
@@ -5577,7 +5812,16 @@
           "适合长时间收听",
           "明确睡眠意图"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/h_nSSiaeNp0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBYANKrNoPmnK79_QjiGLgD9Xmv_w",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:00.296Z"
+        }
       },
       {
         "id": "0rLquxi3NJw",
@@ -5603,7 +5847,16 @@
           "明确睡眠意图",
           "低刺激声音形式"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/0rLquxi3NJw/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLD_00Xf_4kDDkaNMCs9vP1W8Ts4PA",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:00.481Z"
+        }
       },
       {
         "id": "OWgfFo7nnLU",
@@ -5657,7 +5910,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/grkewsTaiaM/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.348,
+          "checkedAt": "2026-12-04T10:50:00.693Z"
+        }
       },
       {
         "id": "czZNWpwCSLk",
@@ -5685,7 +5947,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/czZNWpwCSLk/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.003,
+          "checkedAt": "2026-12-04T10:50:00.882Z"
+        }
       },
       {
         "id": "aIWBJ0zlppk",
@@ -5711,7 +5982,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/aIWBJ0zlppk/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLCmS2518QTfa4iEEf_zQ1nqg6GOig",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:01.056Z"
+        }
       },
       {
         "id": "MKrUky42JBo",
@@ -5738,7 +6018,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/MKrUky42JBo/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:01.319Z"
+        }
       },
       {
         "id": "BmwojB2ByFo",
@@ -5765,7 +6054,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/BmwojB2ByFo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAriYyoeLLkixBM553feEf4nUCgDQ",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.016,
+          "checkedAt": "2026-12-04T10:50:01.510Z"
+        }
       },
       {
         "id": "woGOgiIUI2s",
@@ -5821,7 +6119,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/70RdzsT3O88/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.013,
+          "checkedAt": "2026-12-04T10:50:02.685Z"
+        }
       },
       {
         "id": "cr1Jo9BS5xU",
@@ -5846,7 +6153,16 @@
           "明确睡眠意图",
           "放松用途"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/cr1Jo9BS5xU/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.042,
+          "checkedAt": "2026-12-04T10:50:02.879Z"
+        }
       },
       {
         "id": "D_Zm2yAcOB4",
@@ -5875,7 +6191,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/D_Zm2yAcOB4/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.098,
+          "checkedAt": "2026-12-04T10:50:03.084Z"
+        }
       },
       {
         "id": "HXMqTCQNCp8",
@@ -5981,7 +6306,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/pfPBV9DpgjM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBIriiQtqB5smJ6KUo1dVOyZGrzBQ&usqp=CBQ",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.024,
+          "checkedAt": "2026-12-04T10:50:03.279Z"
+        }
       },
       {
         "id": "zuDUq95jn3Y",
@@ -6007,7 +6341,16 @@
           "耳部触发音",
           "放松用途"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/zuDUq95jn3Y/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.002,
+          "checkedAt": "2026-12-04T10:50:03.465Z"
+        }
       },
       {
         "id": "tngY2GZWCqM",
@@ -6061,7 +6404,16 @@
           "低刺激声音形式",
           "耳部触发音"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/umfJjCuPQhY/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.018,
+          "checkedAt": "2026-12-04T10:50:04.623Z"
+        }
       },
       {
         "id": "5YRfBHYXu-8",
@@ -6087,7 +6439,16 @@
           "明确睡眠意图",
           "耳部触发音"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/5YRfBHYXu-8/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:04.800Z"
+        }
       },
       {
         "id": "LPAmfSUoNWs",
@@ -6139,7 +6500,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/tXyy4mz5kW8/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.006,
+          "checkedAt": "2026-12-04T10:50:05.023Z"
+        }
       },
       {
         "id": "pQS96jmzmik",
@@ -6295,7 +6665,16 @@
           "明确睡眠意图",
           "放松用途"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/mIr5uhovz20/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.097,
+          "checkedAt": "2026-12-04T10:50:05.210Z"
+        }
       },
       {
         "id": "EJziGpUOdIs",
@@ -6323,7 +6702,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/EJziGpUOdIs/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.005,
+          "checkedAt": "2026-12-04T10:50:05.420Z"
+        }
       },
       {
         "id": "gwqmW4R6pA8",
@@ -6347,7 +6735,16 @@
           "适合长时间收听",
           "明确睡眠意图"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/gwqmW4R6pA8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLADVYe-GFhKWS0m9YEN8XjRSSShSA",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.001,
+          "checkedAt": "2026-12-04T10:50:05.601Z"
+        }
       },
       {
         "id": "nNwSrW4pd10",
@@ -6375,7 +6772,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/nNwSrW4pd10/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.012,
+          "checkedAt": "2026-12-04T10:50:05.932Z"
+        }
       },
       {
         "id": "s5Bdy7SuSso",
@@ -6432,7 +6838,16 @@
           "低刺激声音形式",
           "放松用途"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/pqTmbKMHNJc/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.071,
+          "checkedAt": "2026-12-04T10:50:06.164Z"
+        }
       },
       {
         "id": "v6JKL05DYGw",
@@ -6512,7 +6927,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/1CoYElLm7-4/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:06.352Z"
+        }
       },
       {
         "id": "f6nUO2BAe2s",
@@ -6538,7 +6962,16 @@
           "典型 ASMR 触发",
           "放松用途"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/f6nUO2BAe2s/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.001,
+          "checkedAt": "2026-12-04T10:50:06.641Z"
+        }
       },
       {
         "id": "NW1uOWH8k7I",
@@ -6568,7 +7001,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/NW1uOWH8k7I/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.102,
+          "checkedAt": "2026-12-04T10:50:06.834Z"
+        }
       },
       {
         "id": "LhwWcCXRkvk",
@@ -6596,7 +7038,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/LhwWcCXRkvk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD3gD6afrL2BkF134noeZPPoDi6uQ",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.024,
+          "checkedAt": "2026-12-04T10:50:07.211Z"
+        }
       },
       {
         "id": "oOogwNQHql8",
@@ -6786,7 +7237,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/YW9JShlHttc/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.001,
+          "checkedAt": "2026-12-04T10:50:07.582Z"
+        }
       },
       {
         "id": "9HH8fQpipjY",
@@ -6812,7 +7272,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/9HH8fQpipjY/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.005,
+          "checkedAt": "2026-12-04T10:50:08.047Z"
+        }
       },
       {
         "id": "Prsc5Fz7Iz0",
@@ -6893,7 +7362,16 @@
           "低刺激声音形式",
           "耳部触发音"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/_koQ6HU0hU4/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.003,
+          "checkedAt": "2026-12-04T10:50:08.454Z"
+        }
       },
       {
         "id": "51NbOEaIQXA",
@@ -6946,7 +7424,16 @@
           "放松用途",
           "沉浸式角色扮演"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/OEvNCzsnW2g/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.078,
+          "checkedAt": "2026-12-04T10:50:08.662Z"
+        }
       },
       {
         "id": "kpZeRc1HJlA",
@@ -7028,7 +7515,16 @@
           "低刺激声音形式",
           "耳部触发音"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/OogBoeWlTMU/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.029,
+          "checkedAt": "2026-12-04T10:50:08.846Z"
+        }
       },
       {
         "id": "wDOrRc7Yzxg",
@@ -7105,7 +7601,16 @@
           "适合长时间收听",
           "明确睡眠意图"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/pP_Wvibq7Us/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.005,
+          "checkedAt": "2026-12-04T10:50:09.053Z"
+        }
       },
       {
         "id": "PK3J5OVs33w",
@@ -7186,7 +7691,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/NY1W9VfJRaE/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.001,
+          "checkedAt": "2026-12-04T10:50:09.250Z"
+        }
       },
       {
         "id": "qMA8BFgru8c",
@@ -7242,7 +7756,16 @@
           "明确睡眠意图",
           "低刺激声音形式"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/xx0JYPMnMFs/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:09.433Z"
+        }
       },
       {
         "id": "XK1QgSod9do",
@@ -7267,7 +7790,16 @@
           "明确睡眠意图",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/XK1QgSod9do/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.003,
+          "checkedAt": "2026-12-04T10:50:09.621Z"
+        }
       },
       {
         "id": "-Dn8OPZC9c4",
@@ -7538,7 +8070,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/_yO0Hf0c2LM/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.091,
+          "checkedAt": "2026-12-04T10:50:09.807Z"
+        }
       },
       {
         "id": "1POqpN51WIs",
@@ -7592,7 +8133,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/iLsUQnarzpY/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.018,
+          "checkedAt": "2026-12-04T10:50:10.011Z"
+        }
       },
       {
         "id": "YpixFxAp3B8",
@@ -7724,7 +8274,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/5-ZyhnbtZ-8/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:10.222Z"
+        }
       },
       {
         "id": "iVxrUrOJXfw",
@@ -7750,7 +8309,16 @@
           "典型 ASMR 触发",
           "放松用途"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/iVxrUrOJXfw/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLDLa0n8UAdedPbEaSpP1IAGlMVcGg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.02,
+          "checkedAt": "2026-12-04T10:50:10.447Z"
+        }
       },
       {
         "id": "-KYYCTvWryI",
@@ -7876,7 +8444,16 @@
           "典型 ASMR 触发",
           "放松用途"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/OcjHEqKuN9M/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:10.629Z"
+        }
       },
       {
         "id": "YlU-d6yW9K4",
@@ -8236,7 +8813,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/xgajz1N-t-E/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:10.841Z"
+        }
       },
       {
         "id": "Yho3xc4IQlg",
@@ -8366,7 +8952,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/RhuYHfVsk5g/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.001,
+          "checkedAt": "2026-12-04T10:50:11.048Z"
+        }
       },
       {
         "id": "bydC94NS5Ac",
@@ -8556,7 +9151,16 @@
           "适合长时间收听",
           "明确睡眠意图"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/AEiUaoAjChE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAHFWRAG_28tTJNQmWb9_w8VA4A7A",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.117,
+          "checkedAt": "2026-12-04T10:50:11.266Z"
+        }
       },
       {
         "id": "mC2qY3nQkcU",
@@ -8611,7 +9215,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/Xu4WzucU0JU/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.004,
+          "checkedAt": "2026-12-04T10:50:11.540Z"
+        }
       },
       {
         "id": "A0HozN7bvvM",
@@ -8637,7 +9250,16 @@
           "低刺激声音形式",
           "耳部触发音"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/A0HozN7bvvM/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.043,
+          "checkedAt": "2026-12-04T10:50:11.714Z"
+        }
       },
       {
         "id": "-k31UOKsj-g",
@@ -8665,7 +9287,16 @@
           "低刺激声音形式",
           "典型 ASMR 触发"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/-k31UOKsj-g/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.003,
+          "checkedAt": "2026-12-04T10:50:11.944Z"
+        }
       },
       {
         "id": "cyNUffIeOjU",
@@ -10666,7 +11297,16 @@
           "耳部触发音",
           "放松用途"
         ],
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi_webp/ByzsEk18ox0/maxresdefault.webp",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.001,
+          "checkedAt": "2026-12-04T10:50:15.190Z"
+        }
       }
     ],
     "bilibili": [
@@ -10875,7 +11515,16 @@
           "longtail": 0.3151,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/9bd01b0bbdf6d76e78285f94f52a172f87240dc8.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.365,
+          "checkedAt": "2026-12-04T10:50:16.170Z"
+        }
       },
       {
         "id": "BV1oz3tzSEtG",
@@ -10972,7 +11621,16 @@
           "longtail": 0.3834,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/2b4ed90b5223836f8b30f3c0ffc4922b6b13149e.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.001,
+          "checkedAt": "2026-12-04T10:50:16.847Z"
+        }
       },
       {
         "id": "BV1BV411j7TW",
@@ -11074,7 +11732,16 @@
           "longtail": 0.2949,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/582b4dce8161d0b6b961c094573ed3dabc3d444b.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.04,
+          "checkedAt": "2026-12-04T10:50:17.089Z"
+        }
       },
       {
         "id": "BV1j5411C7s7",
@@ -11175,7 +11842,16 @@
           "longtail": 0.4169,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/267be36aa0045bf557a9cadb0862bec1d7b5b1bc.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.002,
+          "checkedAt": "2026-12-04T10:50:17.314Z"
+        }
       },
       {
         "id": "BV17T411Q7Xw",
@@ -11276,7 +11952,16 @@
           "longtail": 0.3043,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/0fd31e5abc325c2f1087ab5d34afe8da598b750a.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.001,
+          "checkedAt": "2026-12-04T10:50:17.559Z"
+        }
       },
       {
         "id": "BV1dD421T7Cn",
@@ -11378,7 +12063,16 @@
           "longtail": 0.3764,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/a8621044035e746568221deaa5a457c0f29521ad.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.033,
+          "checkedAt": "2026-12-04T10:50:17.768Z"
+        }
       },
       {
         "id": "BV1Epg7zoEqJ",
@@ -11473,7 +12167,16 @@
           "longtail": 0.3175,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/5ca67084fed272fe867888c8388cdd0a5d433892.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.007,
+          "checkedAt": "2026-12-04T10:50:17.968Z"
+        }
       },
       {
         "id": "BV1s22aYRECv",
@@ -12103,7 +12806,16 @@
           "longtail": 0.3566,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/cfaa795de62cfa1045b204541fad70fce8314e4c.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.001,
+          "checkedAt": "2026-12-04T10:50:18.245Z"
+        }
       },
       {
         "id": "BV1c3CdBiEWd",
@@ -12145,7 +12857,16 @@
           "longtail": 0.3231,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/4441ca313756c782f9a8cc71da1dbef8f9d0168a.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.073,
+          "checkedAt": "2026-12-04T10:50:18.463Z"
+        }
       },
       {
         "id": "BV1SJpjeCEQL",
@@ -12248,7 +12969,16 @@
           "longtail": 0.4073,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/7b8f23f99edcd8cce45dd46e99c8580392ee2fb5.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.001,
+          "checkedAt": "2026-12-04T10:50:18.700Z"
+        }
       },
       {
         "id": "BV1rX4y1p7st",
@@ -12344,7 +13074,16 @@
           "longtail": 0.39,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/4dd9e86ff17dc1064578a5bdc427c15c81db44db.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.027,
+          "checkedAt": "2026-12-04T10:50:19.111Z"
+        }
       },
       {
         "id": "BV17z4y1p7mt",
@@ -12440,7 +13179,16 @@
           "longtail": 0.2913,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/3027d1efebc1db0a2bac580795e47195a58a033e.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.007,
+          "checkedAt": "2026-12-04T10:50:19.612Z"
+        }
       },
       {
         "id": "BV1cp4y1A7o6",
@@ -12648,7 +13396,16 @@
           "longtail": 0.4159,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/b8e3a01edf8422b4709359382e82e563696e231c.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.004,
+          "checkedAt": "2026-12-04T10:50:19.857Z"
+        }
       },
       {
         "id": "BV1wK411b7ns",
@@ -12832,7 +13589,16 @@
           "hasSevenDaySnapshot": true
         },
         "femaleHost": false,
-        "creatorAvatar": "https://i2.hdslb.com/bfs/face/14bc3b3059df263d37978bdc16d9e6793e24bd7f.jpg"
+        "creatorAvatar": "https://i2.hdslb.com/bfs/face/14bc3b3059df263d37978bdc16d9e6793e24bd7f.jpg",
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/b494d27481f077e3de67270034dc071b6cc195ae.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.034,
+          "checkedAt": "2026-12-04T10:50:20.058Z"
+        }
       },
       {
         "id": "BV1dt421W7DD",
@@ -12934,7 +13700,16 @@
           "longtail": 0.3922,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/812690896c9965f12a594df8e6947fae687adadb.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:20.288Z"
+        }
       },
       {
         "id": "BV1QQYXzPEwn",
@@ -13142,7 +13917,16 @@
           "longtail": 0.4335,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/1b17e5510ab55ceb54c3e57277586042a2e9b434.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.066,
+          "checkedAt": "2026-12-04T10:50:20.529Z"
+        }
       },
       {
         "id": "BV11jYDzJEgv",
@@ -13238,7 +14022,16 @@
             "favorites": 117074
           }
         ],
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/e2257c06c7c7eef809b58148126c42a9baac23c1.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:21.002Z"
+        }
       },
       {
         "id": "BV1PfhBzjEY4",
@@ -13439,7 +14232,16 @@
           "longtail": 0.3314,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/ecaa5794ae5824bf1c86ce5dda1ab4b00c37b8df.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:21.224Z"
+        }
       },
       {
         "id": "BV12r421w7m4",
@@ -13536,7 +14338,16 @@
           "longtail": 0.3442,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/593865300a2b361e9e5d7da8fbac424c69341cda.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:21.476Z"
+        }
       },
       {
         "id": "BV1Rvf5YHEfF",
@@ -13619,7 +14430,16 @@
           "longtail": 0.3447,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/3727af3c92babc902c3ba4c1f83c09138e3c8054.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.231,
+          "checkedAt": "2026-12-04T10:50:21.714Z"
+        }
       },
       {
         "id": "BV1px4y1q7Po",
@@ -13716,7 +14536,16 @@
             "favorites": 119209
           }
         ],
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/983d6437595be9361567b824b015ba3f654586cb.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.08,
+          "checkedAt": "2026-12-04T10:50:22.490Z"
+        }
       },
       {
         "id": "BV1xJ411m7mQ",
@@ -13800,7 +14629,16 @@
           "longtail": 0.2723,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/2865145605f99ac715eafd5432ab6aa51d53b99c.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.008,
+          "checkedAt": "2026-12-04T10:50:23.044Z"
+        }
       },
       {
         "id": "BV17m4y1H7tx",
@@ -14002,7 +14840,16 @@
           "longtail": 0.3511,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/221c6a3afacbf75dad49732dda8b067853bcd422.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.287,
+          "checkedAt": "2026-12-04T10:50:23.962Z"
+        }
       },
       {
         "id": "BV1dx4y1x7zD",
@@ -14098,7 +14945,16 @@
           "longtail": 0.3882,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/cb309faf00a138a38dcf777c5f5df0f7014c4da1.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.004,
+          "checkedAt": "2026-12-04T10:50:24.182Z"
+        }
       },
       {
         "id": "BV1iezZBXEJL",
@@ -14194,7 +15050,16 @@
           "longtail": 0.3395,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/6c065e15ce2e2895c5992ad334132116ac35cb5c.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.005,
+          "checkedAt": "2026-12-04T10:50:24.436Z"
+        }
       },
       {
         "id": "BV14oVKz1Eaw",
@@ -14395,7 +15260,16 @@
           "longtail": 0.2819,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/a453d8a53de696e3b4f8322aa7a61bdef6c62920.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.039,
+          "checkedAt": "2026-12-04T10:50:24.931Z"
+        }
       },
       {
         "id": "BV1nfDPY2EkW",
@@ -14478,7 +15352,16 @@
           "longtail": 0.2953,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/fd27f22bfcc1e98afd7d3e12506347fe66abaefc.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.075,
+          "checkedAt": "2026-12-04T10:50:25.182Z"
+        }
       },
       {
         "id": "BV1xb421J7j2",
@@ -14667,7 +15550,16 @@
           "longtail": 0.2562,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/b7e450686f7537ef3f5bf6ed11d86262d494cb6e.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.006,
+          "checkedAt": "2026-12-04T10:50:25.759Z"
+        }
       },
       {
         "id": "BV1km42137Tv",
@@ -14751,7 +15643,16 @@
           "longtail": 0.285,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/6bfecbdfff59f69ae96fe078e2948d4018c52a32.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.099,
+          "checkedAt": "2026-12-04T10:50:26.224Z"
+        }
       },
       {
         "id": "BV1KctezZEFt",
@@ -15047,7 +15948,16 @@
           "longtail": 0.2594,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/f8079523c0eaf30f1e69f6da79e80a26336ebdd1.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.016,
+          "checkedAt": "2026-12-04T10:50:26.476Z"
+        }
       },
       {
         "id": "BV12CKFzyEyk",
@@ -15354,7 +16264,16 @@
           "longtail": 0.3113,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/da0604e33606d615780e560c10a698ed02380d16.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.004,
+          "checkedAt": "2026-12-04T10:50:27.344Z"
+        }
       },
       {
         "id": "BV1AX4y1Y7Cg",
@@ -15556,7 +16475,16 @@
           "longtail": 0.3086,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/3f11d2bfa14e2635872cae92fa24db070f234680.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.011,
+          "checkedAt": "2026-12-04T10:50:27.579Z"
+        }
       },
       {
         "id": "BV1aw4m1e7jM",
@@ -15653,7 +16581,16 @@
           "longtail": 0.3629,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/4df3b348a7fd753cb4f6e928bec11f05bcc815d7.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.212,
+          "checkedAt": "2026-12-04T10:50:27.798Z"
+        }
       },
       {
         "id": "BV1bMLEz9E26",
@@ -15749,7 +16686,16 @@
           "longtail": 0.4908,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/44c3909d8ab0ffb4881445611754c8b286639de8.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.007,
+          "checkedAt": "2026-12-04T10:50:28.039Z"
+        }
       },
       {
         "id": "BV1yr421H7LD",
@@ -15845,7 +16791,16 @@
           "longtail": 0.3152,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/f1271747c6ea8d4eb214c44f4e0f2950efbe4759.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.055,
+          "checkedAt": "2026-12-04T10:50:28.264Z"
+        }
       },
       {
         "id": "BV1Uc411i71e",
@@ -15941,7 +16896,16 @@
           "longtail": 0.3146,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/bd2e864a42ffca96c773fad5dc4974959ea3c79f.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.033,
+          "checkedAt": "2026-12-04T10:50:28.852Z"
+        }
       },
       {
         "id": "BV1sz421i7AM",
@@ -28661,7 +29625,16 @@
           "longtail": 0.2852,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/fc49e4a73ddc7a311d239e3806744cb227f93844.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.339,
+          "checkedAt": "2026-12-04T10:49:54.281Z"
+        }
       },
       {
         "id": "BV1DPhLz9EfW",
@@ -28746,7 +29719,16 @@
           "longtail": 0.2938,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/4585b47f7bc72c7e7be6e6a09c5ba8c1c033099e.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.016,
+          "checkedAt": "2026-12-04T10:49:56.138Z"
+        }
       },
       {
         "id": "BV1RfJyzJEPh",
@@ -28830,7 +29812,16 @@
           "longtail": 0.3424,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/edc026de1a0dc17f98fcc97e30eaa1c9fbe9cd16.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.009,
+          "checkedAt": "2026-12-04T10:49:57.857Z"
+        }
       },
       {
         "id": "BV1vsVr65EwJ",
@@ -28872,7 +29863,16 @@
           "longtail": 0.3097,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/099e8a07f7d5f97516d5d86889eae60f6c32466d.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.013,
+          "checkedAt": "2026-12-04T10:49:58.256Z"
+        }
       },
       {
         "id": "BV1p8eS6vE5B",
@@ -28956,7 +29956,16 @@
           "longtail": 0.2929,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/9d826f60eaeb0c16422b5f53547bceaa11f7b764.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.02,
+          "checkedAt": "2026-12-04T10:49:59.171Z"
+        }
       },
       {
         "id": "BV1ZJSEY1EVo",
@@ -29051,7 +30060,16 @@
           "longtail": 0.3321,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/8504ac001ca1a3b2795689137486953f1800be72.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.102,
+          "checkedAt": "2026-12-04T10:50:01.787Z"
+        }
       },
       {
         "id": "BV1YwDdY2Ei9",
@@ -29094,7 +30112,16 @@
           "longtail": 0.2975,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/5d26e7444718353da88cb59568089bd9adc78d72.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.35,
+          "checkedAt": "2026-12-04T10:50:02.047Z"
+        }
       },
       {
         "id": "BV1wnNazoE2F",
@@ -29179,7 +30206,16 @@
           "longtail": 0.2703,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/3f0dd9fb805eb727b5c6ba8fe4c85379cdfcc0d9.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.166,
+          "checkedAt": "2026-12-04T10:50:03.689Z"
+        }
       },
       {
         "id": "BV1xNsV6CELf",
@@ -29829,7 +30865,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/3ea4856efc40c44999c069362ec735394dc0f374.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.016,
+          "checkedAt": "2026-12-04T10:50:12.151Z"
+        }
       },
       {
         "id": "BV1ZZyZzREkB",
@@ -29954,7 +30999,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/47df528b7b6358557e7c14533f3224dc2ba49457.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-04T10:50:13.836Z"
+        }
       },
       {
         "id": "BV1Bfsp6tEKY",
@@ -30306,7 +31360,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/8b12fc1799c9b489ae1465ab9d25b8d2d4523ef2.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.55,
+          "checkedAt": "2026-12-04T10:50:14.249Z"
+        }
       },
       {
         "id": "BV1aU19zuEoK",
@@ -32091,7 +33154,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/13006fc9943465985582113088664d6f0782fad2.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.082,
+          "checkedAt": "2026-12-04T10:50:14.766Z"
+        }
       },
       {
         "id": "BV15Ty7zqExN",
@@ -50892,7 +51964,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": true
+        "femaleHost": true,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/5a6af282b7439b03d92ae0de2f3aef678630028c.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.193,
+          "checkedAt": "2026-12-04T10:50:14.988Z"
+        }
       },
       {
         "id": "BV1rG1pzaEie",
