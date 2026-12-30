@@ -1,15 +1,16 @@
 {
-  "generatedAt": "2026-12-29T03:54:35.623Z",
+  "generatedAt": "2026-12-30T02:03:28.434Z",
   "lookbackDays": 3650,
   "sources": {
     "youtube": {
       "status": "live",
-      "updatedAt": "2026-12-29T03:53:47.970Z",
-      "note": "公开页面无密钥采集；本次新增/更新 0 条"
+      "updatedAt": "2026-12-30T02:02:29.616Z",
+      "note": "公开页面无密钥采集；本次新增/更新 1 条"
     },
     "bilibili": {
-      "status": "live",
-      "updatedAt": "2026-12-29T03:44:04.764Z"
+      "status": "stale",
+      "updatedAt": "2026-12-29T03:44:04.764Z",
+      "note": "Bilibili verification required"
     }
   },
   "videos": {
@@ -14426,6 +14427,42 @@
         }
       },
       {
+        "id": "qMA8BFgru8c",
+        "platform": "youtube",
+        "title": "ASMR Addictive Tapping Collection For Deep Sleep & Anxiety Relief (No Talking) — 3 Hours",
+        "description": "ASMR tapping only triggers for deep sleep, anxiety relief and relaxation. No talking 3 hour background ASMR tapping sounds for insomnia, study, focus and meditation. Addictive fast tapping to help you fall asleep instantly and reduce stress. 🌙 🌙 Perfect for:",
+        "url": "https://www.youtube.com/watch?v=qMA8BFgru8c",
+        "thumbnail": "https://i.ytimg.com/vi/qMA8BFgru8c/maxresdefault.jpg",
+        "creatorId": "UC_721Kyb7gMLWyr3wMBL0TQ",
+        "creatorName": "Tingly Tapping ASMR",
+        "publishedAt": "2026-08-20T17:02:06.000Z",
+        "durationSeconds": 10467,
+        "views": 94877,
+        "likes": 1136,
+        "comments": 0,
+        "categories": [
+          "无人声",
+          "敲击"
+        ],
+        "screeningConfidence": 99,
+        "screeningReasons": [
+          "适合长时间收听",
+          "明确睡眠意图",
+          "低刺激声音形式",
+          "典型 ASMR 触发"
+        ],
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i.ytimg.com/vi/qMA8BFgru8c/maxresdefault.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.006,
+          "checkedAt": "2026-12-30T02:02:51.700Z"
+        }
+      },
+      {
         "id": "NY1W9VfJRaE",
         "platform": "youtube",
         "title": "ASMR For ADHD To Sleep With Tingles (ASMR For Sleep No Talking)",
@@ -14459,42 +14496,6 @@
           "match": false,
           "confidence": 0.001,
           "checkedAt": "2026-12-04T10:50:09.250Z"
-        }
-      },
-      {
-        "id": "qMA8BFgru8c",
-        "platform": "youtube",
-        "title": "ASMR Addictive Tapping Collection For Deep Sleep & Anxiety Relief (No Talking) — 3 Hours",
-        "description": "ASMR tapping only triggers for deep sleep, anxiety relief and relaxation. No talking 3 hour background ASMR tapping sounds for insomnia, study, focus and meditation. Addictive fast tapping to help you fall asleep instantly and reduce stress. 🌙 🌙 Perfect for:",
-        "url": "https://www.youtube.com/watch?v=qMA8BFgru8c",
-        "thumbnail": "https://i.ytimg.com/vi/qMA8BFgru8c/maxresdefault.jpg",
-        "creatorId": "UC_721Kyb7gMLWyr3wMBL0TQ",
-        "creatorName": "Tingly Tapping ASMR",
-        "publishedAt": "2026-08-20T17:02:06.000Z",
-        "durationSeconds": 10467,
-        "views": 94016,
-        "likes": 1131,
-        "comments": 0,
-        "categories": [
-          "无人声",
-          "敲击"
-        ],
-        "screeningConfidence": 99,
-        "screeningReasons": [
-          "适合长时间收听",
-          "明确睡眠意图",
-          "低刺激声音形式",
-          "典型 ASMR 触发"
-        ],
-        "femaleHost": false,
-        "coverReview": {
-          "version": "cover-v1",
-          "model": "Xenova/clip-vit-base-patch32",
-          "thumbnail": "https://i.ytimg.com/vi/qMA8BFgru8c/maxresdefault.jpg",
-          "status": "checked",
-          "match": false,
-          "confidence": 0.006,
-          "checkedAt": "2026-12-27T01:01:15.524Z"
         }
       },
       {
@@ -33179,7 +33180,16 @@
           "longtail": 0.3832,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/5c01bf30b9c12c0ea79200e724dc1f7f4a4a25c5.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.001,
+          "checkedAt": "2026-12-30T02:02:35.297Z"
+        }
       },
       {
         "id": "BV1qstNeuEC3",
@@ -33584,7 +33594,16 @@
           "longtail": 0.2559,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/d101ddde56c16ad851da3e50c06e27cae758659b.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.1,
+          "checkedAt": "2026-12-30T02:02:36.420Z"
+        }
       },
       {
         "id": "BV1aVZ5YCEEt",
@@ -33717,7 +33736,16 @@
           "longtail": 0.3386,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/fc5443fc6637e0da48140158bad09cfb21086a67.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.054,
+          "checkedAt": "2026-12-30T02:02:36.881Z"
+        }
       },
       {
         "id": "BV1U5411i7cr",
@@ -33992,7 +34020,16 @@
           "longtail": 0.4418,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/0585d44a4bdc19492b8668bb43befdababb1e1cc.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.01,
+          "checkedAt": "2026-12-30T02:02:37.479Z"
+        }
       },
       {
         "id": "BV1mx4y1Y7o4",
@@ -34707,7 +34744,8 @@
         "favorites": 35500,
         "comments": 1180,
         "categories": [
-          "角色扮演"
+          "角色扮演",
+          "硬是睡不着"
         ],
         "screeningConfidence": 99,
         "screeningReasons": [
@@ -34820,7 +34858,16 @@
           "longtail": 0.3461,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/4eff6f94ac12e9d6611a51b3ce760d096be43050.jpg",
+          "status": "checked",
+          "match": true,
+          "confidence": 0.578,
+          "checkedAt": "2026-12-30T02:02:37.693Z"
+        }
       },
       {
         "id": "BV1yDGv6uELB",
@@ -35234,7 +35281,16 @@
           "longtail": 0.4404,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/f7401a98362cb97597164daa5c498e3af7e0f1cf.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.048,
+          "checkedAt": "2026-12-30T02:02:38.304Z"
+        }
       },
       {
         "id": "BV17L9uYAECj",
@@ -35366,7 +35422,16 @@
           "longtail": 0.3608,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/dded12812173b32c814a5ff4c9cc6ac2a9f55000.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.012,
+          "checkedAt": "2026-12-30T02:02:38.538Z"
+        }
       },
       {
         "id": "BV1kr42157we",
@@ -35640,7 +35705,16 @@
           "longtail": 0.3544,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/9a84a3293acff472b296bdb10bb2d531cc963ed6.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.021,
+          "checkedAt": "2026-12-30T02:02:39.237Z"
+        }
       },
       {
         "id": "BV1ELB3BxE66",
@@ -35913,7 +35987,16 @@
           "longtail": 0.3479,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/836dc5b98a71feff2282e69fe93be3c93b19d358.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.002,
+          "checkedAt": "2026-12-30T02:02:39.434Z"
+        }
       },
       {
         "id": "BV1DD421W76F",
@@ -36044,7 +36127,16 @@
           "longtail": 0.3618,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/42e66f5e7be0b319a34fe4e6f506bdfb92b11eb3.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.016,
+          "checkedAt": "2026-12-30T02:02:39.715Z"
+        }
       },
       {
         "id": "BV1zgAHe4EhM",
@@ -36176,7 +36268,16 @@
           "longtail": 0.4445,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/521eb26fb0cb3c7870fe5d32aaa5c0a8055dc2b2.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-30T02:02:40.206Z"
+        }
       },
       {
         "id": "BV1YUtFeEEFZ",
@@ -36195,7 +36296,8 @@
         "favorites": 33162,
         "comments": 1051,
         "categories": [
-          "敲击"
+          "敲击",
+          "硬是睡不着"
         ],
         "screeningConfidence": 92,
         "screeningReasons": [
@@ -36307,7 +36409,16 @@
           "longtail": 0.3723,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/9187b4d06fd9b93ceb60e2b27c719ff9f1dc9482.jpg",
+          "status": "checked",
+          "match": true,
+          "confidence": 0.432,
+          "checkedAt": "2026-12-30T02:02:40.383Z"
+        }
       },
       {
         "id": "BV1eh4y1k73C",
@@ -36439,7 +36550,16 @@
           "longtail": 0.3113,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/c6ba04a7026865678982a220456438ca6d4f7aa6.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.04,
+          "checkedAt": "2026-12-30T02:02:40.775Z"
+        }
       },
       {
         "id": "BV169kSBmE8h",
@@ -36572,7 +36692,16 @@
           "longtail": 0.3296,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/1b2d0445a355b375ea673919ecf74e0e974cfa45.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.014,
+          "checkedAt": "2026-12-30T02:02:41.181Z"
+        }
       },
       {
         "id": "BV124421U7rN",
@@ -36705,7 +36834,16 @@
           "longtail": 0.3871,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/40bed6a108a67a855e43eb14026f02ca3d3715d7.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.002,
+          "checkedAt": "2026-12-30T02:02:41.399Z"
+        }
       },
       {
         "id": "BV15WexzaEnq",
@@ -36838,7 +36976,16 @@
           "longtail": 0.3603,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/fee3c354525889e1a9c1eebba5104f4b81b01422.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.039,
+          "checkedAt": "2026-12-30T02:02:41.823Z"
+        }
       },
       {
         "id": "BV1Z27EzyEyL",
@@ -37253,7 +37400,16 @@
           "longtail": 0.35,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/3ccd2b1ff81b1beb34924293f1969a8f1ccb57e8.jpg",
+          "status": "unavailable",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-30T02:02:42.355Z"
+        }
       },
       {
         "id": "BV1Kz421B7Ts",
@@ -37386,7 +37542,16 @@
           "longtail": 0.2346,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/c644bfed96ba4cc09d0002737bf73401c589e22f.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.027,
+          "checkedAt": "2026-12-30T02:02:42.491Z"
+        }
       },
       {
         "id": "BV1H541197FZ",
@@ -37518,7 +37683,16 @@
           "longtail": 0.2633,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/327b74db61df67f8c0d9381af65e86d2fef89519.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.006,
+          "checkedAt": "2026-12-30T02:02:43.163Z"
+        }
       },
       {
         "id": "BV1iW421Q7Dk",
@@ -37649,7 +37823,16 @@
           "longtail": 0.3028,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/e5b3e382ffbd606f3b5a002c6d1dd8acf977c93c.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.181,
+          "checkedAt": "2026-12-30T02:02:43.802Z"
+        }
       },
       {
         "id": "BV1w8y6BcEWr",
@@ -38064,7 +38247,16 @@
           "longtail": 0.3062,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/b23346f4522b8984cfc27554b40761640f556cf8.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.001,
+          "checkedAt": "2026-12-30T02:02:44.153Z"
+        }
       },
       {
         "id": "BV1HibXz6E4f",
@@ -38338,7 +38530,16 @@
           "longtail": 0.3592,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/24c310a3198bd88ff80688003e69097826d41694.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-30T02:02:44.694Z"
+        }
       },
       {
         "id": "BV1yJLuzsEbz",
@@ -38470,7 +38671,16 @@
           "longtail": 0.2906,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/40db8301b78671ec6025ddfb583b860401cc5143.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.104,
+          "checkedAt": "2026-12-30T02:02:45.182Z"
+        }
       },
       {
         "id": "BV1BJ4m1a7p8",
@@ -38603,7 +38813,16 @@
           "longtail": 0.4153,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/6b8f4fc3074ee4e133f5cf300064dee4914a73ab.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-30T02:02:45.381Z"
+        }
       },
       {
         "id": "BV1JT34zXEJb",
@@ -38736,7 +38955,16 @@
           "longtail": 0.6791,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/d395600631197318ba4f8c3321913f8aa7168ace.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.007,
+          "checkedAt": "2026-12-30T02:02:45.754Z"
+        }
       },
       {
         "id": "BV1PzmYBQEGy",
@@ -39008,7 +39236,16 @@
           "longtail": 0.3247,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/be6fc56366fb59d609c762c4fe7f57259eaedcdc.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.039,
+          "checkedAt": "2026-12-30T02:02:46.007Z"
+        }
       },
       {
         "id": "BV1nqNDeEE71",
@@ -39413,7 +39650,16 @@
           "longtail": 0.2853,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/79c1bf1137207aca3b36eb6e367ec49e407b8aa6.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.022,
+          "checkedAt": "2026-12-30T02:02:46.433Z"
+        }
       },
       {
         "id": "BV1NBaVz2EmW",
@@ -39686,7 +39932,16 @@
           "longtail": 0.3142,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/71c8a88070ba3923e72c980bd9d34367018f8cff.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.01,
+          "checkedAt": "2026-12-30T02:02:46.654Z"
+        }
       },
       {
         "id": "BV1pfkYBgEQU",
@@ -40102,7 +40357,16 @@
           "longtail": 0.376,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/c12936996aa571c3185c344d6b995cb6d3311c65.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.005,
+          "checkedAt": "2026-12-30T02:02:47.110Z"
+        }
       },
       {
         "id": "BV1DQLX6GEiv",
@@ -40376,7 +40640,16 @@
           "longtail": 0.3007,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/ae8e6e9cfd38bb644cf5d9e707d881464584e244.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.152,
+          "checkedAt": "2026-12-30T02:02:47.291Z"
+        }
       },
       {
         "id": "BV12e411B79X",
@@ -40507,7 +40780,16 @@
           "longtail": 0.2658,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/4e2bf5dc0512f1902a77f9a3189fb6cb1da9b208.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.077,
+          "checkedAt": "2026-12-30T02:02:47.699Z"
+        }
       },
       {
         "id": "BV1jzb26PEzV",
@@ -40779,7 +41061,16 @@
           "longtail": 0.3019,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/74328384881d4a7ad27b753c847e26391b6a5ce2.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.058,
+          "checkedAt": "2026-12-30T02:02:47.930Z"
+        }
       },
       {
         "id": "BV1P13JzCErL",
@@ -40910,7 +41201,16 @@
           "longtail": 0.3101,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/f4eac3fa29ee02117d259be3628d6361c91b3266.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.032,
+          "checkedAt": "2026-12-30T02:02:48.912Z"
+        }
       },
       {
         "id": "BV12ABwBkESh",
@@ -41029,7 +41329,16 @@
           "longtail": 0.3443,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/c5a0869e4da10e8ac22bc80bb2ed35a4699068b0.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.066,
+          "checkedAt": "2026-12-30T02:02:49.278Z"
+        }
       },
       {
         "id": "BV1N34y1c756",
@@ -41302,7 +41611,16 @@
           "longtail": 0.3048,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/6823075d0ebbf679a36fe0ef4384353c05ac7fc1.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.004,
+          "checkedAt": "2026-12-30T02:02:49.670Z"
+        }
       },
       {
         "id": "BV1QfynYFEJR",
@@ -41563,7 +41881,16 @@
           "longtail": 0.3222,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/a57908d86d90cf301bd295251493d97f822198ae.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.053,
+          "checkedAt": "2026-12-30T02:02:50.247Z"
+        }
       },
       {
         "id": "BV1vWBvYZESy",
@@ -41582,7 +41909,8 @@
         "favorites": 15943,
         "comments": 785,
         "categories": [
-          "综合触发"
+          "综合触发",
+          "硬是睡不着"
         ],
         "screeningConfidence": 84,
         "screeningReasons": [
@@ -41693,7 +42021,16 @@
           "longtail": 0.3405,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/dac9e41aea02ba2edccae55106081ba3c3231c8f.jpg",
+          "status": "checked",
+          "match": true,
+          "confidence": 0.764,
+          "checkedAt": "2026-12-30T02:02:50.441Z"
+        }
       },
       {
         "id": "BV1BbMA6bEsw",
@@ -41936,7 +42273,16 @@
           "longtail": 0.3243,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/9b115dff001d71fe631f5723563e1144bdc92705.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.094,
+          "checkedAt": "2026-12-30T02:02:50.962Z"
+        }
       },
       {
         "id": "BV1rS411w7Yi",
@@ -41956,7 +42302,8 @@
         "comments": 1054,
         "categories": [
           "耳语",
-          "敲击"
+          "敲击",
+          "硬是睡不着"
         ],
         "screeningConfidence": 99,
         "screeningReasons": [
@@ -42069,7 +42416,16 @@
           "longtail": 0.3685,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/cd0abed29efafc482b33ff27edeb425b02e3fe18.jpg",
+          "status": "checked",
+          "match": true,
+          "confidence": 0.871,
+          "checkedAt": "2026-12-30T02:02:51.196Z"
+        }
       },
       {
         "id": "BV1wm421s7Z7",
@@ -42341,7 +42697,16 @@
           "longtail": 0.3846,
           "hasSevenDaySnapshot": true
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/b5615b65bf730c45367597510ed193b68aa92366.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.048,
+          "checkedAt": "2026-12-30T02:02:51.382Z"
+        }
       },
       {
         "id": "BV1Wa9ZY1ExR",
@@ -47255,7 +47620,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/b350d7459674fa10fcec4831a004cc3269e50cf3.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.001,
+          "checkedAt": "2026-12-30T02:02:52.014Z"
+        }
       },
       {
         "id": "BV1pDyjzEEmU",
@@ -47503,7 +47877,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/1c97a1f8a3061730a2e75de94c39c9edfb3951f8.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.035,
+          "checkedAt": "2026-12-30T02:02:52.212Z"
+        }
       },
       {
         "id": "BV1tfCXzREvz",
@@ -48323,7 +48706,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/5201d83b0a84467e8e36fd99b75e67a79dcbb6f4.jpg",
+          "status": "unavailable",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-30T02:02:52.427Z"
+        }
       },
       {
         "id": "BV1Qtyqz9ESJ",
@@ -48830,7 +49222,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/ee068bd56af845cb3f8d854a07046fc4608e83c4.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.044,
+          "checkedAt": "2026-12-30T02:02:52.469Z"
+        }
       },
       {
         "id": "BV11CyAz1EgX",
@@ -49435,7 +49836,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/fd1eede1cfe1b04d66be00fa5f4fa87d74d43704.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-30T02:02:52.652Z"
+        }
       },
       {
         "id": "BV1eJ2wzcET8",
@@ -49477,7 +49887,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/d62e3b0a286d6b6943092547fa65cf741f2bdc43.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.37,
+          "checkedAt": "2026-12-30T02:02:53.367Z"
+        }
       },
       {
         "id": "BV13Y27zqE2P",
@@ -49519,7 +49938,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/3b5ce69c65e53abc4709f17966c8c52d601a3e1e.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.054,
+          "checkedAt": "2026-12-30T02:02:53.706Z"
+        }
       },
       {
         "id": "BV1TWSxz4ELd",
@@ -49819,7 +50247,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/172aea9a85d164de69c599d4067e13a082f61430.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-30T02:02:53.908Z"
+        }
       },
       {
         "id": "BV1J1CwzYEtX",
@@ -50015,7 +50452,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/ecbe1db16b828bfee1e0838779b98a6946a6a2e6.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.002,
+          "checkedAt": "2026-12-30T02:02:54.529Z"
+        }
       },
       {
         "id": "BV1Sv1uzuEwG",
@@ -50208,7 +50654,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/5b3c644420e708019a8366d7e5bda20119ed3eef.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.022,
+          "checkedAt": "2026-12-30T02:02:54.755Z"
+        }
       },
       {
         "id": "BV1j91jzgEAm",
@@ -50670,7 +51125,7 @@
           "status": "unavailable",
           "match": false,
           "confidence": 0,
-          "checkedAt": "2026-12-21T00:36:01.376Z"
+          "checkedAt": "2026-12-30T02:02:55.454Z"
         }
       },
       {
@@ -51225,7 +51680,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/ce4333bef139ee4884dcfd0a2bdd9001e5163933.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.23,
+          "checkedAt": "2026-12-30T02:02:55.528Z"
+        }
       },
       {
         "id": "BV179UqzrEvg",
@@ -54406,7 +54870,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/c7a0dffc7ebe1512af04c18251c3971a628b33d4.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.073,
+          "checkedAt": "2026-12-30T02:02:55.740Z"
+        }
       },
       {
         "id": "BV1fV1uzWEt2",
@@ -55289,7 +55762,7 @@
           "status": "unavailable",
           "match": false,
           "confidence": 0,
-          "checkedAt": "2026-12-23T01:34:51.636Z"
+          "checkedAt": "2026-12-30T02:02:55.962Z"
         }
       },
       {
@@ -55593,7 +56066,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/e856bd843454d4aeebb64de36f2ff3593d90aa04.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.001,
+          "checkedAt": "2026-12-30T02:02:56.670Z"
+        }
       },
       {
         "id": "BV1UFCgzNECY",
@@ -55695,7 +56177,7 @@
           "status": "unavailable",
           "match": false,
           "confidence": 0,
-          "checkedAt": "2026-12-23T01:34:53.455Z"
+          "checkedAt": "2026-12-30T02:02:57.142Z"
         }
       },
       {
@@ -55903,7 +56385,7 @@
           "status": "unavailable",
           "match": false,
           "confidence": 0,
-          "checkedAt": "2026-12-23T01:34:53.497Z"
+          "checkedAt": "2026-12-30T02:02:57.200Z"
         }
       },
       {
@@ -56717,7 +57199,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/9add535cdf7d916d735faac270c53799d0fdc63f.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.271,
+          "checkedAt": "2026-12-30T02:02:57.477Z"
+        }
       },
       {
         "id": "BV1AeCpzhECo",
@@ -56812,7 +57303,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/d25bee432fc561de6913b0a140172109fb8c87c8.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.004,
+          "checkedAt": "2026-12-30T02:02:57.716Z"
+        }
       },
       {
         "id": "BV1BfChzLEGy",
@@ -57077,7 +57577,7 @@
           "status": "unavailable",
           "match": false,
           "confidence": 0,
-          "checkedAt": "2026-12-23T01:34:54.248Z"
+          "checkedAt": "2026-12-30T02:02:57.916Z"
         }
       },
       {
@@ -57379,7 +57879,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/474da59f7665e24a768fea4774b000b94325c682.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.002,
+          "checkedAt": "2026-12-30T02:02:58.396Z"
+        }
       },
       {
         "id": "BV1DcyXztE4S",
@@ -57631,7 +58140,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/d6d630651a23d3e5d18681e07fb802273f69a4f9.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.243,
+          "checkedAt": "2026-12-30T02:02:58.838Z"
+        }
       },
       {
         "id": "BV115mDzQEnn",
@@ -58086,7 +58604,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/bfbf1dafc465be142dfb12b961e895ec20497b56.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.181,
+          "checkedAt": "2026-12-30T02:02:59.034Z"
+        }
       },
       {
         "id": "BV1zFy6z6Ekv",
@@ -58947,7 +59474,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/64cec93d2dd7cd5b9269ce00c1dd23231c082c2f.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.169,
+          "checkedAt": "2026-12-30T02:03:00.476Z"
+        }
       },
       {
         "id": "BV1jgykzkEL4",
@@ -59099,7 +59635,7 @@
           "status": "unavailable",
           "match": false,
           "confidence": 0,
-          "checkedAt": "2026-12-23T01:34:55.129Z"
+          "checkedAt": "2026-12-30T02:03:00.672Z"
         }
       },
       {
@@ -59771,7 +60307,7 @@
           "status": "unavailable",
           "match": false,
           "confidence": 0,
-          "checkedAt": "2026-12-23T01:34:55.685Z"
+          "checkedAt": "2026-12-30T02:03:00.816Z"
         }
       },
       {
@@ -60439,7 +60975,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/e5b3bcdd33490ea138de533ab8b0c391bfd20bf6.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-30T02:03:01.207Z"
+        }
       },
       {
         "id": "BV1WPCbzLE8V",
@@ -60583,7 +61128,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/2b76a746d42b95976d7f9db3ccfe275c24d28672.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-30T02:03:01.380Z"
+        }
       },
       {
         "id": "BV1CKkezsEct",
@@ -61760,7 +62314,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/bf184a9c9565d644fff153558258d8309733a37d.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.007,
+          "checkedAt": "2026-12-30T02:03:02.329Z"
+        }
       },
       {
         "id": "BV1BXSFz6EGm",
@@ -62011,7 +62574,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/2b494acc2a1bc05cb4788142cbe97cbd8c8db520.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.004,
+          "checkedAt": "2026-12-30T02:03:02.632Z"
+        }
       },
       {
         "id": "BV1an1xz9EFK",
@@ -62155,7 +62727,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/509780b2202c0a22a84b3d73091e221cc61b11de.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.087,
+          "checkedAt": "2026-12-30T02:03:03.012Z"
+        }
       },
       {
         "id": "BV1b81EzeEb1",
@@ -62560,7 +63141,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/edd03999a7e645ce69feaf574bc22d5dfb3cd7f2.png",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.001,
+          "checkedAt": "2026-12-30T02:03:03.436Z"
+        }
       },
       {
         "id": "BV1hpykzYEtq",
@@ -62860,7 +63450,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/1841477d0de629b0b8c9089d0996a0d2beb62fd0.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.273,
+          "checkedAt": "2026-12-30T02:03:04.877Z"
+        }
       },
       {
         "id": "BV1SFCgzNEFz",
@@ -63110,7 +63709,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/42b823bd3cdfff364840f8b18ce32f75602bafb4.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.247,
+          "checkedAt": "2026-12-30T02:03:05.178Z"
+        }
       },
       {
         "id": "BV1v9UdzWEh3",
@@ -63926,7 +64534,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/d64d2d6eaa690cf381986ab325a3f92e5d862af0.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.362,
+          "checkedAt": "2026-12-30T02:03:05.356Z"
+        }
       },
       {
         "id": "BV1qw2Ez2ERk",
@@ -63968,7 +64585,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/faa71ee1367cb386b1e02fd2099632a351db8941.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.243,
+          "checkedAt": "2026-12-30T02:03:05.590Z"
+        }
       },
       {
         "id": "BV1JA2FzPEP7",
@@ -64011,7 +64637,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/193f050557984bbfe72c8c56e309bd77a4ca858f.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.002,
+          "checkedAt": "2026-12-30T02:03:05.818Z"
+        }
       },
       {
         "id": "BV1CqmQzRESC",
@@ -64470,7 +65105,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/eba9d38955010e3dc30af86d3a9bab8af9c672c7.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.001,
+          "checkedAt": "2026-12-30T02:03:06.244Z"
+        }
       },
       {
         "id": "BV1WNy5zGEci",
@@ -64617,7 +65261,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/7668c5f21220d7322381c486f2d2a0a9466e2fc6.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-30T02:03:06.768Z"
+        }
       },
       {
         "id": "BV1ozUKzSEHK",
@@ -64814,7 +65467,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/3b45d3706ae94832e3ca8de98ecad774c9e0326d.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.002,
+          "checkedAt": "2026-12-30T02:03:07.163Z"
+        }
       },
       {
         "id": "BV1pGS4zXEuY",
@@ -65321,7 +65983,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/72644ec5fd0e335eb5c8eff4edd0d3968d2593df.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.421,
+          "checkedAt": "2026-12-30T02:03:07.364Z"
+        }
       },
       {
         "id": "BV1He2EzRESx",
@@ -65363,7 +66034,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/3b49faf4524d753ef9613691927acd44345c221c.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.023,
+          "checkedAt": "2026-12-30T02:03:07.802Z"
+        }
       },
       {
         "id": "BV17j1azDET8",
@@ -65608,7 +66288,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/87feabb3eae03c74d3d8a194ab6a1c46bd939717.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.072,
+          "checkedAt": "2026-12-30T02:03:08.211Z"
+        }
       },
       {
         "id": "BV16WyXzkEPj",
@@ -66113,7 +66802,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/3f17c42a7b119c746aa69a1c672da012c479e170.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.138,
+          "checkedAt": "2026-12-30T02:03:08.433Z"
+        }
       },
       {
         "id": "BV1an1tzaEpm",
@@ -66780,7 +67478,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/9d35a977908ef18b5835755fe1ffdf053580129b.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.024,
+          "checkedAt": "2026-12-30T02:03:08.637Z"
+        }
       },
       {
         "id": "BV1tPCvzzESh",
@@ -67412,7 +68119,8 @@
         "favorites": 68,
         "comments": 2,
         "categories": [
-          "耳语"
+          "耳语",
+          "硬是睡不着"
         ],
         "screeningConfidence": 99,
         "screeningReasons": [
@@ -67435,7 +68143,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/c07a207efc8983fb6bbeae973f11024e3ddd8b34.jpg",
+          "status": "checked",
+          "match": true,
+          "confidence": 0.582,
+          "checkedAt": "2026-12-30T02:03:09.390Z"
+        }
       },
       {
         "id": "BV1M5ymz5EYU",
@@ -68304,7 +69021,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/2e3178db6de9c8e662c01b505ef7b133380f4c45.jpg",
+          "status": "unavailable",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-30T02:03:09.594Z"
+        }
       },
       {
         "id": "BV1H2yyzREjX",
@@ -68658,7 +69384,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/04ac11038588b560ffbe65df16a49b5d90c6fd20.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.211,
+          "checkedAt": "2026-12-30T02:03:09.660Z"
+        }
       },
       {
         "id": "BV1Vs1azLEBR",
@@ -69578,7 +70313,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/15fc123f01098da6b54bbcb1dbee46efb52eab39.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.153,
+          "checkedAt": "2026-12-30T02:03:10.032Z"
+        }
       },
       {
         "id": "BV1dJCMzCEzW",
@@ -70083,7 +70827,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/d8637b5d3ca91f236570c20238f07f0ba5f93ee4.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.008,
+          "checkedAt": "2026-12-30T02:03:10.473Z"
+        }
       },
       {
         "id": "BV1YZ1xzbEfF",
@@ -70512,7 +71265,8 @@
         "favorites": 29,
         "comments": 2,
         "categories": [
-          "综合触发"
+          "综合触发",
+          "硬是睡不着"
         ],
         "screeningConfidence": 84,
         "screeningReasons": [
@@ -70533,7 +71287,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/5d68f35c05fafa514a19ebe2e92621d05063a0ed.jpg",
+          "status": "checked",
+          "match": true,
+          "confidence": 0.775,
+          "checkedAt": "2026-12-30T02:03:11.437Z"
+        }
       },
       {
         "id": "BV1tDkhzZEqm",
@@ -70784,7 +71547,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/c6226a7a40d429622004b33c97c2a3780960d1d6.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.251,
+          "checkedAt": "2026-12-30T02:03:11.952Z"
+        }
       },
       {
         "id": "BV1ifCbzqEzj",
@@ -71814,7 +72586,7 @@
           "status": "unavailable",
           "match": false,
           "confidence": 0,
-          "checkedAt": "2026-12-21T00:36:26.040Z"
+          "checkedAt": "2026-12-30T02:03:12.485Z"
         }
       },
       {
@@ -72225,7 +72997,7 @@
           "status": "unavailable",
           "match": false,
           "confidence": 0,
-          "checkedAt": "2026-12-21T00:36:30.078Z"
+          "checkedAt": "2026-12-30T02:03:12.741Z"
         }
       },
       {
@@ -72318,7 +73090,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/35cdd58874c13bc87793b2b75e1b73752b8e3bc7.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.063,
+          "checkedAt": "2026-12-30T02:03:14.412Z"
+        }
       },
       {
         "id": "BV16ek2z9Ebt",
@@ -72368,7 +73149,7 @@
           "status": "unavailable",
           "match": false,
           "confidence": 0,
-          "checkedAt": "2026-12-21T00:36:30.924Z"
+          "checkedAt": "2026-12-30T02:03:14.817Z"
         }
       },
       {
@@ -72471,7 +73252,7 @@
           "status": "unavailable",
           "match": false,
           "confidence": 0,
-          "checkedAt": "2026-12-21T00:36:31.723Z"
+          "checkedAt": "2026-12-30T02:03:15.104Z"
         }
       },
       {
@@ -73029,7 +73810,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/f4d180aed22501f054d9161c86b57f88a8f12142.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.143,
+          "checkedAt": "2026-12-30T02:03:16.691Z"
+        }
       },
       {
         "id": "BV1eDStz1Exj",
@@ -73099,7 +73889,8 @@
         "comments": 3,
         "categories": [
           "无人声",
-          "掏耳"
+          "掏耳",
+          "硬是睡不着"
         ],
         "screeningConfidence": 99,
         "screeningReasons": [
@@ -73122,7 +73913,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/6362d71bb2df57c2362290021a689cddc28851fc.jpg",
+          "status": "checked",
+          "match": true,
+          "confidence": 0.886,
+          "checkedAt": "2026-12-30T02:03:17.437Z"
+        }
       },
       {
         "id": "BV1PkUUzSEMC",
@@ -73371,7 +74171,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/2ff4848d63109ebf3c99933ae7a7cff12b223e29.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.203,
+          "checkedAt": "2026-12-30T02:03:17.630Z"
+        }
       },
       {
         "id": "BV1hF2Gz9E9E",
@@ -73414,7 +74223,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/1d16a33eea10ae0e23a476f7d3a519554606e0c3.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.055,
+          "checkedAt": "2026-12-30T02:03:17.851Z"
+        }
       },
       {
         "id": "BV1wD1FzMEyM",
@@ -73676,7 +74494,7 @@
           "status": "unavailable",
           "match": false,
           "confidence": 0,
-          "checkedAt": "2026-12-21T00:36:42.691Z"
+          "checkedAt": "2026-12-30T02:03:18.398Z"
         }
       },
       {
@@ -74429,7 +75247,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/8177dc40e5dd3133044757828790f814d7614a06.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.007,
+          "checkedAt": "2026-12-30T02:03:18.549Z"
+        }
       },
       {
         "id": "BV1R4yxzdEP6",
@@ -74573,7 +75400,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/a7143f387e2257390e4240aa4067a5b70b8b7501.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.001,
+          "checkedAt": "2026-12-30T02:03:18.994Z"
+        }
       },
       {
         "id": "BV1ph1yzfEQp",
@@ -75448,7 +76284,7 @@
           "status": "unavailable",
           "match": false,
           "confidence": 0,
-          "checkedAt": "2026-12-21T00:37:04.023Z"
+          "checkedAt": "2026-12-30T02:03:19.734Z"
         }
       },
       {
@@ -75705,7 +76541,7 @@
           "status": "unavailable",
           "match": false,
           "confidence": 0,
-          "checkedAt": "2026-12-21T00:37:07.785Z"
+          "checkedAt": "2026-12-30T02:03:19.809Z"
         }
       },
       {
@@ -76038,7 +76874,8 @@
         "categories": [
           "无人声",
           "掏耳",
-          "口腔音"
+          "口腔音",
+          "硬是睡不着"
         ],
         "screeningConfidence": 99,
         "screeningReasons": [
@@ -76061,7 +76898,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/ec34537f3b446b5f40391c58e0cdb56e18efd548.jpg",
+          "status": "checked",
+          "match": true,
+          "confidence": 0.84,
+          "checkedAt": "2026-12-30T02:03:19.965Z"
+        }
       },
       {
         "id": "BV1nKkCzjEFN",
@@ -76107,10 +76953,10 @@
           "version": "cover-v1",
           "model": "Xenova/clip-vit-base-patch32",
           "thumbnail": "https://i2.hdslb.com/bfs/archive/c5915be1b33ae5e6784ba87a0ee223b5e4374c25.jpg",
-          "status": "unavailable",
+          "status": "checked",
           "match": false,
-          "confidence": 0,
-          "checkedAt": "2026-12-21T00:37:12.770Z"
+          "confidence": 0.129,
+          "checkedAt": "2026-12-30T02:03:20.192Z"
         }
       },
       {
@@ -76316,7 +77162,7 @@
           "status": "unavailable",
           "match": false,
           "confidence": 0,
-          "checkedAt": "2026-12-21T00:37:30.574Z"
+          "checkedAt": "2026-12-30T02:03:20.823Z"
         }
       },
       {
@@ -76628,7 +77474,7 @@
           "status": "unavailable",
           "match": false,
           "confidence": 0,
-          "checkedAt": "2026-12-23T01:35:02.084Z"
+          "checkedAt": "2026-12-30T02:03:20.918Z"
         }
       },
       {
@@ -77588,7 +78434,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/6ba6b9487451a4d8a35646c1c84a99bfb07ed5c9.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.116,
+          "checkedAt": "2026-12-30T02:03:21.436Z"
+        }
       },
       {
         "id": "BV1K21wzUE3J",
@@ -77733,7 +78588,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/d5ff82256e3d55bdb3f274de32433029acf01252.jpg",
+          "status": "unavailable",
+          "match": false,
+          "confidence": 0,
+          "checkedAt": "2026-12-30T02:03:22.327Z"
+        }
       },
       {
         "id": "BV15zyFzQEvp",
@@ -78144,7 +79008,7 @@
           "status": "unavailable",
           "match": false,
           "confidence": 0,
-          "checkedAt": "2026-12-23T01:35:18.277Z"
+          "checkedAt": "2026-12-30T02:03:22.920Z"
         }
       },
       {
@@ -78189,7 +79053,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/4bf101a1acdeae17d9c9bd05af985a16bb1f0757.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.152,
+          "checkedAt": "2026-12-30T02:03:25.984Z"
+        }
       },
       {
         "id": "BV1NzSpzUE6A",
@@ -78282,7 +79155,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/e83e341791573cbf004ec84f99d79249fe70a0a4.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.039,
+          "checkedAt": "2026-12-30T02:03:26.556Z"
+        }
       },
       {
         "id": "BV1KBSpzJEBe",
@@ -78352,7 +79234,8 @@
         "favorites": 12,
         "comments": 1,
         "categories": [
-          "综合触发"
+          "综合触发",
+          "硬是睡不着"
         ],
         "screeningConfidence": 99,
         "screeningReasons": [
@@ -78375,7 +79258,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/801dc2e00528d741f09e6f7c4fcc040e1b066f33.jpg",
+          "status": "checked",
+          "match": true,
+          "confidence": 0.775,
+          "checkedAt": "2026-12-30T02:03:26.732Z"
+        }
       },
       {
         "id": "BV1mnCnzhEX5",
@@ -78574,7 +79466,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i0.hdslb.com/bfs/archive/08c9634579765393712d97a15e450f40067b833b.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.266,
+          "checkedAt": "2026-12-30T02:03:26.962Z"
+        }
       },
       {
         "id": "BV1e9mSzKE7n",
@@ -79127,7 +80028,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i2.hdslb.com/bfs/archive/4edf53b31120441813fd7aa9461db14e16849c5c.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.362,
+          "checkedAt": "2026-12-30T02:03:27.193Z"
+        }
       },
       {
         "id": "BV1UqyAzSEcT",
@@ -79524,7 +80434,16 @@
           "longtail": null,
           "hasSevenDaySnapshot": false
         },
-        "femaleHost": false
+        "femaleHost": false,
+        "coverReview": {
+          "version": "cover-v1",
+          "model": "Xenova/clip-vit-base-patch32",
+          "thumbnail": "https://i1.hdslb.com/bfs/archive/f665f1146a727fc1dfc00372ab79ee65c1acccb1.jpg",
+          "status": "checked",
+          "match": false,
+          "confidence": 0.008,
+          "checkedAt": "2026-12-30T02:03:27.511Z"
+        }
       },
       {
         "id": "BV1AiyQz1ELV",
@@ -126543,7 +127462,7 @@
         "url": "https://www.youtube.com/@TinglyTappingASMR",
         "avatar": "",
         "description": "",
-        "followers": 68700,
+        "followers": 68800,
         "femaleHostEvidence": null,
         "qualifyingVideos": 11,
         "topCategories": [
@@ -127483,9 +128402,9 @@
         "femaleHostEvidence": null,
         "qualifyingVideos": 12,
         "topCategories": [
+          "硬是睡不着",
           "耳语",
-          "综合触发",
-          "硬是睡不着"
+          "综合触发"
         ],
         "femaleHost": false
       },
@@ -130187,7 +131106,8 @@
         "femaleHostEvidence": null,
         "qualifyingVideos": 1,
         "topCategories": [
-          "角色扮演"
+          "角色扮演",
+          "硬是睡不着"
         ],
         "femaleHost": false
       },
@@ -130546,7 +131466,7 @@
         "topCategories": [
           "综合触发",
           "耳语",
-          "口腔音"
+          "硬是睡不着"
         ],
         "femaleHost": false
       },
@@ -135419,7 +136339,7 @@
         "topCategories": [
           "无人声",
           "耳语",
-          "综合触发"
+          "硬是睡不着"
         ],
         "femaleHost": false
       },
